@@ -1,6 +1,6 @@
 export const product = {
   slug: 'suenos-acatenango-250g', name: 'Sueños Coffee · Acatenango', price: 25,
-  grams: 250, image: '/assets/suenos-canister.webp',
+  grams: 250, image: '/assets/acatenango-lavado-250g.jpeg',
 };
 export const SQUARE_URL = 'https://checkout.square.site/merchant/ML49P66ME400T/checkout/V4V7Y5SQVEG3VO22PFGM6DI6';
 export const INSTAGRAM_URL = 'https://www.instagram.com/suenoscoffeeshop/';

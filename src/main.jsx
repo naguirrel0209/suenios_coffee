@@ -5,8 +5,11 @@ import {LanguageProvider, useI18n} from './i18n.jsx';
 import {product, services, SQUARE_URL, INSTAGRAM_URL, CART_KEY, quantityOf, restoreCart, orderMessage, whatsappUrl, legacySlugs} from './commerce.js';
 import CoffeeJourney from './CoffeeJourney.jsx';
 import BrewGuide from './BrewGuide.jsx';
+import {CatalogGrid, CatalogProduct} from './Catalog.jsx';
+import {coffees, coffeeBySlug, coffeeInquiry, coffeeName} from './catalog.js';
 import './style.css';
 import './storefront.css';
+import './catalog.css';
 
 const CartContext = createContext(null);
 const navigation = [
@@ -116,6 +119,7 @@ function Home() {
     <CoffeeJourney/>
     <section id="coffee-collections" className="section collections"><div className="section-heading"><div><span className="eyebrow">{t('ORIGEN, OFICIO Y CONEXIÓN','ORIGIN, CRAFT AND CONNECTION')}</span><h2>{t(<>El mundo de <em>Sueños.</em></>,<>The world of <em>Sueños.</em></>)}</h2></div><p>{t('Un café, muchas maneras de compartirlo.','One coffee, many ways to share it.')}</p></div><div className="collection-grid"><Link className="collection-tile feature" to="/collections/acatenango"><span>01 / {t('ORIGEN INSIGNIA','SIGNATURE ORIGIN')}</span><div><h3>Acatenango<br/><em>Guatemala</em></h3><p>{t('Descubre nuestras raíces.','Discover our roots.')}</p><b>{t('EXPLORAR EL ORIGEN','EXPLORE THE ORIGIN')} ↗</b></div></Link><Link className="collection-tile cream" to="/brew-guide"><span>02 / {t('TU RITUAL','YOUR RITUAL')}</span><div><h3>{t('El arte de','The art of')}<br/><em>{t('preparar.','brewing.')}</em></h3><p>{t('Un método que haces tuyo.','A method to make your own.')}</p><b>{t('ENCUENTRA TU MÉTODO','FIND YOUR METHOD')} ↗</b></div></Link><Link className="collection-tile earth" to="/hospitality"><span>03 / HOSPITALITY</span><div><h3>{t('El café','Coffee brings us')}<br/><em>{t('nos acerca.','closer.')}</em></h3><p>{t('Experiencias y asesoría para compartir.','Experiences and consulting to share.')}</p><b>{t('CONOCE LOS SERVICIOS','EXPLORE OUR SERVICES')} ↗</b></div></Link></div></section>
     <CoffeeFeature/>
+    <CatalogGrid/>
     <section className="editorial dark-section"><div className="editorial-img"><Image src="/assets/acatenango.jpg" alt={t('Cafetales y paisaje de Acatenango, Guatemala','Coffee fields and landscape of Acatenango, Guatemala')}/></div><div className="editorial-copy"><span className="eyebrow light">{t('GUATEMALA · NUESTRAS RAÍCES','GUATEMALA · OUR ROOTS')}</span><h2>{t(<>Un origen por descubrir. Un ritual que haces <em>tuyo.</em></>,<>An origin to discover. A ritual to make your <em>own.</em></>)}</h2><p>{t('Acatenango está en el corazón de nuestra historia. La preparación cuidadosa y la hospitalidad son nuestra manera de compartirlo.','Acatenango is at the heart of our story. Thoughtful preparation and warm hospitality are how we share it.')}</p><Link className="button outline-light" to="/origins">{t('DESCUBRE NUESTRO ORIGEN','DISCOVER OUR ORIGIN')} ↗</Link></div></section>
     <Experiences/>
     <section className="closing"><span className="eyebrow">{t('UNA MESA, UNA CONVERSACIÓN','A TABLE, A CONVERSATION')}</span><h2>{t(<>El buen café se <em>comparte.</em></>,<>Good coffee is meant to be <em>shared.</em></>)}</h2><p>{t('Conoce Sueños y conversemos sobre tu próxima taza en Dallas.','Meet Sueños and let’s talk about your next cup in Dallas.')}</p><External className="button dark" href={INSTAGRAM_URL}>@suenoscoffeeshop ↗</External></section>
@@ -123,13 +127,14 @@ function Home() {
 }
 function Shop() {
   const {t}=useI18n();
-  return <><PageTitle es="Nuestro café" en="Our coffee"/><Intro eyebrow={t('LA SELECCIÓN SUEÑOS','THE SUEÑOS SELECTION')} title={t(<>Un café, con <em>intención.</em></>,<>Coffee, with <em>intention.</em></>)}>{t('Nuestro café en grano de 250 g. Origen guatemalteco, preparación a tu manera.','Our 250 g whole bean coffee. Guatemalan origin, brewed your way.')}</Intro><CoffeeFeature/></>;
+  return <><PageTitle es="Nuestro café" en="Our coffee"/><Intro eyebrow={t('LA SELECCIÓN SUEÑOS','THE SUEÑOS SELECTION')} title={t(<>Un origen para cada <em>ritual.</em></>,<>An origin for every <em>ritual.</em></>)}>{t('Acatenango, Huehuetenango y Antigua. Descubre las presentaciones, procesos y perfiles de nuestro catálogo.','Acatenango, Huehuetenango and Antigua. Discover the formats, processes and profiles in our catalog.')}</Intro><CatalogGrid/></>;
 }
 function Product() {
   const {slug}=useParams(),{t}=useI18n();
   if(legacySlugs.includes(slug))return <Navigate replace to={`/products/${product.slug}`}/>;
-  if(slug!==product.slug)return <NotFound/>;
-  return <><PageTitle es="Sueños Coffee · 250 g" en="Sueños Coffee · 250 g"/><section className="section product-detail"><div className="breadcrumbs"><Link to="/">{t('Inicio','Home')}</Link> / <Link to="/shop">{t('Café','Shop')}</Link> / Sueños Coffee</div><div className="detail-grid"><div className="detail-image"><Image priority src={product.image} alt={t('Frasco Sueños Coffee · 250 g','Sueños Coffee canister · 250 g')}/></div><div className="detail-copy"><span className="eyebrow">GUATEMALA / ACATENANGO</span><h1>Sueños <em>Coffee.</em></h1><p>{t('Café de especialidad para convertir la primera taza en tu momento favorito. Un frasco que invita a descubrir lo que hay dentro.','Specialty coffee to make your first cup a favorite moment. A canister that invites you to discover what is inside.')}</p><div className="product-spec"><span>{t('PRESENTACIÓN','FORMAT')}<b>250 g · {t('Café en grano','Whole bean')}</b></span><span>{t('ORIGEN','ORIGIN')}<b>Acatenango, Guatemala</b></span></div><Purchase/><details className="coffee-details"><summary>{t('La información que acompaña tu café','Know your coffee')}</summary><p>{t('Solicita la ficha del lote actual: productor o finca, proceso, fecha de tueste y notas sensoriales. La selección puede cambiar con la disponibilidad.','Ask for the current lot sheet: producer or farm, process, roast date and tasting notes. The selection may change with availability.')}</p></details></div></div></section><section className="closing"><h2>{t(<>Hazlo tu <em>ritual.</em></>,<>Make it your <em>ritual.</em></>)}</h2><Link className="button dark" to="/brew-guide">{t('EXPLORA LA PREPARACIÓN','EXPLORE THE BREW GUIDE')} ↗</Link></section></>;
+  const coffee=coffeeBySlug(slug);
+  if(!coffee)return <NotFound/>;
+  return <><PageTitle es={`${coffee.name} · ${coffee.grams} g`} en={`${coffeeName(coffee,'en')} · ${coffee.grams} g`}/><CatalogProduct key={coffee.slug} coffee={coffee}>{coffee.slug===product.slug?<Purchase/>:null}</CatalogProduct><section className="closing"><h2>{t(<>Hazlo tu <em>ritual.</em></>,<>Make it your <em>ritual.</em></>)}</h2><Link className="button dark" to="/brew-guide">{t('EXPLORA LA PREPARACIÓN','EXPLORE THE BREW GUIDE')} ↗</Link></section></>;
 }
 function OriginHero({collection=false}) {
   const {t}=useI18n();
@@ -141,7 +146,7 @@ function Origins() {
 }
 function Collection() {
   const {t}=useI18n();
-  return <><PageTitle es="Acatenango" en="Acatenango"/><OriginHero collection/><section className="section split-text"><div><span className="eyebrow">{t('UN LUGAR CON HISTORIA','A PLACE WITH A STORY')}</span><h2>{t(<>Raíces volcánicas.<br/><em>Carácter propio.</em></>,<>Volcanic roots.<br/><em>A character of its own.</em></>)}</h2></div><div><p>{t('Acatenango representa el corazón de Sueños: un paisaje volcánico, una rica tradición cafetalera y el trabajo de productores guatemaltecos.','Acatenango represents the heart of Sueños: a volcanic landscape, a rich coffee tradition and the work of Guatemalan producers.')}</p><Link className="text-link" to="/origins">{t('NUESTRO ORIGEN','OUR ORIGIN')} →</Link></div></section><CoffeeFeature/></>;
+  return <><PageTitle es="Acatenango" en="Acatenango"/><OriginHero collection/><section className="section split-text"><div><span className="eyebrow">{t('UN LUGAR CON HISTORIA','A PLACE WITH A STORY')}</span><h2>{t(<>Raíces volcánicas.<br/><em>Carácter propio.</em></>,<>Volcanic roots.<br/><em>A character of its own.</em></>)}</h2></div><div><p>{t('Acatenango representa el corazón de Sueños: un paisaje volcánico, una rica tradición cafetalera y el trabajo de productores guatemaltecos.','Acatenango represents the heart of Sueños: a volcanic landscape, a rich coffee tradition and the work of Guatemalan producers.')}</p><Link className="text-link" to="/origins">{t('NUESTRO ORIGEN','OUR ORIGIN')} →</Link></div></section><CatalogGrid region="Acatenango"/></>;
 }
 function Story() {
   const {t}=useI18n();
@@ -162,12 +167,12 @@ function Contact() {
   const [name,setName]=useState(''),[email,setEmail]=useState(''),[message,setMessage]=useState(''),[prepared,setPrepared]=useState(''),[copied,setCopied]=useState(false);
   const [subject,setSubject]=useState(interest);
   useEffect(()=>{setSubject(interest);setPrepared('');setCopied(false);},[interest]);
-  const subjects=[['coffee',t('Sobre el café','About our coffee')],['tasting',t('Cata privada','Private tasting')],['gifting',t('Regalos','Gifting')],['hospitality','Hospitality'],...services.map(s=>[s.name,s.name])];
+  const subjects=[['coffee',t('Sobre el café','About our coffee')],['tasting',t('Cata privada','Private tasting')],['gifting',t('Regalos','Gifting')],['hospitality','Hospitality'],...services.map(s=>[s.name,s.name]),...coffees.map(coffee=>[coffeeInquiry(coffee),`${t(coffee.name,coffeeName(coffee,'en'))} · ${coffee.grams} g`])];
   const subjectLabel=subjects.find(s=>s[0]===subject)?.[1]||subjects[0][1];
   const questions=[
-    [t('¿Cómo compro?','How do I order?'),t('Añade el café al carrito y abre el enlace de Square. Elige nuevamente la cantidad y confirma el total allí. También puedes consultar tu pedido por WhatsApp.','Add coffee to the cart and open the Square link. Choose the quantity again and confirm the total there. You can also ask about your order on WhatsApp.')],
+    [t('¿Cómo compro?','How do I order?'),t('El Acatenango lavado de 250 g puede añadirse al carrito para pagar con Square; elige nuevamente la cantidad y confirma el total allí. En las demás fichas, usa Consultar este café para confirmar precio y disponibilidad.','The 250 g washed Acatenango can be added to the cart for Square payment; choose the quantity again and confirm the total there. For other selections, use Ask about this coffee to confirm price and availability.')],
     [t('¿Es siempre el mismo lote?','Is it always the same lot?'),t('La selección puede cambiar según disponibilidad. Solicita la ficha del lote actual para conocer productor, proceso, tueste y notas.','The selection may change with availability. Ask for the current lot sheet to learn about the producer, process, roast and tasting notes.')],
-    [t('¿El café viene en grano o molido?','Is the coffee whole bean or ground?'),t('La presentación vigente es café en grano de 250 g. Tu método de preparación nos permite orientarte.','The current product is a 250 g whole bean canister. Your preferred brew method helps us guide you.')],
+    [t('¿El café viene en grano o molido?','Is the coffee whole bean or ground?'),t('El Acatenango lavado de 250 g se ofrece en grano. Para las demás selecciones y presentaciones, consulta disponibilidad y formato antes de pedir.','The 250 g washed Acatenango is offered whole bean. For other selections and sizes, ask about availability and format before ordering.')],
     [t('¿Cómo se confirman envío e impuestos?','How are shipping and taxes confirmed?'),t('Confirma disponibilidad, envío, impuestos y total final antes de pagar. Puedes contactarnos por WhatsApp para consultar tu pedido.','Confirm availability, shipping, taxes and the final total before paying. You can contact us on WhatsApp about your order.')],
     [t('¿Trabajan con restaurantes?','Do you work with restaurants?'),t('Sí. Sueños Coffee Consulting ofrece diagnóstico, transformación, experiencias a medida y acompañamiento. El alcance se define por propuesta.','Yes. Sueños Coffee Consulting offers audits, transformation, bespoke experiences and ongoing support. Scope is agreed by proposal.')],
     [t('¿Cómo guardo mi café?','How should I store my coffee?'),t('Mantén el frasco sellado, en un lugar fresco y seco, lejos de la luz directa.','Keep the canister sealed in a cool, dry place away from direct sunlight.')],

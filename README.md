@@ -1,6 +1,6 @@
 # Sueños Coffee
 
-Frontend estático en React 19 y Vite 6, preparado para Vercel. Español e inglés, café en grano de 250 g a $25 USD, servicios de hospitality y guía de preparación con calculadora y animaciones. Los pagos se abren en Square; las consultas se preparan localmente para WhatsApp o Instagram. No hay backend, inventario, envío de correos ni integración con Shopify.
+Frontend estático en React 19 y Vite 6, preparado para Vercel. Español e inglés, catálogo de cinco fichas de café (125 y 250 g), Acatenango lavado de 250 g a $25 USD, servicios de hospitality y guía de preparación con calculadora y animaciones. Los pagos se abren en Square; las consultas se preparan localmente para WhatsApp o Instagram. No hay backend, inventario, envío de correos ni integración con Shopify.
 
 ## Ejecutar
 
@@ -25,13 +25,21 @@ El archivo `vercel.json` configura la reescritura a `index.html` para que las ru
 
 ## Contenido comercial e idiomas
 
-El producto vigente de **250 g a $25 USD** fue confirmado por el usuario. `src/commerce.js` centraliza producto, cuatro servicios de consultoría, enlaces a Square/Instagram y destinatario de WhatsApp, tomados del [sitio del cliente](https://suenos-coffee-ritual.socialstone12.chatgpt.site/). Consultoría: Coffee Audit ($450/ubicación), Coffee Transformation (desde $1,800), Signature Experience (desde $3,500) y Performance Partner (desde $650/mes). Catas y regalos se ofrecen por consulta.
+El producto con compra habilitada, **Acatenango lavado de 250 g a $25 USD**, conserva el precio confirmado por el usuario. `src/commerce.js` centraliza producto, cuatro servicios de consultoría, enlaces a Square/Instagram y destinatario de WhatsApp, tomados del [sitio del cliente](https://suenos-coffee-ritual.socialstone12.chatgpt.site/). Consultoría: Coffee Audit ($450/ubicación), Coffee Transformation (desde $1,800), Signature Experience (desde $3,500) y Performance Partner (desde $650/mes). Catas y regalos se ofrecen por consulta.
 
-Las seis ofertas de muestra anteriores dejan de mostrarse. Sus URLs de producto redirigen al producto vigente; las demás rutas se conservan. `suenos-cart-v2` evita reutilizar precios de los antiguos carritos de demostración. El carrito se guarda localmente, con cantidades entre 0 y 99. Square es un enlace externo: **no recibe automáticamente la cantidad del carrito**. La interfaz pide seleccionarla otra vez y confirmar el total. Envío, impuestos y disponibilidad deben confirmarse antes de pagar. No hay confirmación automática de pedidos ni sincronización de existencias.
+El catálogo real sustituye las seis ofertas de muestra anteriores. Sus URLs de producto redirigen al producto vigente; las demás rutas se conservan. `suenos-cart-v2` evita reutilizar precios de los antiguos carritos de demostración. El carrito se guarda localmente, con cantidades entre 0 y 99. Square es un enlace externo: **no recibe automáticamente la cantidad del carrito**. La interfaz pide seleccionarla otra vez y confirmar el total. Envío, impuestos y disponibilidad deben confirmarse antes de pagar. No hay confirmación automática de pedidos ni sincronización de existencias.
 
 `src/i18n.jsx` conserva ES/EN en el navegador, actualiza `html[lang]` y permite cambiar de idioma sin abandonar la ruta. Todos los textos de interfaz, páginas, ayudas y animaciones tienen ambas versiones. El formulario de contacto genera un mensaje editable; solamente el usuario decide abrir WhatsApp o copiarlo para Instagram. No se envían datos al preparar el mensaje.
 
 El logo y el frasco transparente se descargaron del sitio del cliente y se optimizaron a WebP (unos 117 KB combinados). La fotografía regional de Acatenango es local y se acredita a CAFCom en Orígenes. Las fuentes de Google siguen siendo externas. No hay imágenes generadas nuevas ni dependencias adicionales.
+
+## Catálogo y fotos B1–B7
+
+`src/catalog.js` centraliza cinco fichas con datos transcritos de los empaques: Acatenango lavado 250 g, Acatenango natural 125 g, Huehuetenango Pacamara 250 g y dos fichas de Antigua Bourbon Rosa 250 g, identificadas por altitud de 1750 y 1600 m. B1/B5 y B2/B6 se agrupan como fotos alternativas; B3 y B4 corresponden a las presentaciones de las imágenes anteriores. B7 tiene altitud y notas distintas de B2/B6: se conserva su ficha y queda pendiente confirmar con el proveedor si es otro lote o una revisión de etiqueta.
+
+`src/Catalog.jsx` presenta las tarjetas y galerías en portada, Café y la colección Acatenango. Cada ficha tiene URL propia, especificaciones, navegación por fotos y textos ES/EN. Las siete fotos se copian sin retoques a `public/assets` con nombres descriptivos; los originales se conservan en `Documents`. La imagen principal del Acatenango de 250 g se actualiza con B3.
+
+Solo el Acatenango lavado de 250 g tiene compra habilitada. Las demás fichas muestran **Precio por consulta** y llevan al formulario con el café y su presentación seleccionados; no comparten el pago de Square ni heredan un precio. Las fotos no confirman existencias. El [informe de comparación](Documents/comparacion-catalogo.md) detalla cada agrupación y la diferencia de B7. Las pruebas de catálogo verifican agrupaciones, formatos, imágenes locales y conservación del único precio confirmado.
 
 ## Secuencia de scroll: del grano a la taza
 
