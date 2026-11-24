@@ -39,7 +39,7 @@ El logo y el frasco transparente se descargaron del sitio del cliente y se optim
 
 `src/Catalog.jsx` presenta las tarjetas y galerías en portada, Café y la colección Acatenango. Cada ficha tiene URL propia, especificaciones, navegación por fotos y textos ES/EN. Las siete fotos se copian sin retoques a `public/assets` con nombres descriptivos; los originales se conservan en `Documents`. La imagen principal del Acatenango de 250 g se actualiza con B3.
 
-Solo el Acatenango lavado de 250 g tiene compra habilitada. Las demás fichas muestran **Precio por consulta** y llevan al formulario con el café y su presentación seleccionados; no comparten el pago de Square ni heredan un precio. Las fotos no confirman existencias. El [informe de comparación](Documents/comparacion-catalogo.md) detalla cada agrupación y la diferencia de B7. Las pruebas de catálogo verifican agrupaciones, formatos, imágenes locales y conservación del único precio confirmado.
+Solo el Acatenango lavado de 250 g tiene compra habilitada. Las demás fichas muestran **Precio por consulta** y llevan al formulario con el café y su presentación seleccionados; no comparten el pago de Square ni heredan un precio. Las fotos no confirman existencias. Las pruebas de catálogo verifican agrupaciones, formatos, imágenes locales y conservación del único precio confirmado.
 
 ## Secuencia de scroll: del grano a la taza
 
