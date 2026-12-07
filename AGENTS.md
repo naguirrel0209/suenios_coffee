@@ -34,7 +34,8 @@ expresa del usuario.
 ## Video
 
 La escena y la animación de prensa francesa se conservan en `video/blender/`.
-El usuario autorizó después integrar `prensa-francesa-preview.mp4` en la sección
-de prensa francesa de Guía de preparación, controlado por scroll y con imagen fija
-para movimiento reducido. Esta aprobación no incluye integrar el video en otras
-páginas ni modificar la escena de Blender.
+El usuario dejó el video como trabajo separado: no integrarlo en el sitio durante
+esta adaptación sin una nueva autorización.
+La integración aprobada después fue rechazada y revertida a petición del usuario.
+Conservar los cuatro pasos precisos de cada método junto a sus escenas originales;
+planificar con el usuario antes de volver a sustituirlas o resumir las instrucciones.

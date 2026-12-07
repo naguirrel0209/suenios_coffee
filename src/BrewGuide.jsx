@@ -2,7 +2,6 @@ import React, {useEffect, useId, useRef, useState} from 'react';
 import {Link} from 'react-router-dom';
 import {useI18n} from './i18n.jsx';
 import {methods, calculateRecipe, brewFrame} from './brew-model.js';
-import FrenchPressVideo from './FrenchPressVideo.jsx';
 import './brew-guide.css';
 
 function Kettle({fill}) {
@@ -148,7 +147,7 @@ export default function BrewGuide() {
         <p className="brew-note">{method==='espresso'?t('Proporción inicial 1:2: el resultado indica espresso en taza, no el agua del depósito. Ajusta a tu máquina y a tu lote.','Starting ratio 1:2: the result is espresso in the cup, not water for the tank. Adjust for your machine and lot.'):t('Proporción inicial 1:16. Ajusta molienda, temperatura y extracción según tu lote y tu gusto.','Starting ratio 1:16. Adjust grind, temperature and extraction to your lot and taste.')}</p>
       </div>
     </section>
-    {method === 'french' ? <FrenchPressVideo/> : <BrewWalkthrough key={method} method={method}/>}
+    <BrewWalkthrough key={method} method={method}/>
     <section className="closing"><h2>{t(<>El café que acompaña tu <em>ritual.</em></>,<>Coffee to accompany your <em>ritual.</em></>)}</h2><Link className="button dark" to="/shop">{t('EXPLORAR NUESTRO CAFÉ','EXPLORE OUR COFFEE')} ↗</Link></section>
   </>;
 }
