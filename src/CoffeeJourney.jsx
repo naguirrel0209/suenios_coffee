@@ -82,7 +82,7 @@ export default function CoffeeJourney() {
       // Read layout once; all subsequent writes affect only transform and opacity.
       const rect = isStatic ? null : root.getBoundingClientRect();
       const viewport = document.documentElement.clientHeight;
-      const header = compact.matches ? 75 : 86;
+      const header = root.ownerDocument.querySelector('header')?.getBoundingClientRect().height ?? (compact.matches ? 75 : 168);
       const progress = isStatic ? 1 : clamp((header - rect.top) / Math.max(1, rect.height - viewport + header));
       const values = journeyFrame(progress, compact.matches);
       parts.forEach(node => apply(node, values[node.dataset.motion]));

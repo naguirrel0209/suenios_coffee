@@ -12,6 +12,7 @@ import './storefront.css';
 import './catalog.css';
 import './palette.css';
 import './typography.css';
+import './brand.css';
 
 const CartContext = createContext(null);
 const navigation = [
@@ -31,7 +32,7 @@ function Image({src,alt='',className='',priority=false}) {
 }
 function Logo({footer=false}) {
   const {t}=useI18n();
-  return <Link className={footer?'footer-brand brand-mark':'brand brand-mark'} to="/" aria-label={t('Sueños Coffee, inicio','Sueños Coffee home')}><img src="/assets/suenos-logo.webp" width="120" height="82" alt="Sueños Coffee"/><span>BY DEAUTOR</span></Link>;
+  return <Link className={footer?'footer-brand brand-mark':'brand brand-mark'} to="/" aria-label={t('Sueños Coffee, inicio','Sueños Coffee home')}><picture>{!footer&&<source media="(max-width: 700px)" srcSet="/assets/suenos-emblema-oficial.png"/>}<img src="/assets/suenos-logo-oficial.png" width="1117" height="810" alt="Sueños Coffee"/></picture><span>BY DEAUTOR</span></Link>;
 }
 function External({href,children,className=''}) {return <a className={className} href={href} target="_blank" rel="noopener noreferrer">{children}</a>;}
 function PageTitle({es,en}) {

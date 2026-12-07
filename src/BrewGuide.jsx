@@ -93,7 +93,7 @@ function BrewWalkthrough({method}) {
       const staticMode = paused || reduced.matches;
       root.dataset.static = String(staticMode);
       const bounds = staticMode ? null : root.getBoundingClientRect();
-      const header = compact.matches ? 75 : 86;
+      const header = root.ownerDocument.querySelector('header')?.getBoundingClientRect().height ?? (compact.matches ? 75 : 168);
       const progress = staticMode ? 1 : Math.max(0, Math.min(1, (header-bounds.top)/Math.max(1,bounds.height-document.documentElement.clientHeight+header)));
       const values = brewFrame(method,progress);
       parts.forEach(node => {

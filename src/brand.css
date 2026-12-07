@@ -1,0 +1,80 @@
+/* The full official mark is at least 160 px wide, with one S-height of clear space. */
+:root {
+  --site-header-height: 168px;
+  --brand-logo-width: 164px;
+  --brand-logo-clear-space: 22px;
+}
+
+header {
+  height: var(--site-header-height);
+}
+
+.brand-mark {
+  display: inline-flex;
+  flex-shrink: 0;
+  min-width: 0;
+  gap: var(--brand-logo-clear-space);
+  padding: var(--brand-logo-clear-space);
+}
+
+.brand-mark picture {
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-mark img, .footer-brand.brand-mark img {
+  display: block;
+  width: var(--brand-logo-width);
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-brand.brand-mark {
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+}
+
+.mobile-nav {
+  top: var(--site-header-height);
+  max-height: calc(100svh - var(--site-header-height));
+}
+
+#coffee-collections {
+  scroll-margin-top: calc(var(--site-header-height) + 14px);
+}
+
+@media (min-width: 701px) {
+  .journey-stage, .brew-visual {
+    top: calc(var(--site-header-height) + 20px);
+    height: calc(100svh - var(--site-header-height) - 40px);
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --site-header-height: 75px;
+  }
+
+  header .brand-mark {
+    padding: 0;
+    gap: 0;
+  }
+
+  header .brand-mark img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .footer-brand.brand-mark > span {
+    display: block;
+  }
+}
+
+@media (max-height: 540px) and (min-width: 701px) {
+  .journey-stage, .brew-visual {
+    top: calc(var(--site-header-height) + 10px);
+    height: calc(100svh - var(--site-header-height) - 20px);
+  }
+}
