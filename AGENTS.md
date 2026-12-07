@@ -34,5 +34,7 @@ expresa del usuario.
 ## Video
 
 La escena y la animación de prensa francesa se conservan en `video/blender/`.
-El usuario dejó el video como trabajo separado: no integrarlo en el sitio durante
-esta adaptación sin una nueva autorización.
+El usuario autorizó después integrar `prensa-francesa-preview.mp4` en la sección
+de prensa francesa de Guía de preparación, controlado por scroll y con imagen fija
+para movimiento reducido. Esta aprobación no incluye integrar el video en otras
+páginas ni modificar la escena de Blender.

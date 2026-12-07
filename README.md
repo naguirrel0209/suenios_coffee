@@ -51,9 +51,43 @@ La portada conserva su estructura editorial y añade un recorrido entre la prese
 
 ## Brew Guide: una animación para cada método
 
-`src/BrewGuide.jsx` incluye tres escenas SVG distintas con cuatro pasos cada una. V60: filtro, floración, vertido y goteo; prensa francesa: café, llenado/infusión, descenso del émbolo y taza; espresso: dosificación, compactación, colocación del portafiltro y extracción. Cada recorrido sigue el scroll, se puede recorrer en ambos sentidos y mantiene visible la escena junto a las instrucciones. En móvil se coloca la escena encima del texto. El cambio de método desmonta el recorrido anterior y limpia sus listeners, observers y frames. No se usa WebGL ni video.
+`src/BrewGuide.jsx` conserva las escenas SVG de V60 (filtro, floración, vertido y goteo) y espresso (dosificación, compactación, colocación del portafiltro y extracción). La prensa francesa usa el video renderizado en Blender mediante `src/FrenchPressVideo.jsx`. Cada método conserva sus cuatro pasos de preparación y su calculadora. El cambio de método desmonta el recorrido anterior y limpia sus listeners, observers y frames. No se usa WebGL.
 
 `src/brew-model.js` contiene las recetas y las secuencias. La calculadora acepta dosis de 1 a 100 g, incluidas décimas, y valida entradas vacías o incorrectas. V60/prensa usan una proporción inicial 1:16 y muestran gramos de agua; espresso usa 1:2 y muestra **rendimiento de bebida en taza**, no agua del depósito. Las recetas son puntos de partida, ajustables al lote, gusto y equipo. Las pestañas funcionan con clic, flechas, Inicio y Fin; los resultados se anuncian mediante una región accesible. Movimiento reducido y el control manual muestran una escena final estática y todos los pasos sin un recorrido extendido.
+
+### Prensa francesa: video vinculado al scroll
+
+Abrir `/brew-guide`, seleccionar **Prensa francesa** y bajar hasta el recorrido.
+`public/video/prensa-francesa-preview.mp4` es una copia idéntica del MP4 aprobado
+de `video/blender/` (1280 × 720, 24 fps, 8 segundos, 1.30 MB). Se probó primero
+el original; no se observaron saltos al retroceder y se conservó sin recodificar.
+Las imágenes WebP de inicio y taza servida se obtuvieron de los fotogramas 1 y 192.
+
+`src/french-press-video.css` mantiene la escena con `position: sticky` bajo la
+cabecera. El recorrido útil ocupa dos altos de pantalla; su contenedor incluye
+además la altura de la escena para liberarla al final. `src/video-scroll.js`
+calcula progreso de 0 a 1 y lo convierte en tiempos de fotograma, de 0 a 191/24 s.
+El video permanece pausado, con `muted`, `playsInline` y sin reproducción automática.
+Un único `requestAnimationFrame` por evento de scroll/resize actualiza la posición.
+Los seeks se serializan y conservan el destino más reciente para no interrumpir
+constantemente el decodificador durante cambios rápidos de dirección. No hay
+interpolación temporal ni bucle continuo cuando el usuario deja de desplazarse.
+
+En móvil se conserva todo el fotograma con `object-fit: contain`. La preferencia
+`prefers-reduced-motion: reduce`, el botón de desactivación o un error de carga
+sustituyen el elemento video por una imagen fija de la taza servida y eliminan
+el recorrido extendido. La preferencia se escucha también si cambia durante la
+visita. **Ir a la receta** permite saltar el recorrido; los cuatro pasos permanecen
+como texto normal después del video. Los textos de esta integración incluyen ES/EN.
+
+Verificación: inicio, descenso del émbolo, vertido, final y retroceso en 1440 × 900
+y 390 × 844; tiempo invariable en reposo; sticky liberado al continuar hasta el pie;
+encuadre completo sin desbordamiento a 320 × 568 y 768 × 900; vista fija manual,
+enlace a la receta y cambio a Espresso y de vuelta. Sin errores de consola.
+El navegador de revisión no ofrece emulación de movimiento reducido del sistema;
+se verificó la presentación fija compartida mediante el control manual y se revisó
+la suscripción a `matchMedia`. Las pruebas de `video-scroll.test.js` cubren extremos,
+recorrido reversible, último fotograma y cola de seeks sin reproducción.
 
 ## Verificación
 
@@ -69,4 +103,4 @@ Las pruebas cubren cálculos, entradas incorrectas, cantidades y restauración d
 
 Revisión realizada: las nueve rutas en inglés a 320 px y en español a 390 px, guía a 768 y 1280 px, escenas de los tres métodos, modos estáticos manuales, cambio de idioma, navegación de pestañas con flechas, menú móvil, carrito (2/$50, 3/$75 y persistencia al recargar), consulta por servicio y redirección de producto antiguo. Sin desbordamiento horizontal ni errores de consola durante estas revisiones. Se verificaron los enlaces preparados sin abrir pagos ni enviar mensajes. La preferencia del sistema está implementada mediante `matchMedia` y CSS; su emulación no estaba disponible en el navegador de revisión.
 
-La dirección visual es una ilustración vectorial con volumen sugerido por gradientes, en negro volcánico, marfil y cobre. No reproduce líquidos ni texturas 3D fotorrealistas. Para elevar ese detalle se podrían sustituir las piezas por renders transparentes del grano en dos mitades, el filtro y la taza real de la marca, conservando la secuencia. `vercel.json` y la configuración de despliegue permanecen sin cambios; el build sigue generando `dist/` y no necesita un servidor persistente.
+La portada y las escenas de V60 y espresso usan ilustración vectorial con volumen sugerido por gradientes. La prensa francesa incorpora el render de Blender con vidrio, cobre y café, conservando el acabado del MP4 aprobado. `vercel.json` y la configuración de despliegue permanecen sin cambios; el build sigue generando `dist/` y no necesita un servidor persistente.
