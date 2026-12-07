@@ -1,0 +1,25 @@
+{
+  "frames": 192,
+  "fps": 24,
+  "duration_seconds": 8,
+  "lid_fixed_to_body": true,
+  "plunger_travel_m": 0.14000000059604645,
+  "stream_within_cup": true,
+  "final_jet_absent": true,
+  "camera_bounds": [
+    0.18516144156455994,
+    0.06524742394685745,
+    0.8877359628677368,
+    0.9614208936691284
+  ],
+  "mp4": {
+    "frames": 192,
+    "fps": 24,
+    "duration_seconds": 8,
+    "width": 1280,
+    "height": 720,
+    "decoded_final_frame": 192,
+    "decoded_pour_frame": 112,
+    "reproduccion_en_blender": true
+  }
+}
