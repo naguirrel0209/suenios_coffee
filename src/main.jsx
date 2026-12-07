@@ -10,6 +10,7 @@ import {coffees, coffeeBySlug, coffeeInquiry, coffeeName} from './catalog.js';
 import './style.css';
 import './storefront.css';
 import './catalog.css';
+import './palette.css';
 
 const CartContext = createContext(null);
 const navigation = [

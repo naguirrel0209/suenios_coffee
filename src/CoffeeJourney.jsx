@@ -19,45 +19,45 @@ function CoffeeScene() {
   const id = useId().replace(/:/g, '');
   return <svg className="journey-art" viewBox="0 0 600 640" fill="none" aria-hidden="true" focusable="false">
     <defs>
-      <linearGradient id={`${id}-bean`} x1="205" y1="120" x2="360" y2="350" gradientUnits="userSpaceOnUse"><stop stopColor="#ca9479"/><stop offset=".32" stopColor="#85523b"/><stop offset=".7" stopColor="#432a20"/><stop offset="1" stopColor="#281d18"/></linearGradient>
-      <linearGradient id={`${id}-ceramic`} x1="205" y1="430" x2="380" y2="540" gradientUnits="userSpaceOnUse"><stop stopColor="#fff8ee"/><stop offset=".48" stopColor="#d8c9b8"/><stop offset="1" stopColor="#9c8570"/></linearGradient>
-      <linearGradient id={`${id}-copper`} x1="215" y1="285" x2="380" y2="390" gradientUnits="userSpaceOnUse"><stop stopColor="#d4aa91"/><stop offset=".4" stopColor="#b98175"/><stop offset="1" stopColor="#654034"/></linearGradient>
-      <radialGradient id={`${id}-coffee`}><stop stopColor="#a16a3e"/><stop offset=".75" stopColor="#593421"/><stop offset="1" stopColor="#35251c"/></radialGradient>
+      <linearGradient id={`${id}-bean`} x1="205" y1="120" x2="360" y2="350" gradientUnits="userSpaceOnUse"><stop stopColor="color-mix(in srgb, var(--brand-cream) 35%, var(--brand-copper))"/><stop offset=".32" stopColor="color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-copper))"/><stop offset=".7" stopColor="color-mix(in srgb, var(--brand-espresso) 75%, var(--brand-copper))"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 90%, var(--brand-copper))"/></linearGradient>
+      <linearGradient id={`${id}-ceramic`} x1="205" y1="430" x2="380" y2="540" gradientUnits="userSpaceOnUse"><stop stopColor="var(--brand-cream)"/><stop offset=".48" stopColor="var(--brand-sand)"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))"/></linearGradient>
+      <linearGradient id={`${id}-copper`} x1="215" y1="285" x2="380" y2="390" gradientUnits="userSpaceOnUse"><stop stopColor="color-mix(in srgb, var(--brand-cream) 50%, var(--brand-copper))"/><stop offset=".4" stopColor="var(--brand-copper)"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 50%, var(--brand-copper))"/></linearGradient>
+      <radialGradient id={`${id}-coffee`}><stop stopColor="color-mix(in srgb, var(--brand-copper) 85%, var(--brand-coffee-field))"/><stop offset=".75" stopColor="color-mix(in srgb, var(--brand-espresso) 60%, var(--brand-copper))"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 85%, var(--brand-copper))"/></radialGradient>
     </defs>
-    <g className="journey-topography" stroke="#d8c9b8" strokeWidth=".7" opacity=".12">
+    <g className="journey-topography" stroke="var(--brand-sand)" strokeWidth=".7" opacity=".12">
       <ellipse cx="300" cy="325" rx="245" ry="265"/><ellipse cx="300" cy="325" rx="217" ry="235"/>
       <path d="M36 435 150 327 211 365 330 209 460 377 566 430M60 456 157 361 212 399 330 254 443 401 541 451"/>
     </g>
-    <g data-motion="shadow" className="journey-svg-part"><ellipse cx="300" cy="566" rx="139" ry="15" fill="#090b09"/></g>
+    <g data-motion="shadow" className="journey-svg-part"><ellipse cx="300" cy="566" rx="139" ry="15" fill="var(--brand-espresso)"/></g>
     <g data-motion="bean" className="journey-svg-part journey-bean">
       <g data-motion="left" className="journey-svg-part journey-bean-half">
-        <path d="M299 116C240 101 196 149 197 228C198 302 238 345 290 337C279 307 294 277 282 244C269 209 308 165 299 116Z" fill={`url(#${id}-bean)`} stroke="#a87358" strokeWidth="1.2"/>
-        <path d="M278 135C251 163 261 191 251 218S252 282 270 312M231 156C214 192 218 249 231 274" stroke="#e2b493" strokeOpacity=".25" strokeWidth="2"/>
-        <path d="M297 122C292 161 275 196 285 232S277 297 289 331" stroke="#241914" strokeWidth="5"/>
+        <path d="M299 116C240 101 196 149 197 228C198 302 238 345 290 337C279 307 294 277 282 244C269 209 308 165 299 116Z" fill={`url(#${id}-bean)`} stroke="color-mix(in srgb, var(--brand-copper) 90%, var(--brand-sand))" strokeWidth="1.2"/>
+        <path d="M278 135C251 163 261 191 251 218S252 282 270 312M231 156C214 192 218 249 231 274" stroke="color-mix(in srgb, var(--brand-cream) 55%, var(--brand-copper))" strokeOpacity=".25" strokeWidth="2"/>
+        <path d="M297 122C292 161 275 196 285 232S277 297 289 331" stroke="color-mix(in srgb, var(--brand-espresso) 95%, var(--brand-copper))" strokeWidth="5"/>
       </g>
       <g data-motion="right" className="journey-svg-part journey-bean-half">
-        <path d="M310 118C359 122 398 166 396 232C394 294 350 340 301 338C286 300 308 273 296 237C283 199 322 163 310 118Z" fill={`url(#${id}-bean)`} stroke="#a87358" strokeWidth="1.2"/>
-        <path d="M327 139C363 168 351 202 368 229S352 292 328 315M383 216L371 252M332 168L346 183" stroke="#e2b493" strokeOpacity=".2" strokeWidth="2"/>
-        <path d="M310 124C318 164 285 199 296 235S288 299 302 332" stroke="#d4aa91" strokeOpacity=".5" strokeWidth="2"/>
+        <path d="M310 118C359 122 398 166 396 232C394 294 350 340 301 338C286 300 308 273 296 237C283 199 322 163 310 118Z" fill={`url(#${id}-bean)`} stroke="color-mix(in srgb, var(--brand-copper) 90%, var(--brand-sand))" strokeWidth="1.2"/>
+        <path d="M327 139C363 168 351 202 368 229S352 292 328 315M383 216L371 252M332 168L346 183" stroke="color-mix(in srgb, var(--brand-cream) 55%, var(--brand-copper))" strokeOpacity=".2" strokeWidth="2"/>
+        <path d="M310 124C318 164 285 199 296 235S288 299 302 332" stroke="color-mix(in srgb, var(--brand-cream) 50%, var(--brand-copper))" strokeOpacity=".5" strokeWidth="2"/>
       </g>
     </g>
-    <g className="journey-particles">{Array.from({length: 28}, (_, i) => <g key={i} data-particle={i} className="journey-svg-part journey-particle"><ellipse cx="300" cy="225" rx={2 + i % 3} ry={3 + i % 4} fill={i % 3 === 0 ? '#d0a18b' : '#80543c'}/></g>)}</g>
+    <g className="journey-particles">{Array.from({length: 28}, (_, i) => <g key={i} data-particle={i} className="journey-svg-part journey-particle"><ellipse cx="300" cy="225" rx={2 + i % 3} ry={3 + i % 4} fill={i % 3 === 0 ? 'color-mix(in srgb, var(--brand-cream) 45%, var(--brand-copper))' : 'color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-copper))'}/></g>)}</g>
     <g data-motion="dripper" className="journey-svg-part journey-dripper">
-      <path d="M375 302C431 288 430 347 368 350" stroke="#b98175" strokeWidth="10"/>
-      <path d="M211 296H389L322 403H278Z" fill={`url(#${id}-copper)`} stroke="#c59680"/>
-      <path d="M231 307 282 389M255 309 291 392M280 310 300 393M307 310 309 391M336 307 317 390M365 305 326 380" stroke="#4d332c" strokeOpacity=".35" strokeWidth="3"/>
-      <ellipse cx="300" cy="296" rx="89" ry="18" fill="#d9bd9f"/><ellipse cx="300" cy="297" rx="75" ry="12" fill="#50372b"/>
-      <path d="M263 404H337" stroke="#b98175" strokeWidth="7" strokeLinecap="round"/>
+      <path d="M375 302C431 288 430 347 368 350" stroke="var(--brand-copper)" strokeWidth="10"/>
+      <path d="M211 296H389L322 403H278Z" fill={`url(#${id}-copper)`} stroke="color-mix(in srgb, var(--brand-copper) 55%, var(--brand-sand))"/>
+      <path d="M231 307 282 389M255 309 291 392M280 310 300 393M307 310 309 391M336 307 317 390M365 305 326 380" stroke="color-mix(in srgb, var(--brand-espresso) 65%, var(--brand-copper))" strokeOpacity=".35" strokeWidth="3"/>
+      <ellipse cx="300" cy="296" rx="89" ry="18" fill="color-mix(in srgb, var(--brand-cream) 60%, var(--brand-copper))"/><ellipse cx="300" cy="297" rx="75" ry="12" fill="color-mix(in srgb, var(--brand-espresso) 65%, var(--brand-copper))"/>
+      <path d="M263 404H337" stroke="var(--brand-copper)" strokeWidth="7" strokeLinecap="round"/>
     </g>
-    <g data-motion="stream" className="journey-svg-part journey-stream"><path d="M299 407C295 428 305 441 300 465" stroke="#bd8a59" strokeWidth="4" strokeLinecap="round"/></g>
+    <g data-motion="stream" className="journey-svg-part journey-stream"><path d="M299 407C295 428 305 441 300 465" stroke="color-mix(in srgb, var(--brand-copper) 80%, var(--brand-sand))" strokeWidth="4" strokeLinecap="round"/></g>
     <g data-motion="cup" className="journey-svg-part journey-cup">
-      <ellipse cx="300" cy="547" rx="127" ry="20" fill="#a08b76"/><ellipse cx="300" cy="542" rx="127" ry="20" fill="#ded0be"/>
-      <path d="M376 467C443 442 444 520 373 518" stroke="#c4b29e" strokeWidth="15"/>
+      <ellipse cx="300" cy="547" rx="127" ry="20" fill="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))"/><ellipse cx="300" cy="542" rx="127" ry="20" fill="color-mix(in srgb, var(--brand-sand) 95%, var(--brand-coffee-field))"/>
+      <path d="M376 467C443 442 444 520 373 518" stroke="color-mix(in srgb, var(--brand-espresso) 20%, var(--brand-sand))" strokeWidth="15"/>
       <path d="M211 465C211 519 239 543 300 543S389 519 389 465Z" fill={`url(#${id}-ceramic)`}/>
-      <ellipse cx="300" cy="465" rx="89" ry="27" fill="#f0e5d5"/>
-      <g data-motion="coffee" className="journey-svg-part journey-coffee"><ellipse cx="300" cy="465" rx="77" ry="20" fill={`url(#${id}-coffee)`}/><ellipse cx="300" cy="465" rx="67" ry="15" stroke="#d1a175" strokeOpacity=".45"/><path d="M267 465C282 450 302 479 330 460" stroke="#dbb58a" strokeWidth="2" strokeOpacity=".6"/></g>
-      <text x="300" y="515" textAnchor="middle" fill="#725444" fontSize="11" letterSpacing="4" fontFamily="Georgia, serif">SUEÑOS</text>
-      <g data-motion="steam" className="journey-svg-part journey-steam" stroke="#d8c9b8" strokeWidth="2" strokeLinecap="round"><path d="M276 418C253 390 296 381 277 353M303 411C281 381 327 369 307 334M329 417C311 395 348 380 335 358"/></g>
+      <ellipse cx="300" cy="465" rx="89" ry="27" fill="color-mix(in srgb, var(--brand-cream) 65%, var(--brand-sand))"/>
+      <g data-motion="coffee" className="journey-svg-part journey-coffee"><ellipse cx="300" cy="465" rx="77" ry="20" fill={`url(#${id}-coffee)`}/><ellipse cx="300" cy="465" rx="67" ry="15" stroke="color-mix(in srgb, var(--brand-copper) 55%, var(--brand-sand))" strokeOpacity=".45"/><path d="M267 465C282 450 302 479 330 460" stroke="color-mix(in srgb, var(--brand-cream) 50%, var(--brand-copper))" strokeWidth="2" strokeOpacity=".6"/></g>
+      <text x="300" y="515" textAnchor="middle" fill="var(--brand-espresso)" fontSize="11" letterSpacing="4" fontFamily="Georgia, serif">SUEÑOS</text>
+      <g data-motion="steam" className="journey-svg-part journey-steam" stroke="var(--brand-sand)" strokeWidth="2" strokeLinecap="round"><path d="M276 418C253 390 296 381 277 353M303 411C281 381 327 369 307 334M329 417C311 395 348 380 335 358"/></g>
     </g>
   </svg>;
 }

@@ -6,22 +6,22 @@ import './brew-guide.css';
 
 function Kettle({fill}) {
   return <g data-brew="kettle" className="brew-part brew-kettle">
-    <path d="M144 128C77 103 74 199 137 186" stroke="#a99983" strokeWidth="12"/>
-    <path d="M140 108H225L243 200Q180 224 122 200Z" fill={fill} stroke="#e1cdb5"/>
-    <path d="M224 167Q266 165 262 120Q269 105 283 124" stroke="#c8b19a" strokeWidth="10" strokeLinecap="round"/>
-    <path d="M137 108H225M178 91V105" stroke="#d8c9b8" strokeWidth="9" strokeLinecap="round"/>
+    <path d="M144 128C77 103 74 199 137 186" stroke="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-sand))" strokeWidth="12"/>
+    <path d="M140 108H225L243 200Q180 224 122 200Z" fill={fill} stroke="color-mix(in srgb, var(--brand-copper) 10%, var(--brand-sand))"/>
+    <path d="M224 167Q266 165 262 120Q269 105 283 124" stroke="color-mix(in srgb, var(--brand-copper) 35%, var(--brand-sand))" strokeWidth="10" strokeLinecap="round"/>
+    <path d="M137 108H225M178 91V105" stroke="var(--brand-sand)" strokeWidth="9" strokeLinecap="round"/>
   </g>;
 }
 
 function Cup({fill, small = false}) {
   return <g transform={small ? 'translate(245 195) scale(.65)' : undefined}>
-    <ellipse cx="340" cy="508" rx="104" ry="15" fill="#b8a38e"/>
-    <path d="M403 431C463 409 462 479 402 475" stroke="#c5b19a" strokeWidth="13"/>
+    <ellipse cx="340" cy="508" rx="104" ry="15" fill="color-mix(in srgb, var(--brand-espresso) 25%, var(--brand-sand))"/>
+    <path d="M403 431C463 409 462 479 402 475" stroke="color-mix(in srgb, var(--brand-espresso) 20%, var(--brand-sand))" strokeWidth="13"/>
     <path d="M266 431Q266 500 340 500Q414 500 414 431Z" fill={fill}/>
-    <ellipse cx="340" cy="431" rx="74" ry="22" fill="#f3e7d6"/>
-    <g data-brew="coffee" className="brew-part brew-coffee"><ellipse cx="340" cy="431" rx="63" ry="15" fill="#7d4a2c"/><path d="M298 431Q320 414 340 430T384 429" stroke="#d5ad7b" strokeWidth="2"/></g>
-    <text x="340" y="476" textAnchor="middle" fill="#725444" fontFamily="Georgia,serif" fontSize="10" letterSpacing="3">SUEÑOS</text>
-    <g data-brew="steam" className="brew-part brew-steam" stroke="#d8c9b8" strokeWidth="2" strokeLinecap="round"><path d="M322 391C304 370 338 358 323 338M345 389C328 367 367 354 347 328M368 393C353 373 383 364 369 344"/></g>
+    <ellipse cx="340" cy="431" rx="74" ry="22" fill="color-mix(in srgb, var(--brand-cream) 95%, var(--brand-copper))"/>
+    <g data-brew="coffee" className="brew-part brew-coffee"><ellipse cx="340" cy="431" rx="63" ry="15" fill="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-copper))"/><path d="M298 431Q320 414 340 430T384 429" stroke="color-mix(in srgb, var(--brand-cream) 45%, var(--brand-copper))" strokeWidth="2"/></g>
+    <text x="340" y="476" textAnchor="middle" fill="var(--brand-espresso)" fontFamily="Georgia,serif" fontSize="10" letterSpacing="3">SUEÑOS</text>
+    <g data-brew="steam" className="brew-part brew-steam" stroke="var(--brand-sand)" strokeWidth="2" strokeLinecap="round"><path d="M322 391C304 370 338 358 323 338M345 389C328 367 367 354 347 328M368 393C353 373 383 364 369 344"/></g>
   </g>;
 }
 
@@ -30,50 +30,50 @@ function BrewScene({method}) {
   const metal = `url(#${id}-metal)`, ceramic = `url(#${id}-ceramic)`;
   return <svg viewBox="0 0 600 600" className="brew-art" aria-hidden="true" focusable="false" fill="none">
     <defs>
-      <linearGradient id={`${id}-metal`} x1="150" y1="120" x2="390" y2="400" gradientUnits="userSpaceOnUse"><stop stopColor="#e1c7a8"/><stop offset=".5" stopColor="#9c7962"/><stop offset="1" stopColor="#584538"/></linearGradient>
-      <linearGradient id={`${id}-ceramic`} x1="270" y1="430" x2="420" y2="505" gradientUnits="userSpaceOnUse"><stop stopColor="#fff5e7"/><stop offset="1" stopColor="#b49c84"/></linearGradient>
+      <linearGradient id={`${id}-metal`} x1="150" y1="120" x2="390" y2="400" gradientUnits="userSpaceOnUse"><stop stopColor="color-mix(in srgb, var(--brand-cream) 70%, var(--brand-copper))"/><stop offset=".5" stopColor="color-mix(in srgb, var(--brand-espresso) 45%, var(--brand-sand))"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 75%, var(--brand-sand))"/></linearGradient>
+      <linearGradient id={`${id}-ceramic`} x1="270" y1="430" x2="420" y2="505" gradientUnits="userSpaceOnUse"><stop stopColor="var(--brand-cream)"/><stop offset="1" stopColor="color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-sand))"/></linearGradient>
       <clipPath id={`${id}-glass`}><rect x="230" y="245" width="142" height="225" rx="18"/></clipPath>
     </defs>
-    <circle cx="300" cy="305" r="238" stroke="#d8c9b8" strokeOpacity=".13"/>
-    <circle cx="300" cy="305" r="215" stroke="#d8c9b8" strokeOpacity=".06"/>
-    <ellipse cx="310" cy="537" rx="167" ry="14" fill="#101310"/>
+    <circle cx="300" cy="305" r="238" stroke="var(--brand-sand)" strokeOpacity=".13"/>
+    <circle cx="300" cy="305" r="215" stroke="var(--brand-sand)" strokeOpacity=".06"/>
+    <ellipse cx="310" cy="537" rx="167" ry="14" fill="var(--brand-espresso)"/>
     {method === 'v60' && <>
       <Kettle fill={metal}/>
-      <g data-brew="stream" className="brew-part brew-pour"><path d="M283 127Q315 163 340 246" stroke="#d8c9b8" strokeWidth="4" strokeLinecap="round"/></g>
-      <path d="M408 255C467 236 457 300 398 300" stroke="#b98175" strokeWidth="10"/>
-      <path d="M248 250H432L360 363H320Z" fill={metal} stroke="#c79d83"/>
-      <path d="M270 264 325 351M300 266 334 353M332 266 342 353M365 266 351 350M401 261 360 349" stroke="#e2b294" strokeOpacity=".35" strokeWidth="3"/>
-      <ellipse cx="340" cy="250" rx="92" ry="20" fill="#e0cbb1"/><ellipse cx="340" cy="250" rx="78" ry="13" fill="#593b28"/>
-      <g data-brew="bloom" className="brew-part brew-bloom"><ellipse cx="340" cy="249" rx="61" ry="10" fill="#a7794a"/><ellipse cx="325" cy="247" rx="17" ry="4" stroke="#d5b690"/></g>
-      <path d="M306 365H373" stroke="#b98175" strokeWidth="6" strokeLinecap="round"/>
-      <g data-brew="drip" className="brew-part brew-drip"><path d="M340 368V424" stroke="#b67c49" strokeWidth="4" strokeLinecap="round"/></g>
+      <g data-brew="stream" className="brew-part brew-pour"><path d="M283 127Q315 163 340 246" stroke="var(--brand-sand)" strokeWidth="4" strokeLinecap="round"/></g>
+      <path d="M408 255C467 236 457 300 398 300" stroke="var(--brand-copper)" strokeWidth="10"/>
+      <path d="M248 250H432L360 363H320Z" fill={metal} stroke="color-mix(in srgb, var(--brand-cream) 40%, var(--brand-copper))"/>
+      <path d="M270 264 325 351M300 266 334 353M332 266 342 353M365 266 351 350M401 261 360 349" stroke="color-mix(in srgb, var(--brand-cream) 55%, var(--brand-copper))" strokeOpacity=".35" strokeWidth="3"/>
+      <ellipse cx="340" cy="250" rx="92" ry="20" fill="color-mix(in srgb, var(--brand-copper) 15%, var(--brand-sand))"/><ellipse cx="340" cy="250" rx="78" ry="13" fill="color-mix(in srgb, var(--brand-espresso) 60%, var(--brand-copper))"/>
+      <g data-brew="bloom" className="brew-part brew-bloom"><ellipse cx="340" cy="249" rx="61" ry="10" fill="color-mix(in srgb, var(--brand-cream) 5%, var(--brand-copper))"/><ellipse cx="325" cy="247" rx="17" ry="4" stroke="color-mix(in srgb, var(--brand-copper) 35%, var(--brand-sand))"/></g>
+      <path d="M306 365H373" stroke="var(--brand-copper)" strokeWidth="6" strokeLinecap="round"/>
+      <g data-brew="drip" className="brew-part brew-drip"><path d="M340 368V424" stroke="color-mix(in srgb, var(--brand-copper) 90%, var(--brand-sand))" strokeWidth="4" strokeLinecap="round"/></g>
       <Cup fill={ceramic}/>
     </>}
     {method === 'french' && <>
       <Kettle fill={metal}/>
-      <g data-brew="stream" className="brew-part brew-pour"><path d="M283 127Q306 161 305 272" stroke="#d8c9b8" strokeWidth="4" strokeLinecap="round"/></g>
-      <path d="M381 268C461 235 464 419 380 403" stroke="#a0846d" strokeWidth="15"/>
-      <rect x="222" y="236" width="158" height="241" rx="20" fill="#e9e1d5" fillOpacity=".08" stroke="#c5b4a0" strokeWidth="3"/>
+      <g data-brew="stream" className="brew-part brew-pour"><path d="M283 127Q306 161 305 272" stroke="var(--brand-sand)" strokeWidth="4" strokeLinecap="round"/></g>
+      <path d="M381 268C461 235 464 419 380 403" stroke="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))" strokeWidth="15"/>
+      <rect x="222" y="236" width="158" height="241" rx="20" fill="color-mix(in srgb, var(--brand-cream) 95%, var(--brand-espresso))" fillOpacity=".08" stroke="color-mix(in srgb, var(--brand-espresso) 20%, var(--brand-sand))" strokeWidth="3"/>
       <g clipPath={`url(#${id}-glass)`}>
-        <g data-brew="water" className="brew-part brew-water"><rect x="230" y="268" width="142" height="204" fill="#845535"/><ellipse cx="301" cy="268" rx="71" ry="8" fill="#c09a68"/></g>
-        <g data-brew="grounds" className="brew-part brew-grounds">{Array.from({length:20},(_,i)=><circle key={i} cx={244+(i*31)%116} cy={419+(i*13)%36} r={2+i%3} fill="#36281d"/>)}</g>
+        <g data-brew="water" className="brew-part brew-water"><rect x="230" y="268" width="142" height="204" fill="color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-copper))"/><ellipse cx="301" cy="268" rx="71" ry="8" fill="color-mix(in srgb, var(--brand-copper) 65%, var(--brand-sand))"/></g>
+        <g data-brew="grounds" className="brew-part brew-grounds">{Array.from({length:20},(_,i)=><circle key={i} cx={244+(i*31)%116} cy={419+(i*13)%36} r={2+i%3} fill="color-mix(in srgb, var(--brand-espresso) 80%, var(--brand-copper))"/>)}</g>
       </g>
-      <path d="M238 253V446" stroke="#fff8ef" strokeOpacity=".3" strokeWidth="5"/>
-      <g data-brew="plunger" className="brew-part"><path d="M301 128V319" stroke="#d8c9b8" strokeWidth="5"/><ellipse cx="301" cy="321" rx="73" ry="10" fill={metal}/><rect x="277" y="116" width="48" height="15" rx="7" fill="#b98175"/></g>
-      <path d="M223 235Q300 210 381 235" stroke="#a48b75" strokeWidth="12"/><rect x="220" y="472" width="162" height="16" rx="6" fill={metal}/>
+      <path d="M238 253V446" stroke="var(--brand-cream)" strokeOpacity=".3" strokeWidth="5"/>
+      <g data-brew="plunger" className="brew-part"><path d="M301 128V319" stroke="var(--brand-sand)" strokeWidth="5"/><ellipse cx="301" cy="321" rx="73" ry="10" fill={metal}/><rect x="277" y="116" width="48" height="15" rx="7" fill="var(--brand-copper)"/></g>
+      <path d="M223 235Q300 210 381 235" stroke="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))" strokeWidth="12"/><rect x="220" y="472" width="162" height="16" rx="6" fill={metal}/>
       <g data-brew="serve" className="brew-part brew-serve"><Cup fill={ceramic} small/></g>
     </>}
     {method === 'espresso' && <>
-      <path d="M160 157Q160 136 183 136H410Q430 136 430 157V430H160Z" fill="#2f3430" stroke="#797b6d"/>
+      <path d="M160 157Q160 136 183 136H410Q430 136 430 157V430H160Z" fill="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-coffee-field))" stroke="color-mix(in srgb, var(--brand-cream) 45%, var(--brand-espresso))"/>
       <path d="M160 168H430V267H160Z" fill={metal}/>
-      <circle cx="363" cy="215" r="22" fill="#eee3d2"/><path d="M363 215 374 201" stroke="#725444" strokeWidth="3"/><circle cx="217" cy="215" r="9" stroke="#e9d1b2" strokeWidth="2"/>
-      <path d="M286 267H365V302H286Z" fill="#7d6e5b"/><path d="M411 286 423 366" stroke="#c8b9a5" strokeWidth="6"/>
-      <g data-brew="portafilter" className="brew-part brew-portafilter"><path d="M293 305H366L355 329H305Z" fill={metal}/><path d="M294 315H218" stroke="#725444" strokeWidth="15" strokeLinecap="round"/><ellipse cx="329" cy="305" rx="37" ry="8" fill="#62432e"/></g>
-      <g data-brew="tamper" className="brew-part"><path d="M330 216V250" stroke="#c6b198" strokeWidth="12"/><ellipse cx="330" cy="254" rx="30" ry="8" fill="#dfc5a5"/><rect x="314" y="201" width="32" height="21" rx="8" fill="#725444"/></g>
-      <g data-brew="stream" className="brew-part brew-espresso-stream"><path d="M321 330Q317 365 323 412M338 330Q342 365 336 412" stroke="#bc8752" strokeWidth="3" strokeLinecap="round"/></g>
+      <circle cx="363" cy="215" r="22" fill="color-mix(in srgb, var(--brand-cream) 55%, var(--brand-sand))"/><path d="M363 215 374 201" stroke="var(--brand-espresso)" strokeWidth="3"/><circle cx="217" cy="215" r="9" stroke="color-mix(in srgb, var(--brand-cream) 75%, var(--brand-copper))" strokeWidth="2"/>
+      <path d="M286 267H365V302H286Z" fill="color-mix(in srgb, var(--brand-espresso) 55%, var(--brand-sand))"/><path d="M411 286 423 366" stroke="color-mix(in srgb, var(--brand-espresso) 15%, var(--brand-sand))" strokeWidth="6"/>
+      <g data-brew="portafilter" className="brew-part brew-portafilter"><path d="M293 305H366L355 329H305Z" fill={metal}/><path d="M294 315H218" stroke="var(--brand-espresso)" strokeWidth="15" strokeLinecap="round"/><ellipse cx="329" cy="305" rx="37" ry="8" fill="color-mix(in srgb, var(--brand-espresso) 50%, var(--brand-copper))"/></g>
+      <g data-brew="tamper" className="brew-part"><path d="M330 216V250" stroke="color-mix(in srgb, var(--brand-copper) 35%, var(--brand-sand))" strokeWidth="12"/><ellipse cx="330" cy="254" rx="30" ry="8" fill="color-mix(in srgb, var(--brand-cream) 65%, var(--brand-copper))"/><rect x="314" y="201" width="32" height="21" rx="8" fill="var(--brand-espresso)"/></g>
+      <g data-brew="stream" className="brew-part brew-espresso-stream"><path d="M321 330Q317 365 323 412M338 330Q342 365 336 412" stroke="color-mix(in srgb, var(--brand-cream) 15%, var(--brand-copper))" strokeWidth="3" strokeLinecap="round"/></g>
       <Cup fill={ceramic}/>
       <path d="M159 511H433V525H159Z" fill={metal}/>
-      <path d="M184 515H407" stroke="#5c4b3c" strokeDasharray="3 8" strokeWidth="3"/>
+      <path d="M184 515H407" stroke="color-mix(in srgb, var(--brand-copper) 30%, var(--brand-coffee-field))" strokeDasharray="3 8" strokeWidth="3"/>
     </>}
   </svg>;
 }
