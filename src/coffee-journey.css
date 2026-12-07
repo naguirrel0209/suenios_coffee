@@ -39,7 +39,7 @@
   .journey-toolbar{align-items:start;padding:22px 0;flex-direction:column;gap:14px}
   .journey-toolbar>div{width:100%;justify-content:space-between;gap:10px}
   .journey-layout{display:block}
-  .journey-stage{top:75px;height:43svh;min-height:245px;max-height:400px;z-index:2;background:var(--brand-espresso);border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
+  .journey-stage{top:var(--site-header-height);height:43svh;min-height:245px;max-height:400px;z-index:2;background:var(--brand-espresso);border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
   .journey-art{width:auto;max-width:100%;height:100%;max-height:340px}
   .journey-caption{font-size:8px;min-height:24px;padding:0 0 12px}
   .journey-track{margin-bottom:12px}

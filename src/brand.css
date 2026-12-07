@@ -1,8 +1,8 @@
-/* The full official mark is at least 160 px wide, with one S-height of clear space. */
+/* Compact logo sizing explicitly requested by the user after reviewing the full-size mark. */
 :root {
-  --site-header-height: 168px;
-  --brand-logo-width: 164px;
-  --brand-logo-clear-space: 22px;
+  --site-header-height: 92px;
+  --brand-logo-width: 92px;
+  --brand-logo-clear-space: 12px;
 }
 
 header {
@@ -30,15 +30,24 @@ header {
 }
 
 .footer-brand.brand-mark {
+  --brand-logo-width: 128px;
+  --brand-logo-clear-space: 16px;
   flex-direction: column;
   align-items: center;
   width: max-content;
   max-width: 100%;
 }
 
+.hero-copy h1 {
+  font-size: clamp(38px, 4.4vw, 64px);
+  text-wrap: balance;
+}
+
 .mobile-nav {
-  top: var(--site-header-height);
-  max-height: calc(100svh - var(--site-header-height));
+  position: absolute;
+  top: 100%;
+  /* Leave room for the announcement, and scroll the menu on short screens. */
+  max-height: calc(100svh - var(--site-header-height) - 60px);
 }
 
 #coffee-collections {
@@ -46,6 +55,16 @@ header {
 }
 
 @media (min-width: 701px) {
+  .hero-image {
+    height: auto;
+    min-height: 680px;
+  }
+
+  .hero-image img {
+    position: absolute;
+    inset: 0;
+  }
+
   .journey-stage, .brew-visual {
     top: calc(var(--site-header-height) + 20px);
     height: calc(100svh - var(--site-header-height) - 40px);
@@ -54,7 +73,7 @@ header {
 
 @media (max-width: 700px) {
   :root {
-    --site-header-height: 75px;
+    --site-header-height: 68px;
   }
 
   header .brand-mark {
@@ -63,8 +82,8 @@ header {
   }
 
   header .brand-mark img {
-    width: 68px;
-    height: 68px;
+    width: 56px;
+    height: 56px;
   }
 
   .footer-brand.brand-mark > span {
