@@ -20,7 +20,7 @@ function Cup({fill, small = false}) {
     <path d="M266 431Q266 500 340 500Q414 500 414 431Z" fill={fill}/>
     <ellipse cx="340" cy="431" rx="74" ry="22" fill="color-mix(in srgb, var(--brand-cream) 95%, var(--brand-copper))"/>
     <g data-brew="coffee" className="brew-part brew-coffee"><ellipse cx="340" cy="431" rx="63" ry="15" fill="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-copper))"/><path d="M298 431Q320 414 340 430T384 429" stroke="color-mix(in srgb, var(--brand-cream) 45%, var(--brand-copper))" strokeWidth="2"/></g>
-    <text x="340" y="476" textAnchor="middle" fill="var(--brand-espresso)" fontFamily="Georgia,serif" fontSize="10" letterSpacing="3">SUEÑOS</text>
+    <text x="340" y="476" textAnchor="middle" fill="var(--brand-espresso)" fontFamily="var(--font-display)" fontWeight="500" fontSize="10" letterSpacing="3">SUEÑOS</text>
     <g data-brew="steam" className="brew-part brew-steam" stroke="var(--brand-sand)" strokeWidth="2" strokeLinecap="round"><path d="M322 391C304 370 338 358 323 338M345 389C328 367 367 354 347 328M368 393C353 373 383 364 369 344"/></g>
   </g>;
 }

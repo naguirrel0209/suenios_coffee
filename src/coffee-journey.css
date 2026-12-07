@@ -27,7 +27,7 @@
 .journey-track>span{display:block;height:100%;width:100%;background:var(--brand-copper);transform:scaleX(0);transform-origin:left}
 .journey-chapters{grid-column:1;grid-row:1}
 .journey-chapter{min-height:85svh;display:flex;flex-direction:column;align-items:start;justify-content:center;padding:70px 0;position:relative}
-.journey-number{font:italic 44px 'Playfair Display',Georgia,serif;color:var(--color-copper-light);margin-bottom:26px}
+.journey-number{font:italic 500 44px var(--font-display);color:var(--color-copper-light);margin-bottom:26px}
 .journey-chapter h2{font-size:clamp(36px,3.8vw,60px);max-width:520px;margin-bottom:24px}
 .journey-chapter p{color:var(--brand-sand);max-width:400px;margin-bottom:32px}
 .journey-chapter .text-link{white-space:normal;line-height:1.8;color:var(--brand-cream)}

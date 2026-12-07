@@ -56,7 +56,7 @@ function CoffeeScene() {
       <path d="M211 465C211 519 239 543 300 543S389 519 389 465Z" fill={`url(#${id}-ceramic)`}/>
       <ellipse cx="300" cy="465" rx="89" ry="27" fill="color-mix(in srgb, var(--brand-cream) 65%, var(--brand-sand))"/>
       <g data-motion="coffee" className="journey-svg-part journey-coffee"><ellipse cx="300" cy="465" rx="77" ry="20" fill={`url(#${id}-coffee)`}/><ellipse cx="300" cy="465" rx="67" ry="15" stroke="color-mix(in srgb, var(--brand-copper) 55%, var(--brand-sand))" strokeOpacity=".45"/><path d="M267 465C282 450 302 479 330 460" stroke="color-mix(in srgb, var(--brand-cream) 50%, var(--brand-copper))" strokeWidth="2" strokeOpacity=".6"/></g>
-      <text x="300" y="515" textAnchor="middle" fill="var(--brand-espresso)" fontSize="11" letterSpacing="4" fontFamily="Georgia, serif">SUEÑOS</text>
+      <text x="300" y="515" textAnchor="middle" fill="var(--brand-espresso)" fontSize="11" letterSpacing="4" fontFamily="var(--font-display)" fontWeight="500">SUEÑOS</text>
       <g data-motion="steam" className="journey-svg-part journey-steam" stroke="var(--brand-sand)" strokeWidth="2" strokeLinecap="round"><path d="M276 418C253 390 296 381 277 353M303 411C281 381 327 369 307 334M329 417C311 395 348 380 335 358"/></g>
     </g>
   </svg>;

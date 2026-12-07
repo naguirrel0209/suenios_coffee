@@ -1,0 +1,28 @@
+/* Official type families and weights from the 2026 brand manual. */
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', Arial, sans-serif;
+  font-family: var(--font-body);
+  font-weight: 300;
+}
+
+strong, b, button, .button, .text-link, label {
+  font-weight: 600;
+}
+
+h1, h2, h3, .footer-brand, .catalog-tasting, .method-grid strong,
+.faq-item button, .faq-item summary, .cart-row a, .empty p:first-child {
+  font-weight: 500;
+}
+
+/* Utility headings in the footer use the text family and SemiBold. */
+.footer-grid h3 {
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.price, .service-price, .brew-results strong, .brew-calculator input,
+.catalog-facts dd {
+  font-family: var(--font-body);
+  font-weight: 600;
+}

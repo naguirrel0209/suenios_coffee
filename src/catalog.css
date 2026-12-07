@@ -14,7 +14,7 @@
 .catalog-detail .detail-grid{column-gap:8%;row-gap:32px}
 .catalog-detail-image img{object-fit:contain}
 .catalog-thumbs{flex-wrap:wrap}.catalog-thumbs button{background:var(--brand-espresso);width:72px;height:96px}.catalog-thumbs img{object-fit:contain}
-.catalog-tasting{font-family:'Playfair Display',Georgia,serif;font-size:23px!important;color:var(--color-muted)}
+.catalog-tasting{font-family:var(--font-display);font-size:23px!important;color:var(--color-muted)}
 .catalog-facts{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;border-block:1px solid var(--color-line);padding:24px 0;margin:24px 0}
 .catalog-facts dt{font-size:12px;letter-spacing:.1em;color:var(--color-accent-text);margin-bottom:8px}.catalog-facts dd{font-size:16px;line-height:1.6;margin:0}
 .catalog-inquiry{margin:30px 0}.catalog-inquiry .price{font-size:28px}.catalog-inquiry>p:last-child{margin-top:16px;font-size:14px}

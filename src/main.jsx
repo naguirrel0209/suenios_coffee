@@ -11,6 +11,7 @@ import './style.css';
 import './storefront.css';
 import './catalog.css';
 import './palette.css';
+import './typography.css';
 
 const CartContext = createContext(null);
 const navigation = [
