@@ -29,6 +29,20 @@ header {
   object-fit: contain;
 }
 
+.brand-mark > .brand-endorsement {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.brand-mark .brand-endorsement img {
+  width: 80px;
+  height: auto;
+}
+
+.footer-brand.brand-mark .brand-endorsement img {
+  width: 96px;
+}
+
 .footer-brand.brand-mark {
   --brand-logo-width: 128px;
   --brand-logo-clear-space: 16px;
