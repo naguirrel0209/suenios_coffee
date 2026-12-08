@@ -1,0 +1,39 @@
+C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\verificar-video.py:12: DeprecationWarning: 'MovieStrip.frame_duration' is expected to be removed in Blender 6.0
+  assert movie.frame_duration==384,movie.frame_duration
+00:02.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\.qa-video-omoov4qi\0090.png'
+00:02.109  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\.qa-video-omoov4qi\0150.png'
+00:02.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\.qa-video-omoov4qi\0250.png'
+00:02.203  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\.qa-video-omoov4qi\0384.png'
+C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\verificar-video.py:23: DeprecationWarning: 'MovieStrip.frame_duration' is expected to be removed in Blender 6.0
+  result={'passed':all(x['passed'] for x in checks),'decoded_frames':checks,'duration_frames':movie.frame_duration}
+BlenderMCP addon registered
+{
+  "passed": true,
+  "decoded_frames": [
+    {
+      "frame": 90,
+      "mean_absolute_rgb_error": 0.002173,
+      "passed": true
+    },
+    {
+      "frame": 150,
+      "mean_absolute_rgb_error": 0.002219,
+      "passed": true
+    },
+    {
+      "frame": 250,
+      "mean_absolute_rgb_error": 0.002735,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "mean_absolute_rgb_error": 0.002023,
+      "passed": true
+    }
+  ],
+  "duration_frames": 384
+}
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

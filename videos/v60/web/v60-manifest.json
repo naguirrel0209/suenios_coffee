@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "brand": "Sueños Coffee",
+  "method": "v60",
+  "editable": "../v60-suenos.blend",
+  "preview": "../v60-preview.mp4",
+  "fps": 24,
+  "width": 768,
+  "height": 768,
+  "frameStart": 1,
+  "frameEnd": 384,
+  "durationSeconds": 16,
+  "framePattern": "frames/v60-{frame:04}.webp",
+  "poster": "v60-poster.webp",
+  "progressFormula": "1 + round(clamp(progress, 0, 1) * 383)",
+  "playback": "scroll-controlled, reversible, hold when stopped; no autoplay",
+  "reducedMotion": "poster; all four original text instructions remain visible",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Prepara el filtro",
+      "frameStart": 1,
+      "frameEnd": 96,
+      "videoStart": 0,
+      "videoEnd": 4
+    },
+    {
+      "id": 2,
+      "title": "Deja florecer",
+      "frameStart": 97,
+      "frameEnd": 192,
+      "videoStart": 4,
+      "videoEnd": 8
+    },
+    {
+      "id": 3,
+      "title": "Vierte con intención",
+      "frameStart": 193,
+      "frameEnd": 288,
+      "videoStart": 8,
+      "videoEnd": 12
+    },
+    {
+      "id": 4,
+      "title": "Deja filtrar y disfruta",
+      "frameStart": 289,
+      "frameEnd": 384,
+      "videoStart": 12,
+      "videoEnd": 16
+    }
+  ],
+  "recipe": {
+    "coffeeGrams": 20,
+    "brewWaterGrams": 320,
+    "bloomWaterGrams": 60,
+    "mainWaterGrams": 260,
+    "rinseWaterMillilitres": 80,
+    "grind": "media",
+    "temperatureCelsius": [
+      92,
+      96
+    ],
+    "realTimeSeconds": [
+      150,
+      180
+    ],
+    "illustrativeBeverageMillilitres": 280,
+    "estimatedRetentionGrams": 40
+  },
+  "integration": {
+    "status": "prepared; not installed in website",
+    "currentFormat": "SVG viewBox 0 0 600 600",
+    "fit": "contain",
+    "sourceFiles": [
+      "src/BrewGuide.jsx",
+      "src/brew-model.js",
+      "src/brew-guide.css"
+    ],
+    "breakpointPixels": 700
+  },
+  "render": {
+    "engine": "Cycles",
+    "samples": 40,
+    "denoising": true,
+    "colorManagement": "AgX",
+    "imageFormat": "WebP",
+    "quality": 90
+  },
+  "simulation": "deterministic animated geometry; no fluid cache",
+  "textInRender": false
+}

@@ -1,0 +1,43 @@
+"""Codifica la vista previa desde los WebP ya renderizados, sin volver a renderizar 3D."""
+import bpy,json
+from pathlib import Path
+OUT=Path(__file__).resolve().parent
+paths=[OUT/'web'/'frames'/('v60-%04d.webp'%f) for f in range(1,385)]
+assert all(p.exists() and p.stat().st_size>1000 for p in paths),'Faltan fotogramas'
+sc=bpy.data.scenes.new('Codificación temporal · V60')
+sc.render.resolution_x=sc.render.resolution_y=768
+sc.render.resolution_percentage=100;sc.render.fps=24
+sc.frame_start=1;sc.frame_end=384
+try:sc.view_settings.view_transform='Standard'
+except (TypeError,ValueError):pass
+sc.view_settings.exposure=0;sc.view_settings.gamma=1
+ed=sc.sequence_editor_create();strips=ed.strips if hasattr(ed,'strips') else ed.sequences
+strip=strips.new_image('V60 · fotogramas renderizados',str(paths[0]),channel=1,frame_start=1)
+for p in paths[1:]:strip.elements.append(p.name)
+strip.frame_final_duration=384
+sc.render.image_settings.media_type='VIDEO'
+sc.render.image_settings.file_format='FFMPEG'
+sc.render.ffmpeg.format='MPEG4';sc.render.ffmpeg.codec='H264'
+sc.render.ffmpeg.constant_rate_factor='HIGH';sc.render.ffmpeg.ffmpeg_preset='GOOD'
+sc.render.ffmpeg.gopsize=24;sc.render.ffmpeg.use_max_b_frames=False
+sc.render.filepath=str(OUT/'v60-preview.mp4')
+bpy.ops.render.render(animation=True,scene=sc.name)
+print('PREVIEW_EXPORTED',flush=True)
+# Póster idéntico al último fotograma, listo para movimiento reducido.
+import shutil
+shutil.copy2(paths[-1],OUT/'web'/'v60-poster.webp')
+# Contacto cuadrado 2x2: cada celda corresponde a un paso. Sin títulos incrustados.
+import numpy as np
+size=768;canvas=np.ones((size*2,size*2,4),dtype=np.float32)
+for idx,f in enumerate([90,150,250,384]):
+    img=bpy.data.images.load(str(paths[f-1]),check_existing=False)
+    buf=np.empty(size*size*4,dtype=np.float32);img.pixels.foreach_get(buf)
+    pix=buf.reshape(size,size,4)
+    row=1-idx//2;col=idx%2
+    canvas[row*size:(row+1)*size,col*size:(col+1)*size,:]=pix
+    bpy.data.images.remove(img)
+contact=bpy.data.images.new('V60 · cuatro pasos',width=size*2,height=size*2)
+contact.pixels.foreach_set(canvas.ravel())
+contact.filepath_raw=str(OUT/'v60-cuatro-pasos.png');contact.file_format='PNG';contact.save()
+print('CONTACT_EXPORTED',flush=True)
+# Nada de esta escena temporal se guarda en el editable.

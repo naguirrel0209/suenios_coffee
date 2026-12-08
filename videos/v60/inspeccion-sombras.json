@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "range": [
+    70,
+    315
+  ],
+  "frames_checked": 246,
+  "dark_artifacts": [],
+  "min_paper_median": 0.76078
+}

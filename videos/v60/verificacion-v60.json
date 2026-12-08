@@ -1,0 +1,149 @@
+{
+  "one_scene": true,
+  "frames_fps_resolution": true,
+  "one_of_each_equipment": true,
+  "four_step_markers": true,
+  "all_streams_reach_vessel": true,
+  "max_endpoint_error_units": 0,
+  "step_boundary_levels": [
+    {
+      "frames": [
+        96,
+        97
+      ],
+      "server_ml": [
+        0,
+        0
+      ],
+      "cup_ml": [
+        0,
+        0
+      ],
+      "level_delta": 0.0
+    },
+    {
+      "frames": [
+        192,
+        193
+      ],
+      "server_ml": [
+        22,
+        22
+      ],
+      "cup_ml": [
+        0,
+        0
+      ],
+      "level_delta": 0.0
+    },
+    {
+      "frames": [
+        288,
+        289
+      ],
+      "server_ml": [
+        250,
+        250
+      ],
+      "cup_ml": [
+        0,
+        0
+      ],
+      "level_delta": 0.0
+    }
+  ],
+  "continuous_boundaries": true,
+  "rinse_discarded_before_coffee": true,
+  "brew_water_320_g": true,
+  "final_server_empty": true,
+  "final_cup_280_ml": true,
+  "40_g_estimated_retention": true,
+  "no_external_textures": true,
+  "no_rendered_titles_or_quantities": true,
+  "rinse_is_clear_then_coffee": true,
+  "framing": [
+    {
+      "frame": 1,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 1,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 45,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 45,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 96,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 96,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 150,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 150,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 250,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 250,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 318,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 318,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 350,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 350,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    },
+    {
+      "frame": 384,
+      "object": "Taza · porcelana crema",
+      "in_frame": true
+    },
+    {
+      "frame": 384,
+      "object": "Jarra de borosilicato · pared y fondo",
+      "in_frame": true
+    }
+  ],
+  "cup_and_server_in_frame": true,
+  "failures": [],
+  "passed": true
+}
