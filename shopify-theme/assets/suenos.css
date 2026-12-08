@@ -502,7 +502,7 @@ header {
 /* Las secciones de Shopify envuelven la cabecera: la envoltura es la que queda fija al hacer scroll. */
 .section-header{position:sticky;top:0;z-index:10}
 .section-header header{position:relative}
-.mobile-nav[hidden],.overlay[hidden],.prepared-inquiry[hidden],.purchase-error[hidden],[data-brew-visual][hidden],[data-brew-panel][hidden]{display:none}
+.mobile-nav[hidden],.overlay[hidden],.prepared-inquiry[hidden],[data-contact-share][hidden],.purchase-error[hidden],[data-brew-visual][hidden],[data-brew-panel][hidden]{display:none}
 .language-form{display:contents}
 a.cart-button{display:inline-block;line-height:1}
 .purchase-error{color:var(--brand-copper);font-size:13px;margin-top:10px}

@@ -476,26 +476,29 @@
 
   /* ---------- Contacto: mensaje preparado, sin envío de datos ---------- */
   function initContact(root) {
-    const form = root.querySelector('[data-contact-form]');
+    const form = root.querySelector('form');
     const subject = root.querySelector('[data-contact-subject]');
     const result = root.querySelector('[data-contact-result]');
+    const share = root.querySelector('[data-contact-share]');
     const prepared = root.querySelector('[data-contact-prepared]');
     const whatsapp = root.querySelector('[data-contact-whatsapp]');
     const copy = root.querySelector('[data-contact-copy]');
+    const storageKey = 'suenos-inquiry';
     const interest = new URLSearchParams(window.location.search).get('interest');
     if (interest && [...subject.options].some(option => option.value === interest)) subject.value = interest;
     const link = text => `https://wa.me/${theme.whatsapp}?text=${encodeURIComponent(text)}`;
     const resetCopy = () => {copy.textContent = strings.copy;};
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      const data = new FormData(form);
+    const show = text => {prepared.value = text; whatsapp.href = link(text); share.hidden = false; resetCopy();};
+    let saved = null;
+    try {saved = sessionStorage.getItem(storageKey); sessionStorage.removeItem(storageKey);} catch {}
+    if (!result.hidden && saved) {show(saved); result.scrollIntoView({block: 'center'});}
+    form.addEventListener('submit', () => {
       const label = subject.options[subject.selectedIndex].text;
-      let text = root.dataset.template.replace('[name]', data.get('name')).replace('[subject]', label).replace('[message]', data.get('message'));
-      if (data.get('email')) text += `\n${root.dataset.emailLine.replace('[email]', data.get('email'))}`;
-      prepared.value = text;
-      whatsapp.href = link(text);
-      result.hidden = false;
-      resetCopy();
+      const email = root.querySelector('[data-contact-email]').value;
+      let text = root.dataset.template.replace('[name]', root.querySelector('[data-contact-name]').value).replace('[subject]', label).replace('[message]', root.querySelector('[data-contact-message]').value);
+      if (email) text += `\n${root.dataset.emailLine.replace('[email]', email)}`;
+      root.querySelector('[data-contact-body]').value = text;
+      try {sessionStorage.setItem(storageKey, text);} catch {}
     });
     prepared.addEventListener('input', () => {whatsapp.href = link(prepared.value); resetCopy();});
     copy.addEventListener('click', async () => {
@@ -503,6 +506,7 @@
       catch {resetCopy();}
     });
   }
+
 
   const start = () => {
     initMenu();
