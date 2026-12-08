@@ -16,6 +16,7 @@ Se corrigen los apoyos del V60 sobre la jarra y del equipo sobre la mesa. La sup
 
 - `v60-suenos.blend`: una escena editable, cámara y luces de estudio, materiales procedurales, cuatro tramos marcados. No requiere modelos, fuentes, texturas ni cachés externos.
 - `v60-preview.mp4`: vista previa completa, H.264, 768 × 768, 24 fps, 16 segundos, sin audio.
+- `desktop/v60-desktop.mp4`: derivado panorámico de escritorio, 1920 × 864, con los mismos 384 fotogramas y rangos de pasos. `crear-panoramica.py` extiende el fondo de estudio y compone los fotogramas originales; no modifica el editable. Se copia a `public/assets/v60/` junto a su imagen inicial.
 - `v60-cuatro-pasos.png`: contacto 2 × 2; orden de lectura de izquierda a derecha y de arriba abajo.
 - `revisar-v60.html`: revisión local con video, saltos a cada paso y deslizador reversible de fotogramas. Abrir directamente en el navegador; no requiere instalación ni modifica la web.
 - `web/frames/v60-0001.webp` … `v60-0384.webp`: secuencia web a 768 × 768, calidad 90. Un archivo por fotograma para avanzar y retroceder sin depender de seeks de video.
@@ -53,7 +54,7 @@ Revisión de `src/BrewGuide.jsx`, `src/brew-model.js` y `src/brew-guide.css` ant
 - Hasta 700 px: visual sticky encima del texto, altura 42svh, mínimo 250 y máximo 390 px; arte máximo 345 px. Cada instrucción ocupa al menos 63svh.
 - La cabecera real se mide en cada dibujo, normalmente 92 px en escritorio y 68 px en móvil. El modo reducido o la desactivación manual usa progreso 1 y conserva los cuatro textos sin recorrido extendido.
 
-La integración actual sustituye la representación visual del V60 por un MP4 pausado que sigue el scroll, dentro de una escena amplia y sticky. La nota del paso activo ocupa el margen derecho; en móvil se coloca debajo. Se conservan los textos completos, controles, calculadora y cambio de método. Prensa francesa y espresso mantienen sus escenas originales. El formato cuadrado se muestra con `object-fit: contain`, y el póster final permite leer todos los pasos sin movimiento.
+La integración actual utiliza un MP4 pausado que sigue el scroll, dentro de una escena amplia y sticky. A más de 1000 px se carga el derivado panorámico: llena todo el escenario y los cuatro textos se desplazan por el margen derecho, con atenuación en los extremos. Hasta 1000 px se conserva el video cuadrado con `object-fit: contain` y una instrucción activa; en móvil esta se coloca debajo. Se conservan los textos completos, controles, calculadora y cambio de método. Prensa francesa y espresso mantienen sus escenas originales. El póster final permite leer todos los pasos sin movimiento.
 
 ```js
 const progress = Math.max(0, Math.min(1,

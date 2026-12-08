@@ -22,6 +22,12 @@
 .v60-ritual[data-static="true"] .v60-poster{transform:translate(-50%,-50%)}
 .v60-ritual[data-static="true"] .v60-notes{position:relative;inset:auto;width:min(100% - 48px,680px);margin:20px auto 0}
 .v60-ritual[data-static="true"] .v60-step{padding:28px 0;border-top:1px solid color-mix(in srgb,var(--brand-sand) 15%,transparent)}
+@media(min-width:1001px){
+  .v60-ritual[data-static="false"] .v60-film video{inset:0;transform:none;width:100%;height:100%;max-width:none;aspect-ratio:auto;object-fit:cover;mask-image:none}
+  .v60-ritual[data-static="false"] .v60-notes{top:0;height:100%}
+  .v60-ritual[data-static="false"] .v60-step,.v60-ritual[data-static="false"] .v60-step.is-inactive{position:absolute;top:50%;left:0;width:100%;height:auto;padding:0;margin:0;overflow:visible;clip-path:none;white-space:normal;transform:translateY(var(--v60-text-y,0px));opacity:var(--v60-text-opacity,0);will-change:transform,opacity}
+  .v60-ritual[data-static="false"] .v60-scroll-cue{display:none}
+}
 @media(max-width:1000px) and (min-width:701px){
   .v60-notes{right:4%;width:190px;top:20%}.v60-step p{font-size:14px;line-height:1.7}
 }

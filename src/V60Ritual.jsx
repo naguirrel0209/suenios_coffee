@@ -1,7 +1,7 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {useI18n} from './i18n.jsx';
 import {methods} from './brew-model.js';
-import {createRitualSeeker, ritualProgress, ritualStep} from './v60-scroll.js';
+import {createRitualSeeker, ritualProgress, ritualStep, ritualTextMotion} from './v60-scroll.js';
 import './v60-ritual.css';
 
 const media = `${import.meta.env.BASE_URL}assets/v60/`;
@@ -11,29 +11,43 @@ export default function V60Ritual() {
   const trackRef = useRef(null), stageRef = useRef(null), videoRef = useRef(null);
   const [mode, setMode] = useState('auto');
   const [reduced, setReduced] = useState(false);
+  const [desktop, setDesktop] = useState(false);
   const [failed, setFailed] = useState(false);
   const [step, setStep] = useState(0);
   const still = failed || mode === 'still' || (mode === 'auto' && reduced);
 
   useEffect(() => {
     const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const wide = window.matchMedia('(min-width: 1001px)');
     const update = () => setReduced(preference.matches);
-    update();
+    const updateWidth = () => setDesktop(wide.matches);
+    update(); updateWidth();
     preference.addEventListener('change', update);
-    return () => preference.removeEventListener('change', update);
+    wide.addEventListener('change', updateWidth);
+    return () => { preference.removeEventListener('change', update); wide.removeEventListener('change', updateWidth); };
   }, []);
 
   useEffect(() => {
     const track = trackRef.current, stage = stageRef.current, video = videoRef.current;
     const seeker = createRitualSeeker(video);
+    const cards = [...stage.querySelectorAll('.v60-step')];
     let pending = 0, visible = true, previousStep = -1;
     const draw = () => {
       pending = 0;
       if (still) return;
       const bounds = track.getBoundingClientRect();
       const header = document.querySelector('header')?.getBoundingClientRect().height ?? 68;
-      const progress = ritualProgress(bounds.top, header, bounds.height, stage.getBoundingClientRect().height);
+      const stageHeight = stage.getBoundingClientRect().height;
+      const progress = ritualProgress(bounds.top, header, bounds.height, stageHeight);
       seeker.seek(progress);
+      if (desktop) {
+        const heights = cards.map(card => card.offsetHeight);
+        cards.forEach((card, i) => {
+          const motion = ritualTextMotion(progress, i, window.innerHeight, stageHeight, heights[i]);
+          card.style.setProperty('--v60-text-y', `${motion.y}px`);
+          card.style.setProperty('--v60-text-opacity', String(motion.opacity));
+        });
+      }
       const nextStep = ritualStep(progress);
       if (previousStep !== nextStep) { previousStep = nextStep; setStep(nextStep); }
     };
@@ -54,7 +68,7 @@ export default function V60Ritual() {
       window.removeEventListener('scroll', schedule);
       window.removeEventListener('resize', schedule);
     };
-  }, [still]);
+  }, [still, desktop]);
 
   const toggle = () => {
     if (failed) { setFailed(false); setMode('animate'); videoRef.current?.load(); }
@@ -71,7 +85,7 @@ export default function V60Ritual() {
     <div className="v60-track" ref={trackRef}>
       <div className="v60-stage" ref={stageRef}>
         <div className="v60-film" aria-hidden="true">
-          <video ref={videoRef} src={`${media}v60-suenos.mp4`} poster={`${media}v60-inicio.webp`} muted playsInline preload="auto" tabIndex={-1} disablePictureInPicture disableRemotePlayback hidden={still} onError={() => setFailed(true)}/>
+          <video ref={videoRef} src={`${media}${desktop ? 'v60-desktop.mp4' : 'v60-suenos.mp4'}`} poster={`${media}${desktop ? 'v60-desktop-inicio.webp' : 'v60-inicio.webp'}`} muted playsInline preload="auto" tabIndex={-1} disablePictureInPicture disableRemotePlayback hidden={still} onError={() => setFailed(true)}/>
           {still && <img className="v60-poster" src={`${media}v60-poster.webp`} alt="" width="768" height="768"/>}
         </div>
         <div className="v60-notes">

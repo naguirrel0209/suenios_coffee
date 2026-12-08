@@ -14,6 +14,13 @@ export function ritualStep(progress) {
   return Math.floor(ritualFrame(progress) / 96);
 }
 
+export function ritualTextMotion(progress, index, viewportHeight, stageHeight, textHeight) {
+  const y = (index - clamp(progress) * 4) * viewportHeight * .8 - textHeight / 2;
+  const center = stageHeight * .5 + y + textHeight / 2;
+  const edge = Math.max(1, stageHeight * .18);
+  return {y, opacity: clamp(Math.min(center / edge, (stageHeight - center) / edge))};
+}
+
 // The decoder finishes its current seek, then catches up to the latest scroll.
 // No playback, timer or animation loop continues when scrolling stops.
 export function createRitualSeeker(video) {

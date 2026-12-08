@@ -1,6 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {ritualProgress, ritualFrame, ritualStep, createRitualSeeker} from '../src/v60-scroll.js';
+import {ritualProgress, ritualFrame, ritualStep, ritualTextMotion, createRitualSeeker} from '../src/v60-scroll.js';
+
+test('desktop text moves continuously with scroll and fades at the viewport edges', () => {
+  const a=ritualTextMotion(.25,1,900,808,190);
+  const b=ritualTextMotion(.25+100/2880,1,900,808,190);
+  assert.equal(a.y,-95);assert.equal(a.opacity,1);
+  assert.ok(Math.abs(b.y-a.y+100)<.0001);
+  assert.equal(ritualTextMotion(0,3,900,808,190).opacity,0);
+  const previous=ritualTextMotion(.125,0,900,808,190),next=ritualTextMotion(.125,1,900,808,190);
+  assert.ok(previous.y<0 && next.y>0);
+  assert.ok(previous.opacity>0 && previous.opacity<1 && next.opacity>0 && next.opacity<1);
+});
 
 test('V60 scroll maps to the four exact exported frame ranges and reverses', () => {
   assert.equal(ritualProgress(92,92,4000,808),0);
