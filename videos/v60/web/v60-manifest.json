@@ -68,7 +68,7 @@
     "estimatedRetentionGrams": 40
   },
   "integration": {
-    "status": "prepared; not installed in website",
+    "status": "integrated in the V60 brew guide",
     "currentFormat": "SVG viewBox 0 0 600 600",
     "fit": "contain",
     "sourceFiles": [
@@ -76,7 +76,14 @@
       "src/brew-model.js",
       "src/brew-guide.css"
     ],
-    "breakpointPixels": 700
+    "breakpointPixels": 700,
+    "player": "src/V60Ritual.jsx",
+    "controller": "src/v60-scroll.js",
+    "stylesheet": "src/v60-ritual.css",
+    "publicVideo": "public/assets/v60/v60-suenos.mp4",
+    "playback": "paused MP4 controlled by reversible scroll",
+    "layout": "large central video with a compact marginal active instruction; stacked on mobile",
+    "frameSequence": "alternative, not loaded by the website"
   },
   "render": {
     "engine": "Cycles",

@@ -1,6 +1,6 @@
 # V60 · Sueños Coffee
 
-Entrega independiente del sitio, aprobada en este chat. Solo se trabaja el V60.
+Escena y recursos de autoría del V60, aprobados en este chat. La integración posterior aprobada usa una copia del MP4 en la guía del sitio, con el video como protagonista y la instrucción activa en una nota lateral. Los originales editables permanecen en esta carpeta.
 
 ## Pasada de realismo aprobada
 
@@ -20,7 +20,7 @@ Se corrigen los apoyos del V60 sobre la jarra y del equipo sobre la mesa. La sup
 - `revisar-v60.html`: revisión local con video, saltos a cada paso y deslizador reversible de fotogramas. Abrir directamente en el navegador; no requiere instalación ni modifica la web.
 - `web/frames/v60-0001.webp` … `v60-0384.webp`: secuencia web a 768 × 768, calidad 90. Un archivo por fotograma para avanzar y retroceder sin depender de seeks de video.
 - `web/v60-poster.webp`: fotograma 384 para movimiento reducido, desactivación manual o fallo de carga.
-- `web/v60-sequence.js`: adaptador opcional sin dependencias. Está preparado, pero el sitio **no lo importa**.
+- `web/v60-sequence.js`: adaptador alternativo para los WebP, sin dependencias. El sitio utiliza el MP4 con su controlador `src/v60-scroll.js`.
 - `web/v60-manifest.json`: rangos, metadatos y fórmula de correspondencia.
 - `verificacion-v60.json`: comprobaciones de la escena exportada. `estados-v60.json`: niveles y estado por fotograma.
 - `inspeccion-sombras.json`: barrido de 246 fotogramas del papel; comprueba que no reaparezca el artefacto oscuro detectado y corregido durante el render.
@@ -53,7 +53,7 @@ Revisión de `src/BrewGuide.jsx`, `src/brew-model.js` y `src/brew-guide.css` ant
 - Hasta 700 px: visual sticky encima del texto, altura 42svh, mínimo 250 y máximo 390 px; arte máximo 345 px. Cada instrucción ocupa al menos 63svh.
 - La cabecera real se mide en cada dibujo, normalmente 92 px en escritorio y 68 px en móvil. El modo reducido o la desactivación manual usa progreso 1 y conserva los cuatro textos sin recorrido extendido.
 
-El formato cuadrado permite conservar el equipo sin recortes en ese espacio. Para una integración posterior, reemplazar solamente la representación visual por la secuencia y conservar textos, controles, estructura sticky, cambio de método y limpieza del recorrido. Este lote no cambia ninguno de esos archivos.
+La integración actual sustituye la representación visual del V60 por un MP4 pausado que sigue el scroll, dentro de una escena amplia y sticky. La nota del paso activo ocupa el margen derecho; en móvil se coloca debajo. Se conservan los textos completos, controles, calculadora y cambio de método. Prensa francesa y espresso mantienen sus escenas originales. El formato cuadrado se muestra con `object-fit: contain`, y el póster final permite leer todos los pasos sin movimiento.
 
 ```js
 const progress = Math.max(0, Math.min(1,
@@ -65,7 +65,7 @@ const frame = 1 + Math.round(progress * 383);
 // object-fit: contain; proporción 1:1; conservar el espacio del SVG.
 ```
 
-Los recursos raster requieren conectar un reproductor de secuencia al progreso actual; no son un reemplazo directo de los nodos SVG `data-brew`. El adaptador incluido prepara esa conexión sin activarla en el sitio. Títulos, receta y cantidades permanecen como texto HTML; no están incrustados en los renders.
+La alternativa WebP sigue disponible para un reproductor de secuencia; no es un reemplazo directo de los nodos SVG `data-brew`. La integración aprobada usa `V60Ritual.jsx` y `v60-scroll.js`, con tiempo de video `round(progress * 383) / 24`. Títulos, receta y cantidades permanecen como texto HTML; no están incrustados en los renders.
 
 ## Reproducir/exportar
 

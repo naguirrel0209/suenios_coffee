@@ -1,0 +1,44 @@
+.v60-ritual{--v60-stage-height:calc(100svh - var(--site-header-height,92px));background:var(--brand-espresso);color:var(--brand-cream);isolation:isolate}
+.v60-toolbar{max-width:1600px;margin:auto;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid color-mix(in srgb,var(--brand-sand) 14%,transparent)}
+.v60-toolbar>span{font-size:9px;letter-spacing:.15em;color:var(--brand-sand);font-weight:600;text-transform:uppercase}
+.v60-toolbar .journey-toggle{display:inline-flex;font-size:9px}
+.v60-track{height:calc(var(--v60-stage-height) + 320svh)}
+.v60-stage{position:sticky;top:var(--site-header-height,92px);height:var(--v60-stage-height);overflow:hidden}
+.v60-film{position:absolute;inset:0;pointer-events:none}
+.v60-film video,.v60-poster{position:absolute;top:50%;left:50%;transform:translate(-54%,-50%);height:100%;width:auto;max-width:100%;aspect-ratio:1;object-fit:contain;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.v60-film video[hidden]{display:none}
+.v60-film:after{content:"";position:absolute;inset:auto 0 0;height:24px;background:linear-gradient(transparent,var(--brand-espresso))}
+.v60-notes{position:absolute;right:clamp(24px,5.5vw,100px);top:26%;width:clamp(190px,18vw,240px)}
+.v60-step.is-inactive{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.v60-step-number{display:block;font:600 10px var(--font-body);letter-spacing:.16em;color:var(--brand-copper);margin-bottom:18px}
+.v60-step-number>span{color:var(--brand-sand);opacity:.65}
+.v60-step h2{font:500 clamp(24px,2.2vw,30px)/1.15 var(--font-display);margin:0 0 14px;text-wrap:balance}
+.v60-step p{font-size:15px;line-height:1.75;font-weight:300;color:var(--brand-sand);margin:0}
+.v60-scroll-cue{display:flex;align-items:center;gap:12px;margin-top:32px;font-size:8px;letter-spacing:.14em;color:var(--brand-sand);opacity:.7}
+.v60-scroll-cue>span{font-size:16px}
+.v60-ritual[data-static="true"] .v60-track{height:auto}
+.v60-ritual[data-static="true"] .v60-stage{position:relative;top:0;height:auto;overflow:visible;padding-bottom:60px}
+.v60-ritual[data-static="true"] .v60-film{position:relative;height:min(78svh,760px)}
+.v60-ritual[data-static="true"] .v60-poster{transform:translate(-50%,-50%)}
+.v60-ritual[data-static="true"] .v60-notes{position:relative;inset:auto;width:min(100% - 48px,680px);margin:20px auto 0}
+.v60-ritual[data-static="true"] .v60-step{padding:28px 0;border-top:1px solid color-mix(in srgb,var(--brand-sand) 15%,transparent)}
+@media(max-width:1000px) and (min-width:701px){
+  .v60-notes{right:4%;width:190px;top:20%}.v60-step p{font-size:14px;line-height:1.7}
+}
+@media(max-width:700px){
+  .v60-ritual{--v60-stage-height:calc(100svh - var(--site-header-height,68px))}
+  .v60-toolbar{padding:16px 6%;gap:10px;align-items:flex-start;flex-direction:column}
+  .v60-toolbar>span{font-size:8px}.v60-toolbar .journey-toggle{font-size:8px}
+  .v60-stage{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:12px 0}
+  .v60-film{position:relative;inset:auto;flex:none;height:min(100vw,calc(var(--v60-stage-height) - 210px));width:100%}
+  .v60-film video,.v60-poster{height:100%;width:auto;max-width:100%;transform:translate(-50%,-50%)}
+  .v60-notes{position:relative;inset:auto;width:min(100% - 48px,440px);margin:0 auto;min-height:166px}
+  .v60-step-number{font-size:9px;margin-bottom:10px}.v60-step h2{font-size:26px;margin-bottom:10px}.v60-step p{font-size:14px;line-height:1.65}
+  .v60-scroll-cue{margin-top:18px;font-size:8px}
+  .v60-ritual[data-static="true"] .v60-stage{gap:0;padding:12px 0 36px}
+  .v60-ritual[data-static="true"] .v60-film{height:min(100vw,58svh)}
+  .v60-ritual[data-static="true"] .v60-notes{margin-top:12px;min-height:0}
+}
+@media(max-height:540px) and (min-width:701px){
+  .v60-notes{top:22px;width:210px}.v60-step-number{margin-bottom:10px}.v60-step h2{font-size:24px;margin-bottom:10px}.v60-step p{font-size:14px;line-height:1.6}.v60-scroll-cue{margin-top:18px}
+}
