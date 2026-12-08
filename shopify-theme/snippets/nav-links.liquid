@@ -1,0 +1,19 @@
+{%- doc -%}
+  Enlaces de navegación: usa el menú elegido o, si está vacío, los destinos del sitio.
+  @param {object} [menu] - Menú (link_list) configurado en la sección.
+{%- enddoc -%}
+{%- if menu != blank and menu.links.size > 0 -%}
+  {%- for link in menu.links -%}
+    <a href="{{ link.url }}"{% if link.current or link.child_active %} class="active" aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+  {%- endfor -%}
+{%- else -%}
+  {%- assign keys = 'home,shop,acatenango,story,origins,brew,hospitality,contact' | split: ',' -%}
+  {%- for key in keys -%}
+    {%- capture url %}{% render 'suenos-url', key: key %}{% endcapture -%}
+    {%- assign current = false -%}
+    {%- if key == 'home' and request.page_type == 'index' -%}{%- assign current = true -%}
+    {%- elsif key != 'home' and request.path == url -%}{%- assign current = true -%}
+    {%- endif -%}
+    <a href="{{ url }}"{% if current %} class="active" aria-current="page"{% endif %}>{{ 'nav.' | append: key | t }}</a>
+  {%- endfor -%}
+{%- endif -%}

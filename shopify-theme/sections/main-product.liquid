@@ -1,0 +1,67 @@
+{%- liquid
+  assign meta = product.metafields.suenos
+  assign inquiry = false
+  if product.tags contains settings.inquiry_tag
+    assign inquiry = true
+  endif
+  assign alt = 'catalog.photo_alt' | t: title: product.title
+  assign inquiry_query = 'interest=coffee-' | append: product.handle
+-%}
+<section class="section product-detail catalog-detail" data-product-gallery>
+  <div class="breadcrumbs"><a href="{{ routes.root_url }}">{{ 'product.home' | t }}</a> / <a href="{% render 'suenos-url', key: 'shop' %}">{{ 'product.shop' | t }}</a> / {{ product.title }}</div>
+  <div class="detail-grid">
+    <div>
+      <div class="detail-image catalog-detail-image">
+        {%- if product.featured_image -%}
+          {{ product.featured_image | image_url: width: 1400 | image_tag: widths: '600, 900, 1200, 1400', sizes: '(max-width: 900px) 100vw, 50vw', loading: 'eager', alt: alt }}
+        {%- else -%}
+          <img src="{{ 'canister-250.jpg' | asset_url }}" width="1024" height="1536" alt="{{ alt }}">
+        {%- endif -%}
+      </div>
+      {%- if product.images.size > 1 -%}
+        <div class="thumbs catalog-thumbs" role="group" aria-label="{{ 'product.photos' | t }}">
+          {%- for image in product.images -%}
+            <button type="button"{% if forloop.first %} class="selected"{% endif %} aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}" aria-label="{{ 'product.show_photo' | t: index: forloop.index, title: product.title }}" data-gallery-thumb data-src="{{ image | image_url: width: 1400 }}" data-srcset="{{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 900 }} 900w, {{ image | image_url: width: 1400 }} 1400w">
+              {{ image | image_url: width: 200 | image_tag: alt: '', loading: 'lazy' }}
+            </button>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+    <div class="detail-copy">
+      <span class="eyebrow">{% if meta.line != blank %}{{ meta.line }} · {% endif %}Guatemala</span>
+      <h1>{{ product.title }}</h1>
+      {%- if meta.notes != blank -%}<p class="catalog-tasting">{{ meta.notes }}</p>{%- endif -%}
+      <dl class="catalog-facts">
+        {%- if meta.region != blank -%}<div><dt>{{ 'product.origin' | t }}</dt><dd>{{ meta.region }}, Guatemala</dd></div>{%- endif -%}
+        {%- if meta.grams != blank -%}<div><dt>{{ 'product.format' | t }}</dt><dd>{{ meta.grams }} g</dd></div>{%- endif -%}
+        {%- if meta.variety != blank -%}<div><dt>{{ 'product.variety' | t }}</dt><dd>{{ meta.variety }}</dd></div>{%- endif -%}
+        {%- if meta.altitude != blank -%}<div><dt>{{ 'product.altitude' | t }}</dt><dd>{{ meta.altitude }} m</dd></div>{%- endif -%}
+        {%- if meta.process != blank -%}<div><dt>{{ 'product.process' | t }}</dt><dd>{{ meta.process }}</dd></div>{%- endif -%}
+        {%- if meta.roast != blank -%}<div><dt>{{ 'product.roast' | t }}</dt><dd>{{ meta.roast }}</dd></div>{%- endif -%}
+      </dl>
+      {%- if product.description != blank -%}<div class="product-description">{{ product.description }}</div>{%- endif -%}
+      <p class="catalog-note">{{ 'product.note' | t }}</p>
+      {%- if inquiry -%}
+        <div class="catalog-inquiry">
+          <p class="price">{{ 'catalog.price_inquiry' | t }}</p>
+          <a class="button dark wide" href="{% render 'suenos-url', key: 'contact', query: inquiry_query %}">{{ 'product.inquiry_button' | t }}</a>
+          <p>{{ 'product.inquiry_text' | t }}</p>
+        </div>
+      {%- else -%}
+        {% render 'purchase-form', product: product %}
+      {%- endif -%}
+      <a class="text-link catalog-back" href="{% render 'suenos-url', key: 'shop' %}">{{ 'product.back' | t }}</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ficha de café",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "Datos de la ficha: metacampos suenos.line, notes, region, grams, variety, altitude, process y roast. Precio por consulta: etiqueta configurada en Ajustes del tema → Catálogo." }
+  ]
+}
+{% endschema %}

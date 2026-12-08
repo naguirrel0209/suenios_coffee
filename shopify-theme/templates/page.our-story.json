@@ -1,0 +1,28 @@
+{
+  "sections": {
+    "hero": {
+      "type": "story",
+      "settings": {}
+    },
+    "split": {
+      "type": "split-text",
+      "settings": {
+        "variant": "story"
+      }
+    },
+    "values": {
+      "type": "values",
+      "settings": {}
+    },
+    "experiences": {
+      "type": "experiences",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "split",
+    "values",
+    "experiences"
+  ]
+}

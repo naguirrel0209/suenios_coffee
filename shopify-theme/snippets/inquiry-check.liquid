@@ -1,0 +1,5 @@
+{%- doc -%}
+  Escribe "true" si el producto es de precio por consulta.
+  @param {product} product
+{%- enddoc -%}
+{%- if product.tags contains settings.inquiry_tag -%}true{%- else -%}false{%- endif -%}

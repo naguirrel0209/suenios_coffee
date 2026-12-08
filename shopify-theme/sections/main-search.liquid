@@ -1,0 +1,24 @@
+<section class="section coffee-catalog">
+  <div class="intro"><h1>{{ 'general.search_title' | t }}</h1></div>
+  <form action="{{ routes.search_url }}" method="get" role="search" class="search-form">
+    <label class="visually-hidden" for="search-terms">{{ 'general.search_placeholder' | t }}</label>
+    <input id="search-terms" type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'general.search_placeholder' | t }}">
+    <input type="hidden" name="type" value="product">
+    <button class="button dark" type="submit">{{ 'general.search_submit' | t }}</button>
+  </form>
+  {%- if search.performed -%}
+    {%- if search.results_count == 0 -%}
+      <p>{{ 'general.search_empty' | t }}</p>
+    {%- else -%}
+      <div class="product-grid catalog-grid">
+        {%- for item in search.results -%}
+          {%- if item.object_type == 'product' -%}{% render 'product-card', product: item %}{%- endif -%}
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  {%- endif -%}
+</section>
+
+{% schema %}
+{ "name": "Búsqueda", "tag": "div", "settings": [] }
+{% endschema %}

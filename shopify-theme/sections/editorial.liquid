@@ -1,0 +1,23 @@
+{%- assign alt = 'home.editorial_alt' | t -%}
+<section class="editorial dark-section">
+  <div class="editorial-img">
+    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango.jpg', alt: alt, sizes: '(max-width: 900px) 100vw, 50vw' %}
+  </div>
+  <div class="editorial-copy">
+    <span class="eyebrow light">{{ 'home.editorial_eyebrow' | t }}</span>
+    <h2>{{ 'home.editorial_title_html' | t }}</h2>
+    <p>{{ 'home.editorial_text' | t }}</p>
+    <a class="button outline-light" href="{% render 'suenos-url', key: 'origins' %}">{{ 'home.editorial_link' | t }} ↗</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Raíces editorial",
+  "tag": "div",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Imagen", "info": "Vacío: paisaje de Acatenango (CAFCom)." }
+  ],
+  "presets": [{ "name": "Raíces editorial" }]
+}
+{% endschema %}

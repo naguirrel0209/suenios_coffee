@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "intro": {
+      "type": "page-intro",
+      "settings": {
+        "variant": "brew"
+      }
+    },
+    "guide": {
+      "type": "brew-guide",
+      "settings": {}
+    },
+    "closing": {
+      "type": "closing",
+      "settings": {
+        "variant": "brew"
+      }
+    }
+  },
+  "order": [
+    "intro",
+    "guide",
+    "closing"
+  ]
+}

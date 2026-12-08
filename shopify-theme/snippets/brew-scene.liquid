@@ -1,0 +1,64 @@
+{%- doc -%}
+  Escena SVG animada de prensa francesa o espresso.
+  @param {string} method - french o espresso
+{%- enddoc -%}
+{%- assign id = 'br-' | append: method -%}
+{%- capture kettle -%}
+  <g data-brew="kettle" class="brew-part brew-kettle">
+    <path d="M144 128C77 103 74 199 137 186" stroke="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-sand))" stroke-width="12"/>
+    <path d="M140 108H225L243 200Q180 224 122 200Z" fill="url(#{{ id }}-metal)" stroke="color-mix(in srgb, var(--brand-copper) 10%, var(--brand-sand))"/>
+    <path d="M224 167Q266 165 262 120Q269 105 283 124" stroke="color-mix(in srgb, var(--brand-copper) 35%, var(--brand-sand))" stroke-width="10" stroke-linecap="round"/>
+    <path d="M137 108H225M178 91V105" stroke="var(--brand-sand)" stroke-width="9" stroke-linecap="round"/>
+  </g>
+{%- endcapture -%}
+{%- capture cup_body -%}
+    <ellipse cx="340" cy="508" rx="104" ry="15" fill="color-mix(in srgb, var(--brand-espresso) 25%, var(--brand-sand))"/>
+    <path d="M403 431C463 409 462 479 402 475" stroke="color-mix(in srgb, var(--brand-espresso) 20%, var(--brand-sand))" stroke-width="13"/>
+    <path d="M266 431Q266 500 340 500Q414 500 414 431Z" fill="url(#{{ id }}-ceramic)"/>
+    <ellipse cx="340" cy="431" rx="74" ry="22" fill="color-mix(in srgb, var(--brand-cream) 95%, var(--brand-copper))"/>
+    <g data-brew="coffee" class="brew-part brew-coffee"><ellipse cx="340" cy="431" rx="63" ry="15" fill="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-copper))"/><path d="M298 431Q320 414 340 430T384 429" stroke="color-mix(in srgb, var(--brand-cream) 45%, var(--brand-copper))" stroke-width="2"/></g>
+    <text x="340" y="476" text-anchor="middle" fill="var(--brand-espresso)" font-family="var(--font-display)" font-weight="500" font-size="10" letter-spacing="3">SUEÑOS</text>
+    <g data-brew="steam" class="brew-part brew-steam" stroke="var(--brand-sand)" stroke-width="2" stroke-linecap="round"><path d="M322 391C304 370 338 358 323 338M345 389C328 367 367 354 347 328M368 393C353 373 383 364 369 344"/></g>
+{%- endcapture -%}
+<svg viewBox="0 0 600 600" class="brew-art" aria-hidden="true" focusable="false" fill="none">
+  <defs>
+    <linearGradient id="{{ id }}-metal" x1="150" y1="120" x2="390" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="color-mix(in srgb, var(--brand-cream) 70%, var(--brand-copper))"/><stop offset=".5" stop-color="color-mix(in srgb, var(--brand-espresso) 45%, var(--brand-sand))"/><stop offset="1" stop-color="color-mix(in srgb, var(--brand-espresso) 75%, var(--brand-sand))"/></linearGradient>
+    <linearGradient id="{{ id }}-ceramic" x1="270" y1="430" x2="420" y2="505" gradientUnits="userSpaceOnUse"><stop stop-color="var(--brand-cream)"/><stop offset="1" stop-color="color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-sand))"/></linearGradient>
+    <clipPath id="{{ id }}-glass"><rect x="230" y="245" width="142" height="225" rx="18"/></clipPath>
+  </defs>
+  <circle cx="300" cy="305" r="238" stroke="var(--brand-sand)" stroke-opacity=".13"/>
+  <circle cx="300" cy="305" r="215" stroke="var(--brand-sand)" stroke-opacity=".06"/>
+  <ellipse cx="310" cy="537" rx="167" ry="14" fill="var(--brand-espresso)"/>
+  {%- if method == 'french' -%}
+    {{ kettle }}
+    <g data-brew="stream" class="brew-part brew-pour"><path d="M283 127Q306 161 305 272" stroke="var(--brand-sand)" stroke-width="4" stroke-linecap="round"/></g>
+    <path d="M381 268C461 235 464 419 380 403" stroke="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))" stroke-width="15"/>
+    <rect x="222" y="236" width="158" height="241" rx="20" fill="color-mix(in srgb, var(--brand-cream) 95%, var(--brand-espresso))" fill-opacity=".08" stroke="color-mix(in srgb, var(--brand-espresso) 20%, var(--brand-sand))" stroke-width="3"/>
+    <g clip-path="url(#{{ id }}-glass)">
+      <g data-brew="water" class="brew-part brew-water"><rect x="230" y="268" width="142" height="204" fill="color-mix(in srgb, var(--brand-espresso) 30%, var(--brand-copper))"/><ellipse cx="301" cy="268" rx="71" ry="8" fill="color-mix(in srgb, var(--brand-copper) 65%, var(--brand-sand))"/></g>
+      <g data-brew="grounds" class="brew-part brew-grounds">
+        {%- for n in (0..19) -%}
+          {%- assign cx = n | times: 31 | modulo: 116 | plus: 244 -%}
+          {%- assign cy = n | times: 13 | modulo: 36 | plus: 419 -%}
+          {%- assign r = n | modulo: 3 | plus: 2 -%}
+          <circle cx="{{ cx }}" cy="{{ cy }}" r="{{ r }}" fill="color-mix(in srgb, var(--brand-espresso) 80%, var(--brand-copper))"/>
+        {%- endfor -%}
+      </g>
+    </g>
+    <path d="M238 253V446" stroke="var(--brand-cream)" stroke-opacity=".3" stroke-width="5"/>
+    <g data-brew="plunger" class="brew-part"><path d="M301 128V319" stroke="var(--brand-sand)" stroke-width="5"/><ellipse cx="301" cy="321" rx="73" ry="10" fill="url(#{{ id }}-metal)"/><rect x="277" y="116" width="48" height="15" rx="7" fill="var(--brand-copper)"/></g>
+    <path d="M223 235Q300 210 381 235" stroke="color-mix(in srgb, var(--brand-espresso) 40%, var(--brand-sand))" stroke-width="12"/><rect x="220" y="472" width="162" height="16" rx="6" fill="url(#{{ id }}-metal)"/>
+    <g data-brew="serve" class="brew-part brew-serve"><g transform="translate(245 195) scale(.65)">{{ cup_body }}</g></g>
+  {%- elsif method == 'espresso' -%}
+    <path d="M160 157Q160 136 183 136H410Q430 136 430 157V430H160Z" fill="color-mix(in srgb, var(--brand-espresso) 35%, var(--brand-coffee-field))" stroke="color-mix(in srgb, var(--brand-cream) 45%, var(--brand-espresso))"/>
+    <path d="M160 168H430V267H160Z" fill="url(#{{ id }}-metal)"/>
+    <circle cx="363" cy="215" r="22" fill="color-mix(in srgb, var(--brand-cream) 55%, var(--brand-sand))"/><path d="M363 215 374 201" stroke="var(--brand-espresso)" stroke-width="3"/><circle cx="217" cy="215" r="9" stroke="color-mix(in srgb, var(--brand-cream) 75%, var(--brand-copper))" stroke-width="2"/>
+    <path d="M286 267H365V302H286Z" fill="color-mix(in srgb, var(--brand-espresso) 55%, var(--brand-sand))"/><path d="M411 286 423 366" stroke="color-mix(in srgb, var(--brand-espresso) 15%, var(--brand-sand))" stroke-width="6"/>
+    <g data-brew="portafilter" class="brew-part brew-portafilter"><path d="M293 305H366L355 329H305Z" fill="url(#{{ id }}-metal)"/><path d="M294 315H218" stroke="var(--brand-espresso)" stroke-width="15" stroke-linecap="round"/><ellipse cx="329" cy="305" rx="37" ry="8" fill="color-mix(in srgb, var(--brand-espresso) 50%, var(--brand-copper))"/></g>
+    <g data-brew="tamper" class="brew-part"><path d="M330 216V250" stroke="color-mix(in srgb, var(--brand-copper) 35%, var(--brand-sand))" stroke-width="12"/><ellipse cx="330" cy="254" rx="30" ry="8" fill="color-mix(in srgb, var(--brand-cream) 65%, var(--brand-copper))"/><rect x="314" y="201" width="32" height="21" rx="8" fill="var(--brand-espresso)"/></g>
+    <g data-brew="stream" class="brew-part brew-espresso-stream"><path d="M321 330Q317 365 323 412M338 330Q342 365 336 412" stroke="color-mix(in srgb, var(--brand-cream) 15%, var(--brand-copper))" stroke-width="3" stroke-linecap="round"/></g>
+    <g>{{ cup_body }}</g>
+    <path d="M159 511H433V525H159Z" fill="url(#{{ id }}-metal)"/>
+    <path d="M184 515H407" stroke="color-mix(in srgb, var(--brand-copper) 30%, var(--brand-coffee-field))" stroke-dasharray="3 8" stroke-width="3"/>
+  {%- endif -%}
+</svg>

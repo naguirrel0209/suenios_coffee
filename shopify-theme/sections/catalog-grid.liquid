@@ -1,0 +1,44 @@
+{%- liquid
+  assign source = section.settings.collection
+  if source == blank and collection
+    assign source = collection
+  endif
+  if source == blank
+    assign source = collections.all
+  endif
+  assign region = section.settings.region
+-%}
+<section class="section coffee-catalog" aria-labelledby="catalog-title-{{ section.id }}">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">{{ 'catalog.eyebrow' | t }}</span>
+      <h2 id="catalog-title-{{ section.id }}">{% if region != blank %}{{ 'catalog.region_title_html' | t: region: region }}{% else %}{{ 'catalog.title_html' | t }}{% endif %}</h2>
+    </div>
+    <p>{{ 'catalog.text' | t }}</p>
+  </div>
+  <p class="catalog-note">{{ 'catalog.note' | t }}</p>
+  <div class="product-grid catalog-grid">
+    {%- assign shown = 0 -%}
+    {%- paginate source.products by 48 -%}
+      {%- for product in source.products -%}
+        {%- if region == blank or product.metafields.suenos.region == region -%}
+          {% render 'product-card', product: product %}
+          {%- assign shown = shown | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endpaginate -%}
+    {%- if shown == 0 -%}<p>{{ 'catalog.empty' | t }}</p>{%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Catálogo de café",
+  "tag": "div",
+  "settings": [
+    { "type": "collection", "id": "collection", "label": "Colección", "info": "Vacío: la colección de la página actual o todos los productos." },
+    { "type": "text", "id": "region", "label": "Filtrar por región", "info": "Usa el metacampo suenos.region. Vacío: todas las regiones." }
+  ],
+  "presets": [{ "name": "Catálogo de café" }]
+}
+{% endschema %}

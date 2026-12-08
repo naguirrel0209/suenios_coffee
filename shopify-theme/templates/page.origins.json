@@ -1,0 +1,25 @@
+{
+  "sections": {
+    "hero": {
+      "type": "origin-hero",
+      "settings": {
+        "variant": "origins"
+      }
+    },
+    "split": {
+      "type": "split-text",
+      "settings": {
+        "variant": "origins"
+      }
+    },
+    "grid": {
+      "type": "origin-grid",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "split",
+    "grid"
+  ]
+}

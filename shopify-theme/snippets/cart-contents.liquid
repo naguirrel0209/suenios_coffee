@@ -1,0 +1,49 @@
+{%- doc -%}
+  Contenido del carrito: líneas, subtotal, pago y consulta por WhatsApp.
+{%- enddoc -%}
+<div class="cart-contents" data-cart-contents data-item-count="{{ cart.item_count }}">
+  {%- if cart.item_count == 0 -%}
+    <div class="empty"><p>{{ 'cart.empty' | t }}</p><a class="button dark" href="{% render 'suenos-url', key: 'shop' %}">{{ 'cart.explore' | t }}</a></div>
+  {%- else -%}
+    {%- capture whatsapp_items -%}
+      {%- for item in cart.items -%}
+        {{ item.quantity }} × {{ item.product.title }}{% for property in item.properties %}{% if property.last != blank %} ({{ property.last }}){% endif %}{% endfor %}{% unless forloop.last %}; {% endunless %}
+      {%- endfor -%}
+    {%- endcapture -%}
+    <div class="cart-list">
+      {%- for item in cart.items -%}
+        <div class="cart-row">
+          {%- if item.image -%}
+            {{ item.image | image_url: width: 240 | image_tag: alt: item.product.title, loading: 'lazy' }}
+          {%- else -%}
+            <img src="{{ 'canister-250.jpg' | asset_url }}" alt="{{ item.product.title | escape }}" loading="lazy">
+          {%- endif -%}
+          <div>
+            <a href="{{ item.url }}">{{ item.product.title | escape }}</a>
+            <p>{% if item.product.metafields.suenos.grams != blank %}{{ item.product.metafields.suenos.grams }} g · {% endif %}{{ 'cart.whole_bean' | t }}</p>
+            {%- for property in item.properties -%}
+              {%- if property.last != blank -%}<p>{{ property.last | escape }}</p>{%- endif -%}
+            {%- endfor -%}
+            <strong>{{ item.final_price | money_with_currency }}</strong>
+            <div class="qty small">
+              <button type="button" aria-label="{{ 'cart.decrease' | t }}" data-cart-line="{{ forloop.index }}" data-quantity="{{ item.quantity | minus: 1 }}">−</button>
+              <span>{{ item.quantity }}</span>
+              <button type="button" aria-label="{{ 'cart.increase' | t }}" data-cart-line="{{ forloop.index }}" data-quantity="{{ item.quantity | plus: 1 }}"{% if item.quantity >= 99 %} disabled{% endif %}>+</button>
+            </div>
+            <button type="button" class="remove" data-cart-line="{{ forloop.index }}" data-quantity="0">{{ 'cart.remove' | t }}</button>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+    <div class="cart-bottom">
+      <div><span>{{ 'cart.subtotal' | t }}</span><strong>{{ cart.items_subtotal_price | money_with_currency }}</strong></div>
+      <p>{{ 'cart.notice' | t }}</p>
+      <form action="{{ routes.cart_url }}" method="post">
+        <button type="submit" name="checkout" class="button dark wide">{{ 'cart.checkout' | t }} ↗</button>
+      </form>
+      {%- assign subtotal = cart.items_subtotal_price | money_with_currency | strip_html -%}
+      {%- capture message -%}{{ 'cart.whatsapp_message' | t: items: whatsapp_items, subtotal: subtotal }}{%- endcapture -%}
+      <a class="button outline-dark wide" href="https://wa.me/{{ settings.whatsapp_number }}?text={{ message | strip_html | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener noreferrer">{{ 'cart.whatsapp' | t }} ↗</a>
+    </div>
+  {%- endif -%}
+</div>

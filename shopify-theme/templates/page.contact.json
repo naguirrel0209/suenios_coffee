@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "intro": {
+      "type": "page-intro",
+      "settings": {
+        "variant": "contact"
+      }
+    },
+    "contact": {
+      "type": "contact",
+      "settings": {}
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {}
+    }
+  },
+  "order": [
+    "intro",
+    "contact",
+    "faq"
+  ]
+}

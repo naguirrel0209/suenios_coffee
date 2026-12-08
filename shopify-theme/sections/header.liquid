@@ -1,0 +1,44 @@
+{%- assign menu = section.settings.menu -%}
+<header data-site-header>
+  {% render 'logo' %}
+  <nav class="desktop-nav" aria-label="{{ 'general.nav_main' | t }}">
+    {% render 'nav-links', menu: menu %}
+  </nav>
+  <div class="header-actions">
+    {%- if localization.available_languages.size > 1 -%}
+      {%- for language in localization.available_languages -%}
+        {%- if language.iso_code != localization.language.iso_code -%}
+          {%- form 'localization', class: 'language-form' -%}
+            <input type="hidden" name="language_code" value="{{ language.iso_code }}">
+            <button class="language-button" type="submit" aria-label="{{ 'general.switch_language' | t }}" lang="{{ language.iso_code }}">{{ language.iso_code | upcase }}</button>
+          {%- endform -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+    <a href="{{ routes.cart_url }}" class="cart-button" data-cart-open aria-label="{{ 'general.cart_open' | t: count: cart.item_count }}" aria-haspopup="dialog">
+      <svg width="21" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 8h16l-1 13H5L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+      <span class="cart-count" data-cart-count>{{ cart.item_count }}</span>
+    </a>
+    <button type="button" class="menu-button" data-menu-toggle aria-label="{{ 'general.menu_open' | t }}" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </div>
+  <nav id="mobile-menu" class="mobile-nav" aria-label="{{ 'general.nav_mobile' | t }}" hidden>
+    {% render 'nav-links', menu: menu %}
+  </nav>
+</header>
+
+{% schema %}
+{
+  "name": "Cabecera",
+  "tag": "div",
+  "class": "section-header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menú",
+      "info": "Vacío: muestra Inicio, Café, Acatenango, Nuestra historia, Orígenes, Preparación, Hospitality y Contacto."
+    }
+  ]
+}
+{% endschema %}

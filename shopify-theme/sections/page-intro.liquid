@@ -1,0 +1,21 @@
+{%- assign prefix = section.settings.variant -%}
+<div class="intro">
+  <span class="eyebrow">{{ prefix | append: '.eyebrow' | t }}</span>
+  <h1>{{ prefix | append: '.title_html' | t }}</h1>
+  <p>{{ prefix | append: '.text' | t }}</p>
+</div>
+
+{% schema %}
+{
+  "name": "Introducción",
+  "tag": "div",
+  "settings": [
+    { "type": "select", "id": "variant", "label": "Contenido", "options": [
+      { "value": "shop", "label": "Café: un origen para cada ritual" },
+      { "value": "brew", "label": "Preparación: tu ritual diario" },
+      { "value": "contact", "label": "Contacto: hagamos del café algo más significativo" }
+    ], "default": "shop" }
+  ],
+  "presets": [{ "name": "Introducción" }]
+}
+{% endschema %}

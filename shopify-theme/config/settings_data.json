@@ -1,0 +1,11 @@
+{
+  "current": "Default",
+  "presets": {
+    "Default": {
+      "whatsapp_number": "16824301829",
+      "instagram_url": "https://www.instagram.com/suenoscoffeeshop/",
+      "instagram_handle": "@suenoscoffeeshop",
+      "inquiry_tag": "precio-por-consulta"
+    }
+  }
+}

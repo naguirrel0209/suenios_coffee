@@ -1,0 +1,8 @@
+<article class="section page-content">
+  <div class="intro"><span class="eyebrow">{{ article.published_at | date: format: 'date' }}</span><h1>{{ article.title }}</h1></div>
+  <div class="rte">{{ article.content }}</div>
+</article>
+
+{% schema %}
+{ "name": "Artículo", "tag": "div", "settings": [] }
+{% endschema %}

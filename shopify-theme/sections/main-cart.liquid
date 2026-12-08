@@ -1,0 +1,11 @@
+<section class="section cart-page">
+  <span class="eyebrow">{{ 'cart.eyebrow' | t }}</span>
+  <h1>{{ 'cart.title' | t }}</h1>
+  <div class="drawer cart-page-panel" data-cart-panel>
+    {% render 'cart-contents' %}
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Carrito", "tag": "div", "settings": [] }
+{% endschema %}

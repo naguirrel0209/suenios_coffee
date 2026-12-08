@@ -1,0 +1,20 @@
+{%- layout none -%}
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ shop.name }}</title>
+    {{ 'suenos.css' | asset_url | stylesheet_tag }}
+    {{ content_for_header }}
+  </head>
+  <body>
+    <main class="closing">
+      <h1>{{ shop.name }}</h1>
+      <p><strong>{{ gift_card.balance | money_with_currency }}</strong></p>
+      <p><code>{{ gift_card.code | format_code }}</code></p>
+      {%- if gift_card.expires_on -%}<p>{{ gift_card.expires_on | date: format: 'date' }}</p>{%- endif -%}
+      <a class="button dark" href="{{ shop.url }}">{{ shop.name }}</a>
+    </main>
+  </body>
+</html>

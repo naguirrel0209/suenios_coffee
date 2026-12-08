@@ -1,0 +1,41 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Sueños Coffee",
+    "theme_version": "1.0.0",
+    "theme_author": "Sueños Coffee by Deautor",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com"
+  },
+  {
+    "name": "Marca",
+    "settings": [
+      { "type": "image_picker", "id": "logo", "label": "Logo principal", "info": "Vacío: usa el logo oficial incluido en el tema." },
+      { "type": "image_picker", "id": "logo_mobile", "label": "Emblema para móvil" },
+      { "type": "image_picker", "id": "endorsement", "label": "Firma by Deautor" },
+      { "type": "image_picker", "id": "favicon", "label": "Favicon" }
+    ]
+  },
+  {
+    "name": "Contacto",
+    "settings": [
+      { "type": "text", "id": "whatsapp_number", "label": "Número de WhatsApp", "info": "Solo dígitos, con código de país.", "default": "16824301829" },
+      { "type": "url", "id": "instagram_url", "label": "Instagram", "default": "https://www.instagram.com/suenoscoffeeshop/" },
+      { "type": "text", "id": "instagram_handle", "label": "Usuario de Instagram", "default": "@suenoscoffeeshop" }
+    ]
+  },
+  {
+    "name": "Catálogo",
+    "settings": [
+      { "type": "text", "id": "inquiry_tag", "label": "Etiqueta de productos con precio por consulta", "default": "precio-por-consulta" },
+      { "type": "header", "content": "Páginas de destino" },
+      { "type": "url", "id": "shop_url", "label": "Catálogo (Café)", "info": "Vacío: /collections/all" },
+      { "type": "url", "id": "acatenango_url", "label": "Colección Acatenango" },
+      { "type": "page", "id": "origins_page", "label": "Página Orígenes" },
+      { "type": "page", "id": "story_page", "label": "Página Nuestra historia" },
+      { "type": "page", "id": "brew_page", "label": "Página Preparación" },
+      { "type": "page", "id": "hospitality_page", "label": "Página Hospitality" },
+      { "type": "page", "id": "contact_page", "label": "Página Contacto" }
+    ]
+  }
+]

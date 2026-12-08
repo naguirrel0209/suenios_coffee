@@ -1,0 +1,32 @@
+{%- assign product = section.settings.product -%}
+{%- if product == blank -%}{%- assign product = all_products['suenos-acatenango-250g'] -%}{%- endif -%}
+{%- assign alt = 'home.feature_alt' | t -%}
+<section class="section featured coffee-feature">
+  <div class="feature-pack">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 1200 | image_tag: widths: '480, 800, 1200', sizes: '(max-width: 900px) 100vw, 50vw', loading: 'lazy', alt: alt }}
+    {%- else -%}
+      <img src="{{ 'acatenango-lavado-250g.jpeg' | asset_url }}" alt="{{ alt }}" loading="lazy">
+    {%- endif -%}
+  </div>
+  <div>
+    <span class="eyebrow">{{ 'home.feature_eyebrow' | t }}</span>
+    <h2>{{ 'home.feature_title_html' | t }}</h2>
+    <p>{{ 'home.feature_text' | t }}</p>
+    {%- if product != blank -%}
+      {% render 'purchase-form', product: product, compact: true %}
+      <a class="text-link" href="{{ product.url }}">{{ 'home.feature_link' | t }} ↗</a>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Café destacado",
+  "tag": "div",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Producto", "info": "Vacío: el producto con handle suenos-acatenango-250g." }
+  ],
+  "presets": [{ "name": "Café destacado" }]
+}
+{% endschema %}

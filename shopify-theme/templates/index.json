@@ -1,0 +1,48 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "journey": {
+      "type": "coffee-journey",
+      "settings": {}
+    },
+    "world": {
+      "type": "world-tiles",
+      "settings": {}
+    },
+    "feature": {
+      "type": "coffee-feature",
+      "settings": {}
+    },
+    "catalog": {
+      "type": "catalog-grid",
+      "settings": {}
+    },
+    "editorial": {
+      "type": "editorial",
+      "settings": {}
+    },
+    "experiences": {
+      "type": "experiences",
+      "settings": {}
+    },
+    "closing": {
+      "type": "closing",
+      "settings": {
+        "variant": "home"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "journey",
+    "world",
+    "feature",
+    "catalog",
+    "editorial",
+    "experiences",
+    "closing"
+  ]
+}
