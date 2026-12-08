@@ -99,13 +99,24 @@
       const time = Math.min(targetFrame, last) / V60_FPS;
       if (Math.abs(video.currentTime - time) >= 1 / (V60_FPS * 2)) video.currentTime = time;
     };
-    const pause = () => video.pause();
+    // iOS Safari ignora preload y no descarga el video hasta que se reproduce:
+    // se inicia un instante (silenciado) y se pausa para poder recorrerlo con el scroll.
+    let priming = false;
+    const pause = () => {if (!priming) video.pause();};
+    const prime = () => {
+      if (disposed || priming || !video.currentSrc || video.readyState >= 2) return;
+      priming = true;
+      const done = () => {priming = false; video.pause(); flush();};
+      const attempt = video.play();
+      if (attempt && attempt.then) attempt.then(done, () => {priming = false;}); else done();
+    };
     video.addEventListener('loadedmetadata', flush);
     video.addEventListener('loadeddata', flush);
     video.addEventListener('seeked', flush);
     video.addEventListener('play', pause);
+    ['touchend', 'pointerdown', 'keydown'].forEach(type => window.addEventListener(type, prime, {passive: true}));
     video.pause();
-    return {seek(progress) {targetFrame = ritualFrame(progress); flush();}};
+    return {prime, seek(progress) {targetFrame = ritualFrame(progress); flush(); prime();}};
   }
 
   /* ---------- Utilidades ---------- */
@@ -344,6 +355,7 @@
         currentSrc = src;
         video.poster = wide ? root.dataset.posterDesktop : root.dataset.posterMobile;
         video.src = src;
+        seeker.prime();
       }
     };
     const setStep = next => {
