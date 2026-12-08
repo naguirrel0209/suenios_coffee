@@ -13,7 +13,7 @@ El sitio React sigue intacto en `src/` para Vercel.
 | `sections/` | Una sección por bloque visual del sitio original |
 | `snippets/` | Logo, tarjeta de café, formulario de compra, escenas SVG, URLs |
 | `assets/` | `suenos.css` (generado desde `src/*.css`), `suenos.js` (sin dependencias) e imágenes de marca |
-| `locales/` | `es.default.json` y `en.json`: todos los textos visibles |
+| `locales/` | `en.default.json` (idioma predeterminado) y `es.json`: todos los textos visibles |
 | `config/` | Ajustes del tema: logo, WhatsApp, Instagram, etiqueta de precio por consulta y páginas de destino |
 
 ## Subir el tema
@@ -31,7 +31,7 @@ También se puede subir con el MCP de Shopify, que escribe los archivos en un te
 
 ### Idiomas
 
-Español como idioma predeterminado e inglés publicado (Configuración → Idiomas). El botón ES/EN de la cabecera aparece cuando hay más de un idioma publicado. Los textos se editan en Tienda online → Temas → ⋯ → Editar contenido predeterminado, en cada idioma.
+Inglés como idioma predeterminado del tema y de la tienda (Configuración → Idiomas y el dominio con `en` como predeterminado), con el español como alternativo. El botón ES/EN de la cabecera aparece cuando hay más de un idioma publicado. Los textos se editan en Tienda online → Temas → ⋯ → Editar contenido predeterminado, en cada idioma.
 
 ### Productos
 
