@@ -74,7 +74,7 @@
 .v60-stage{position:sticky;top:var(--site-header-height,92px);height:var(--v60-stage-height);overflow:hidden}
 .v60-film{position:absolute;inset:0;pointer-events:none}
 .v60-film video,.v60-poster{position:absolute;top:50%;left:50%;transform:translate(-54%,-50%);height:100%;width:auto;max-width:100%;aspect-ratio:1;object-fit:contain;mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.v60-film video[hidden]{display:none}
+.v60-film video[hidden],.v60-poster[hidden]{display:none}
 .v60-film:after{content:"";position:absolute;inset:auto 0 0;height:24px;background:linear-gradient(transparent,var(--brand-espresso))}
 .v60-notes{position:absolute;right:clamp(24px,5.5vw,100px);top:26%;width:clamp(190px,18vw,240px)}
 .v60-step.is-inactive{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
