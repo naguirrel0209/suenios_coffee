@@ -10,7 +10,7 @@ for f in range(70,last+1):
     im=bpy.data.images.load(str(p),check_existing=False)
     im.pixels.foreach_get(buf)
     # Interior posterior del papel: no contiene café, partículas ni burbujas.
-    roi=buf.reshape(768,768,4)[768-253:768-239,380:420,:3]
+    roi=buf.reshape(768,768,4)[768-275:768-260,380:420,:3]
     value=float(np.median(roi))
     report.append({'frame':f,'paper_median':round(value,5)})
     bpy.data.images.remove(im)

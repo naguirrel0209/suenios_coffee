@@ -1,0 +1,15 @@
+BlenderMCP addon registered
+{
+  "passed": true,
+  "range": [
+    70,
+    315
+  ],
+  "frames_checked": 246,
+  "dark_artifacts": [],
+  "min_paper_median": 0.61176
+}
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

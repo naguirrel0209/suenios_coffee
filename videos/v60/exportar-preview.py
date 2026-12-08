@@ -23,6 +23,12 @@ sc.render.ffmpeg.gopsize=24;sc.render.ffmpeg.use_max_b_frames=False
 sc.render.filepath=str(OUT/'v60-preview.mp4')
 bpy.ops.render.render(animation=True,scene=sc.name)
 print('PREVIEW_EXPORTED',flush=True)
+# Mantener los cuatro controles estáticos sincronizados con el master final.
+proof=OUT/'pruebas-realismo'
+if proof.exists():
+    for f in [90,150,250,354]:
+        im=bpy.data.images.load(str(paths[f-1]),check_existing=False)
+        im.filepath_raw=str(proof/('v60-%04d.png'%f));im.file_format='PNG';im.save();bpy.data.images.remove(im)
 # Póster idéntico al último fotograma, listo para movimiento reducido.
 import shutil
 shutil.copy2(paths[-1],OUT/'web'/'v60-poster.webp')
@@ -40,4 +46,16 @@ contact=bpy.data.images.new('V60 · cuatro pasos',width=size*2,height=size*2)
 contact.pixels.foreach_set(canvas.ravel())
 contact.filepath_raw=str(OUT/'v60-cuatro-pasos.png');contact.file_format='PNG';contact.save()
 print('CONTACT_EXPORTED',flush=True)
+# Antes (izquierda) y después (derecha), mismo momento de floración.
+before=OUT/'pruebas-realismo'/'v60-antes.webp'
+if before.exists():
+    comparison=np.ones((size,size*2,4),dtype=np.float32)
+    for idx,path in enumerate([before,paths[149]]):
+        img=bpy.data.images.load(str(path),check_existing=False)
+        buf=np.empty(size*size*4,dtype=np.float32);img.pixels.foreach_get(buf)
+        comparison[:,idx*size:(idx+1)*size,:]=buf.reshape(size,size,4)
+        bpy.data.images.remove(img)
+    comp=bpy.data.images.new('V60 · antes y después',width=size*2,height=size)
+    comp.pixels.foreach_set(comparison.ravel());comp.filepath_raw=str(OUT/'comparacion-realismo.png');comp.file_format='PNG';comp.save()
+    print('COMPARISON_EXPORTED',flush=True)
 # Nada de esta escena temporal se guarda en el editable.

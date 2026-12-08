@@ -9,14 +9,14 @@
   "duration_seconds": 16.0,
   "codec": "H.264 / avc1",
   "audio": false,
-  "webp_bytes": 8545304,
-  "mp4_bytes": 1583370,
-  "blend_bytes": 2950257,
+  "webp_bytes": 8410394,
+  "mp4_bytes": 1508164,
+  "blend_bytes": 11624965,
   "poster_matches_last_frame": true,
   "html_local_references_exist": true,
   "sha256": {
-    "v60-suenos.blend": "aad693b723b153d1ccf3ee6d06cb8fd91eb8e26d282127890d68fa28215b1ae6",
-    "v60-preview.mp4": "d4e78e80016ccf7d8c098105eb6375b3d218c2e1fb51f6a7ee437e5932309cdd",
-    "v60-poster.webp": "8fa3c6f6250a539eade614feea04ef1c2bc86cb4cf922733546fb41cf4f5ee45"
+    "v60-suenos.blend": "70092574810ab714a194357e15a9f04b0f036bc196508b038b160b5e9a2fcd44",
+    "v60-preview.mp4": "a759d85db51cb88204270a0e291ba479161e4995d96337634c5785341fd5f21a",
+    "v60-poster.webp": "0e9f80ceae995908925bc63a5448e4ea6b4e80eb4b7ac455b0326ade708a31bd"
   }
 }

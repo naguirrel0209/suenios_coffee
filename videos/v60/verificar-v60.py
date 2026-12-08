@@ -1,10 +1,11 @@
 """Verificación del .blend entregado: endpoints, niveles, receta, límites y encuadre."""
-import bpy,json,math
+import bpy,bmesh,json,math
 from pathlib import Path
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
 out=Path(__file__).resolve().parent
 s=next(sc for sc in bpy.data.scenes if sc.name.startswith('SUEÑOS'))
+if bpy.context.window:bpy.context.window.scene=s
 states=json.loads((out/'estados-v60.json').read_text(encoding='utf-8'))
 fail=[];checks={};max_endpoint_error=0
 checks['one_scene']=len(bpy.data.scenes)==1
@@ -22,10 +23,12 @@ for f,st in enumerate(states,1):
         end=Vector(s.objects['AGUA · chorro desde cuello a lecho'].data.splines[0].points[-1].co[:3])
         if f>=97 and math.hypot(end.x,end.y)>.435:fail.append(['water_outside_bed',f])
         if f<70:
-            expected=.078+(end.z-1.82)*.627
+            expected=.078+(end.z-s.objects['V60 + filtro + lecho · equipo único'].location.z-1.82)*.627
             if abs(expected-math.hypot(end.x,end.y))>.005:fail.append(['rinse_off_paper',f])
     for name,start,last,center,rim,radius in [('DESCARTE · agua a cuenco',42,54,(-1.88,-.15),.50,.61),('SERVICIO · jarra a taza',341,367,(1.72,-.58),.91,.555)]:
         if start<=f<=last:
+            vessel=s.objects['DESCARTE · cuenco' if start==42 else 'TAZA · servicio final']
+            rim=vessel.location.z+rim*vessel.scale.z;radius*=vessel.scale.x
             ob=s.objects[name];pts=ob.data.splines[0].points
             a=Vector(pts[0].co[:3]);end=Vector(pts[-1].co[:3])
             jar=s.objects['JARRA · equipo único']
@@ -43,7 +46,7 @@ for f,st in enumerate(states,1):
     if st['drip']:
         pts=s.objects['CAFÉ · hilo filtrado'].data.splines[0].points
         end=Vector(pts[-1].co[:3])
-        expected=st['server_level']+.02 if st['server_ml']>.1 else .135
+        expected=s.objects['JARRA · equipo único'].location.z+st['server_level']+.003
         if math.hypot(end.x,end.y)>.30 or abs(end.z-expected)>.005:fail.append(['drip_endpoint',f])
 checks['all_streams_reach_vessel']=not fail
 checks['max_endpoint_error_units']=max_endpoint_error
@@ -65,6 +68,19 @@ mix=next(n for n in dripmaterial.node_tree.nodes if n.type=='MIX_SHADER')
 s.frame_set(23);rinse_mix=mix.inputs[0].default_value
 s.frame_set(240);coffee_mix=mix.inputs[0].default_value
 checks['rinse_is_clear_then_coffee']=rinse_mix==0 and coffee_mix==1
+s.frame_set(1)
+checks['v60_rests_on_server']=abs((s.objects['V60 + filtro + lecho · equipo único'].location.z+1.72)-(s.objects['JARRA · equipo único'].location.z+1.60))<.0001
+checks['equipment_rests_on_table']=all(abs(s.objects[name].location.z+base*s.objects[name].scale.z)<.0001 for name,base in [('JARRA · equipo único',.09),('TAZA · servicio final',.07),('DESCARTE · cuenco',.06)])
+volumes=[]
+for f in [32,193,289,330,350,354,360,364,367,384]:
+    s.frame_set(f);dg=bpy.context.evaluated_depsgraph_get()
+    for name,field in [('JARRA · líquido y menisco','server_ml'),('Taza · café servido','cup_ml'),('Cuenco · agua descartada','waste_ml')]:
+        ob=s.objects[name].evaluated_get(dg);me=ob.to_mesh();bm=bmesh.new();bm.from_mesh(me)
+        ml=abs(bm.calc_volume(signed=True))*abs(ob.matrix_world.determinant())*343
+        bm.free();ob.to_mesh_clear();target=states[f-1][field]
+        volumes.append({'frame':f,'liquid':field,'target_ml':target,'mesh_ml':round(ml,4),'passed':abs(ml-target)<max(1.5,target*.015)})
+checks['mesh_volumes']=volumes
+checks['volume_conserved_while_tilting']=all(x['passed'] for x in volumes)
 # Cup and server remain in the square frame; small margin is accepted around glass highlights.
 framing=[]
 for f in [1,45,96,150,250,318,350,384]:
@@ -76,8 +92,16 @@ for f in [1,45,96,150,250,318,350,384]:
         framing.append({'frame':f,'object':name,'in_frame':good})
 checks['framing']=framing
 checks['cup_and_server_in_frame']=all(x['in_frame'] for x in framing)
+removed=[]
+for f in [342,354,384]:
+    s.frame_set(f)
+    parts=[o for o in s.objects['V60 + filtro + lecho · equipo único'].children_recursive if o.type in ('MESH','CURVE') and not o.hide_render]
+    right=max(world_to_camera_view(s,s.camera,o.matrix_world@Vector(v)).x for o in parts for v in o.bound_box)
+    removed.append({'frame':f,'rightmost_camera_x':right,'passed':right<0})
+checks['removed_v60_bounds']=removed
+checks['v60_completely_removed']=all(x['passed'] for x in removed)
 checks['failures']=fail
-critical=['one_scene','frames_fps_resolution','one_of_each_equipment','four_step_markers','all_streams_reach_vessel','continuous_boundaries','rinse_discarded_before_coffee','brew_water_320_g','final_server_empty','final_cup_280_ml','no_external_textures','no_rendered_titles_or_quantities','rinse_is_clear_then_coffee','cup_and_server_in_frame']
+critical=['one_scene','frames_fps_resolution','one_of_each_equipment','four_step_markers','all_streams_reach_vessel','continuous_boundaries','rinse_discarded_before_coffee','brew_water_320_g','final_server_empty','final_cup_280_ml','no_external_textures','no_rendered_titles_or_quantities','rinse_is_clear_then_coffee','cup_and_server_in_frame','v60_rests_on_server','equipment_rests_on_table','volume_conserved_while_tilting','v60_completely_removed']
 checks['passed']=all(checks[k] for k in critical)
 out.joinpath('verificacion-v60.json').write_text(json.dumps(checks,indent=2,ensure_ascii=False),encoding='utf-8')
 print(json.dumps(checks,indent=2,ensure_ascii=False))

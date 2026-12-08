@@ -2,6 +2,16 @@
 
 Entrega independiente del sitio, aprobada en este chat. Solo se trabaja el V60.
 
+## Pasada de realismo aprobada
+
+La segunda versión mantiene cámara, encuadre, receta, duración y los mismos cuatro tramos. Añade 1500 fragmentos de molienda con relieve irregular; película húmeda con pequeñas ondas; cúpulas de CO₂ de tamaños distintos; papel fino con pliegues, fibras y un frente de humedad; acero cepillado y reflejos de estudio más suaves.
+
+Se corrigen los apoyos del V60 sobre la jarra y del equipo sobre la mesa. La superficie del líquido permanece horizontal al inclinar la jarra y el volumen se calibra contra la malla renderizada. La taza se ajusta a la capacidad de la bebida y el líquido sigue sus paredes. Las gotas finales caen más rápido y sus intervalos aumentan. La jarra termina el servicio con una inclinación progresiva, en lugar de hacer desaparecer el líquido de un recipiente casi vertical.
+
+`pruebas-realismo/` contiene los cuatro renders de control (90, 150, 250 y 354). `mejorar-realismo.py` aplica la segunda pasada sobre la escena base; `recalibrar-fluidos.py` permite regenerar solo las superficies y sus niveles. Ambos son herramientas de autoría: el archivo `.blend` entregado ya contiene los resultados y no ejecuta scripts al abrirse.
+
+`comparacion-realismo.png` muestra la floración anterior a la izquierda y la actual a la derecha, con la misma cámara. La referencia anterior procede del commit `38e44ba`.
+
 ## Archivos
 
 - `v60-suenos.blend`: una escena editable, cámara y luces de estudio, materiales procedurales, cuatro tramos marcados. No requiere modelos, fuentes, texturas ni cachés externos.
@@ -30,7 +40,7 @@ La pausa principal de floración va de 143 a 192. El último goteo termina en 31
 
 Receta de referencia: **20 g de café / 320 g de agua / molienda media / 92–96 °C / 2:30–3:00 minutos reales**, comprimidos en 16 segundos. El enjuague usa 80 ml adicionales que se descartan antes de añadir café. La floración usa 60 g y el vertido principal 260 g. Rendimiento visual: 280 ml, con retención estimada de 40 g en los 20 g de café. El agua de enjuague nunca se mezcla con la bebida.
 
-Los líquidos son geometría animada con niveles calibrados, no una simulación física de fluidos. Esto permite reproducir la secuencia y recorrerla hacia atrás sin cachés. Las superficies se compensan al inclinar la jarra; el volumen se calibra en sus poses verticales. La escala es 1 unidad = 7 cm. Chorros y extremos se comprueban contra sus recipientes.
+Los líquidos son geometría animada con niveles calibrados, no una simulación física de fluidos. Esto permite reproducir la secuencia y recorrerla hacia atrás sin cachés. Cada volumen se obtiene recortando el interior del recipiente por un plano horizontal y se corrige por el volumen de la propia malla, también durante el servicio. La escala es 1 unidad = 7 cm. Se comprueban los extremos de los chorros, el paso por las bocas, los apoyos, las transiciones y el volumen de jarra/taza/cuenco en poses representativas.
 
 ## Referencia del prototipo revisado
 
@@ -59,7 +69,7 @@ Los recursos raster requieren conectar un reproductor de secuencia al progreso a
 
 ## Reproducir/exportar
 
-`crear-v60.py` construye una escena nueva en Blender y conserva la escena abierta. `ajustar-continuidad.py` documenta los ajustes aplicados; la escena entregada ya los incluye. `finalizar-escena.py` se ejecuta **solo en un Blender background independiente** para guardar el archivo con una única escena y apertura directa. No ejecutar ese paso en la sesión de trabajo del usuario.
+Para reconstruir desde código, partir de un archivo nuevo de Blender. `crear-v60.py` construye la escena base y conserva la escena inicial abierta. Sobre esa escena, `mejorar-realismo.py` aplica una sola vez la versión 2. `ajustar-continuidad.py` conserva el ajuste de la primera versión como referencia histórica; no ejecutarlo sobre la versión 2. `finalizar-escena.py` se ejecuta **solo en un Blender background independiente** para guardar el archivo con una única escena y apertura directa. No ejecutar ese paso en la sesión de trabajo del usuario.
 
 ```powershell
 & 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe' --background 'videos/v60/v60-suenos.blend' --python 'videos/v60/renderizar-v60.py'
@@ -67,4 +77,4 @@ Los recursos raster requieren conectar un reproductor de secuencia al progreso a
 & 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe' --background 'videos/v60/v60-suenos.blend' --python 'videos/v60/exportar-preview.py'
 ```
 
-Render Cycles, 40 muestras con denoising, luces de área, AgX y fondo espresso. Se desactiva Persistent Data para evitar un artefacto de sombreado al reducir el frente de humectación. El render es reanudable y no sobrescribe fotogramas existentes salvo que se pase `-- inicio fin --force`.
+Render Cycles, 48 muestras con denoising, luces de área, AgX y fondo espresso. Se desactiva Persistent Data para evitar un artefacto de sombreado al reducir el frente de humectación. El render es reanudable y no sobrescribe fotogramas existentes salvo que se pase `-- inicio fin --force`.

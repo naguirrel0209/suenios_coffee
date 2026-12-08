@@ -49,7 +49,7 @@
         0,
         0
       ],
-      "level_delta": 0.0
+      "level_delta": 0.0002444348239175609
     }
   ],
   "continuous_boundaries": true,
@@ -61,6 +61,221 @@
   "no_external_textures": true,
   "no_rendered_titles_or_quantities": true,
   "rinse_is_clear_then_coffee": true,
+  "v60_rests_on_server": true,
+  "equipment_rests_on_table": true,
+  "mesh_volumes": [
+    {
+      "frame": 32,
+      "liquid": "server_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.8998,
+      "passed": true
+    },
+    {
+      "frame": 32,
+      "liquid": "cup_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 32,
+      "liquid": "waste_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 193,
+      "liquid": "server_ml",
+      "target_ml": 22,
+      "mesh_ml": 22.1747,
+      "passed": true
+    },
+    {
+      "frame": 193,
+      "liquid": "cup_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 193,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 289,
+      "liquid": "server_ml",
+      "target_ml": 250,
+      "mesh_ml": 249.9611,
+      "passed": true
+    },
+    {
+      "frame": 289,
+      "liquid": "cup_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 289,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 330,
+      "liquid": "server_ml",
+      "target_ml": 280,
+      "mesh_ml": 280.1803,
+      "passed": true
+    },
+    {
+      "frame": 330,
+      "liquid": "cup_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 330,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 350,
+      "liquid": "server_ml",
+      "target_ml": 202.5762,
+      "mesh_ml": 202.5941,
+      "passed": true
+    },
+    {
+      "frame": 350,
+      "liquid": "cup_ml",
+      "target_ml": 77.4238,
+      "mesh_ml": 77.3782,
+      "passed": true
+    },
+    {
+      "frame": 350,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 354,
+      "liquid": "server_ml",
+      "target_ml": 140.0,
+      "mesh_ml": 139.9487,
+      "passed": true
+    },
+    {
+      "frame": 354,
+      "liquid": "cup_ml",
+      "target_ml": 140.0,
+      "mesh_ml": 139.9895,
+      "passed": true
+    },
+    {
+      "frame": 354,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 360,
+      "liquid": "server_ml",
+      "target_ml": 49.959,
+      "mesh_ml": 49.9587,
+      "passed": true
+    },
+    {
+      "frame": 360,
+      "liquid": "cup_ml",
+      "target_ml": 230.041,
+      "mesh_ml": 230.1947,
+      "passed": true
+    },
+    {
+      "frame": 360,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 364,
+      "liquid": "server_ml",
+      "target_ml": 10.3232,
+      "mesh_ml": 10.3457,
+      "passed": true
+    },
+    {
+      "frame": 364,
+      "liquid": "cup_ml",
+      "target_ml": 269.6768,
+      "mesh_ml": 269.7273,
+      "passed": true
+    },
+    {
+      "frame": 364,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 367,
+      "liquid": "server_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 367,
+      "liquid": "cup_ml",
+      "target_ml": 280,
+      "mesh_ml": 280.1857,
+      "passed": true
+    },
+    {
+      "frame": 367,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "liquid": "server_ml",
+      "target_ml": 0,
+      "mesh_ml": 0.0,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "liquid": "cup_ml",
+      "target_ml": 280,
+      "mesh_ml": 280.1983,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "liquid": "waste_ml",
+      "target_ml": 80,
+      "mesh_ml": 79.9854,
+      "passed": true
+    }
+  ],
+  "volume_conserved_while_tilting": true,
   "framing": [
     {
       "frame": 1,
@@ -144,6 +359,24 @@
     }
   ],
   "cup_and_server_in_frame": true,
+  "removed_v60_bounds": [
+    {
+      "frame": 342,
+      "rightmost_camera_x": -0.1534547060728073,
+      "passed": true
+    },
+    {
+      "frame": 354,
+      "rightmost_camera_x": -0.1534547060728073,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "rightmost_camera_x": -0.1534547060728073,
+      "passed": true
+    }
+  ],
+  "v60_completely_removed": true,
   "failures": [],
   "passed": true
 }

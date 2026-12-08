@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "brand": "Sueños Coffee",
   "method": "v60",
   "editable": "../v60-suenos.blend",
@@ -80,12 +80,19 @@
   },
   "render": {
     "engine": "Cycles",
-    "samples": 40,
+    "samples": 48,
     "denoising": true,
     "colorManagement": "AgX",
     "imageFormat": "WebP",
     "quality": 90
   },
-  "simulation": "deterministic animated geometry; no fluid cache",
-  "textInRender": false
+  "simulation": "deterministic clipped liquid volumes, horizontal free surface, mesh-volume correction; no fluid cache",
+  "textInRender": false,
+  "realism": {
+    "irregularCoffeeFragments": 1500,
+    "paper": "fibers, folds and progressive wetting",
+    "metal": "brushed steel",
+    "liquid": "ripples, meniscus and volume conservation while tilting",
+    "equipmentContact": "V60 rests on server; equipment rests on table"
+  }
 }

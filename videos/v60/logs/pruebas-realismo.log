@@ -1,0 +1,15 @@
+00:01.859  blend            | Read blend: "C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\v60-suenos.blend"
+00:02.062  cycles           | WARNING Driver version is too old
+00:06.265  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\pruebas-realismo\v60-0090.png'
+BlenderMCP addon registered
+PRUEBA_COMPLETA 90
+00:09.515  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\pruebas-realismo\v60-0150.png'
+PRUEBA_COMPLETA 150
+00:12.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\pruebas-realismo\v60-0250.png'
+PRUEBA_COMPLETA 250
+00:16.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\pruebas-realismo\v60-0354.png'
+PRUEBA_COMPLETA 354
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit
