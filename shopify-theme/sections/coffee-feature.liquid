@@ -3,7 +3,7 @@
 {%- assign alt = 'home.feature_alt' | t -%}
 <section class="section featured coffee-feature">
   <div class="feature-pack">
-    {%- if product.featured_image -%}
+    {%- if product != blank and product.featured_image != blank -%}
       {{ product.featured_image | image_url: width: 1200 | image_tag: widths: '480, 800, 1200', sizes: '(max-width: 900px) 100vw, 50vw', loading: 'lazy', alt: alt }}
     {%- else -%}
       <img src="{{ 'acatenango-lavado-250g.jpeg' | asset_url }}" alt="{{ alt }}" loading="lazy">

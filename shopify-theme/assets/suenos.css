@@ -518,3 +518,6 @@ a.cart-button{display:inline-block;line-height:1}
 .password-page form{display:grid;gap:12px;max-width:360px;margin:30px auto 0}
 .password-page input{padding:14px;border:1px solid var(--color-line);font:inherit}
 .product-card img,.detail-image img,.hero-image img,.feature-pack img,.editorial-img img,.collection-hero>img{max-width:100%}
+.brew-calculator [id^="dose-hint"]{font-size:12px;margin-top:10px}
+.brew-results strong span{display:inline;font-size:inherit;letter-spacing:inherit;margin:0;color:inherit}
+[data-v60-toggle][hidden],[data-v60-cue][hidden]{display:none}
