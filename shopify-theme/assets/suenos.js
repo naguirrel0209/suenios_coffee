@@ -89,15 +89,15 @@
     const edge = Math.max(1, stageHeight * .18);
     return {y, opacity: clampFinite(Math.min(center / edge, (stageHeight - center) / edge))};
   }
-  function createRitualSeeker(video) {
+  function createRitualSeeker(video, frames = V60_FRAMES, fps = V60_FPS) {
     let targetFrame = 0, disposed = false;
     const flush = () => {
       if (disposed || video.readyState < 1 || video.seeking) return;
       const duration = Number.isFinite(video.duration) ? video.duration : 0;
       if (duration <= 0) return;
-      const last = Math.min(V60_FRAMES - 1, Math.max(0, Math.ceil(duration * V60_FPS) - 1));
-      const time = Math.min(targetFrame, last) / V60_FPS;
-      if (Math.abs(video.currentTime - time) >= 1 / (V60_FPS * 2)) video.currentTime = time;
+      const last = Math.min(frames - 1, Math.max(0, Math.ceil(duration * fps) - 1));
+      const time = Math.min(targetFrame, last) / fps;
+      if (Math.abs(video.currentTime - time) >= 1 / (fps * 2)) video.currentTime = time;
     };
     // iOS Safari ignora preload y no descarga el video hasta que se reproduce:
     // se inicia un instante (silenciado) y se pausa para poder recorrerlo con el scroll.
@@ -116,7 +116,7 @@
     video.addEventListener('play', pause);
     ['touchend', 'pointerdown', 'keydown'].forEach(type => window.addEventListener(type, prime, {passive: true}));
     video.pause();
-    return {prime, seek(progress) {targetFrame = ritualFrame(progress); flush(); prime();}};
+    return {prime, seek(progress) {targetFrame = Math.round(clampFinite(progress) * (frames - 1)); flush(); prime();}};
   }
 
   /* ---------- Utilidades ---------- */
@@ -305,6 +305,13 @@
     const method = root.dataset.brewWalkthrough;
     const toggle = root.querySelector('[data-motion-toggle]');
     const parts = [...root.querySelectorAll('[data-brew]')];
+    // Prensa francesa: video que avanza con el scroll; se carga al abrir el método.
+    const film = root.querySelector('[data-brew-film]');
+    const filmVideo = film?.querySelector('[data-brew-film-video]');
+    const filmPoster = film?.querySelector('[data-brew-film-poster]');
+    const seeker = filmVideo ? createRitualSeeker(filmVideo, Number(film.dataset.frames) || 576, Number(film.dataset.fps) || 24) : null;
+    let filmFailed = false;
+    filmVideo?.addEventListener('error', () => {filmFailed = true; schedule();});
     let pending = 0, visible = true, paused = false;
     const active = () => !root.closest('[hidden]');
     const draw = () => {
@@ -315,6 +322,15 @@
       const bounds = staticMode ? null : root.getBoundingClientRect();
       const header = headerHeight(compactQuery.matches ? 68 : 92);
       const progress = staticMode ? 1 : Math.max(0, Math.min(1, (header - bounds.top) / Math.max(1, bounds.height - document.documentElement.clientHeight + header)));
+      if (seeker) {
+        const still = staticMode || filmFailed;
+        filmVideo.hidden = still && Boolean(filmPoster);
+        if (filmPoster) filmPoster.hidden = !still;
+        if (!still) {
+          if (!filmVideo.getAttribute('src')) {filmVideo.src = film.dataset.src; seeker.prime();}
+          seeker.seek(progress);
+        }
+      }
       const values = brewFrame(method, progress);
       parts.forEach(node => {
         const value = values[node.dataset.brew];

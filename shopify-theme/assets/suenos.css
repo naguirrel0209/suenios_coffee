@@ -137,6 +137,9 @@
 .brew-walk-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:5%;max-width:1440px;margin:auto;align-items:start}
 .brew-visual{position:sticky;top:106px;grid-column:2;grid-row:1;height:calc(100svh - 126px);max-height:800px;min-height:380px;display:flex;flex-direction:column;justify-content:center;align-items:center;pointer-events:none}
 .brew-art{width:100%;height:100%;min-height:0;max-height:680px;overflow:visible}
+.brew-film{width:100%;height:100%;min-height:0;max-height:680px;display:flex;align-items:center;justify-content:center}
+.brew-film video,.brew-film img{display:block;max-width:100%;max-height:100%;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:4px;background:#d9d4cc}
+.brew-film video[hidden],.brew-film img[hidden]{display:none}
 .brew-visual>.eyebrow{font-size:9px;text-align:center;margin:0;padding:20px 0;letter-spacing:.16em}
 .brew-instructions{grid-column:1;grid-row:1}
 .brew-instruction{min-height:72svh;padding:65px 0;display:flex;flex-direction:column;align-items:start;justify-content:center}
@@ -154,7 +157,7 @@
   .brew-results{gap:12px}.brew-results strong{font-size:26px}.brew-results span{font-size:8px;line-height:1.7;letter-spacing:.08em}
   .brew-walk-toolbar{align-items:start;flex-direction:column;gap:12px}
   .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
-  .brew-art{max-width:100%;width:auto;max-height:345px}.brew-visual>.eyebrow{font-size:8px;padding:5px 0 12px}
+  .brew-art{max-width:100%;width:auto;max-height:345px}.brew-film{max-height:345px}.brew-film video,.brew-film img{width:auto;height:100%}.brew-visual>.eyebrow{font-size:8px;padding:5px 0 12px}
   .brew-instruction{min-height:63svh;padding:40px 0}.brew-instruction h2{font-size:34px}.brew-instruction p{font-size:14px}
   .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
   .brew-walkthrough[data-static="true"] .brew-instruction{min-height:0;padding:35px 0}

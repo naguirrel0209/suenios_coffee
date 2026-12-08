@@ -10,7 +10,10 @@
       "type": "brew-guide",
       "settings": {
         "video_mobile_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/v60-suenos.mp4?v=1796717344",
-        "video_desktop_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/v60-desktop.mp4?v=1796717344"
+        "video_desktop_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/v60-desktop.mp4?v=1796717344",
+        "french_video_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-francesa.mp4?v=1796770064",
+        "french_start_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-inicio.webp?v=1796770064",
+        "french_poster_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-poster.webp?v=1796770064"
       }
     },
     "closing": {

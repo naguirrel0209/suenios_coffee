@@ -14,6 +14,12 @@
       assign desktop_src = source.url
     endif
   endfor
+  assign french_src = section.settings.french_video_url
+  for source in section.settings.french_video.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign french_src = source.url
+    endif
+  endfor
 -%}
 <div data-brew-guide>
   <section class="section brew-settings">
@@ -83,7 +89,16 @@
       <section class="brew-walkthrough brew-{{ method }}" data-brew-walkthrough="{{ method }}" aria-label="{{ 'brew.walk_aria' | t }}">
         <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span><button class="journey-toggle" type="button" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button></div>
         <div class="brew-walk-layout">
-          <div class="brew-visual">{% render 'brew-scene', method: method %}<span class="eyebrow light">{{ prefix | append: '.name' | t }} · SUEÑOS COFFEE</span></div>
+          <div class="brew-visual">
+            {%- if method == 'french' and french_src != blank -%}
+              <div class="brew-film" aria-hidden="true" data-brew-film data-src="{{ french_src }}" data-frames="576" data-fps="24">
+                <video muted playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback{% if section.settings.french_start_url != blank %} poster="{{ section.settings.french_start_url }}"{% endif %} data-brew-film-video></video>
+                {%- if section.settings.french_poster_url != blank -%}<img src="{{ section.settings.french_poster_url }}" alt="" width="960" height="720" loading="lazy" data-brew-film-poster hidden>{%- endif -%}
+              </div>
+            {%- else -%}
+              {% render 'brew-scene', method: method %}
+            {%- endif -%}
+            <span class="eyebrow light">{{ prefix | append: '.name' | t }} · SUEÑOS COFFEE</span></div>
           <div class="brew-instructions">
             {%- for n in (1..4) -%}
               {%- assign step = prefix | append: '.step' | append: n -%}
@@ -106,7 +121,13 @@
     { "type": "video", "id": "video_mobile", "label": "Video móvil y tablet (cuadrado, v60-suenos.mp4)" },
     { "type": "url", "id": "video_mobile_url", "label": "O URL del video móvil (MP4)" },
     { "type": "video", "id": "video_desktop", "label": "Video escritorio (panorámico, v60-desktop.mp4)" },
-    { "type": "url", "id": "video_desktop_url", "label": "O URL del video de escritorio (MP4)" }
+    { "type": "url", "id": "video_desktop_url", "label": "O URL del video de escritorio (MP4)" },
+    { "type": "header", "content": "Animación prensa francesa" },
+    { "type": "paragraph", "content": "Video 4:3 de 576 fotogramas a 24 fps que avanza con el scroll. Sin video se muestra la ilustración animada." },
+    { "type": "video", "id": "french_video", "label": "Video de prensa francesa (prensa-francesa.mp4)" },
+    { "type": "url", "id": "french_video_url", "label": "O URL del video de prensa francesa (MP4)" },
+    { "type": "url", "id": "french_start_url", "label": "URL de la imagen inicial (prensa-inicio.webp)" },
+    { "type": "url", "id": "french_poster_url", "label": "URL de la imagen final, taza servida (prensa-poster.webp)" }
   ],
   "presets": [{ "name": "Guía de preparación" }]
 }
