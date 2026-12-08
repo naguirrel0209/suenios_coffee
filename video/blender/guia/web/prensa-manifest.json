@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "method": "french",
+  "fps": 24,
+  "frameCount": 576,
+  "durationSeconds": 24,
+  "width": 960,
+  "height": 720,
+  "aspectRatio": "4:3",
+  "framePattern": "frames/prensa-{frame:04d}.webp",
+  "frameNumbering": "one-based-inclusive",
+  "progressToFrame": "1 + Math.round(Math.min(1, Math.max(0, p)) * 575)",
+  "progressToVideoTime": "Math.round(Math.min(1, Math.max(0, p)) * 575) / 24",
+  "stepIndex": "Math.floor((frame - 1) / 144)",
+  "video": "../prensa-francesa-guia-preview.mp4",
+  "initial": "prensa-inicio.webp",
+  "poster": "prensa-poster.webp",
+  "fit": "contain",
+  "autoplay": false,
+  "reducedMotion": "poster",
+  "embeddedText": false,
+  "recipe": {"coffeeGrams": 30, "waterGrams": 480, "grind": "coarse", "temperatureC": [92,96], "steepMinutes": 4, "additionalRinseMl": 80, "servedMl": 420, "retainedMl": 60},
+  "steps": [
+    {"id":1,"title":"Comienza con el café","firstFrame":1,"lastFrame":144,"startSeconds":0,"endSecondsExclusive":6,"still":"prensa-paso-01.webp"},
+    {"id":2,"title":"Añade agua y mezcla","firstFrame":145,"lastFrame":288,"startSeconds":6,"endSecondsExclusive":12,"still":"prensa-paso-02.webp"},
+    {"id":3,"title":"Dale su tiempo","firstFrame":289,"lastFrame":432,"startSeconds":12,"endSecondsExclusive":18,"still":"prensa-paso-03.webp"},
+    {"id":4,"title":"Baja el émbolo y sirve","firstFrame":433,"lastFrame":576,"startSeconds":18,"endSecondsExclusive":24,"still":"prensa-paso-04.webp"}
+  ],
+  "integrationStatus": "prepared-not-integrated"
+}

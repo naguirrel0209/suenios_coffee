@@ -1,0 +1,915 @@
+{
+  "passed": true,
+  "errors": [],
+  "samples": [
+    {
+      "frame": 24,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 78,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 110,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 124,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 144,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 145,
+      "press_expected_ml": 0.0,
+      "press_mesh_ml": 0.2972,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 160,
+      "press_expected_ml": 25.05875,
+      "press_mesh_ml": 25.1962,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 200,
+      "press_expected_ml": 407.06622,
+      "press_mesh_ml": 406.5807,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 216,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.3674,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 251,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8114,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 288,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8156,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 289,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8166,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 324,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 385,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 432,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 433,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 454,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 472,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 484,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.8157,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 516,
+      "press_expected_ml": 480.0,
+      "press_mesh_ml": 479.1033,
+      "cup_expected_ml": 0.0,
+      "cup_mesh_ml": 0.003,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 522,
+      "press_expected_ml": 445.37757,
+      "press_mesh_ml": 443.7736,
+      "cup_expected_ml": 9.23265,
+      "cup_mesh_ml": 11.0607,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 528,
+      "press_expected_ml": 359.97558,
+      "press_mesh_ml": 359.2299,
+      "cup_expected_ml": 72.7071,
+      "cup_mesh_ml": 73.6502,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 536,
+      "press_expected_ml": 214.98881,
+      "press_mesh_ml": 215.4385,
+      "cup_expected_ml": 210.0,
+      "cup_mesh_ml": 209.6969,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 544,
+      "press_expected_ml": 94.62243,
+      "press_mesh_ml": 94.7524,
+      "cup_expected_ml": 347.2929,
+      "cup_mesh_ml": 347.0237,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 550,
+      "press_expected_ml": 60.0,
+      "press_mesh_ml": 60.2254,
+      "cup_expected_ml": 410.76735,
+      "cup_mesh_ml": 410.4455,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 553,
+      "press_expected_ml": 60.0,
+      "press_mesh_ml": 60.1632,
+      "cup_expected_ml": 420.0,
+      "cup_mesh_ml": 419.7185,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 568,
+      "press_expected_ml": 60.0,
+      "press_mesh_ml": 60.1155,
+      "cup_expected_ml": 420.0,
+      "cup_mesh_ml": 419.7022,
+      "press_manifold": true,
+      "cup_manifold": true
+    },
+    {
+      "frame": 576,
+      "press_expected_ml": 60.0,
+      "press_mesh_ml": 60.1155,
+      "cup_expected_ml": 420.0,
+      "cup_mesh_ml": 419.7003,
+      "press_manifold": true,
+      "cup_manifold": true
+    }
+  ],
+  "boundaries": [
+    {
+      "frames": [
+        144,
+        145
+      ],
+      "position_deltas_m": {
+        "CTRL_Prensa_Inclinacion": 0.0,
+        "CTRL_Tapa_Retirar_Colocar": 0.0,
+        "CTRL_Embolo_Deslizar_Z": 0.0,
+        "CTRL_Taza": 0.0
+      }
+    },
+    {
+      "frames": [
+        288,
+        289
+      ],
+      "position_deltas_m": {
+        "CTRL_Prensa_Inclinacion": 0.0,
+        "CTRL_Tapa_Retirar_Colocar": 0.0,
+        "CTRL_Embolo_Deslizar_Z": 0.0,
+        "CTRL_Taza": 0.0
+      }
+    },
+    {
+      "frames": [
+        432,
+        433
+      ],
+      "position_deltas_m": {
+        "CTRL_Prensa_Inclinacion": 0.0,
+        "CTRL_Tapa_Retirar_Colocar": 0.0,
+        "CTRL_Embolo_Deslizar_Z": 0.0,
+        "CTRL_Taza": 0.0
+      }
+    }
+  ],
+  "framing": [
+    {
+      "frame": 1,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 1,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 1,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 24,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 24,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 24,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 78,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 78,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 78,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 124,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 124,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 124,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 144,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 144,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 144,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 200,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 200,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 200,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 251,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 251,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 251,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 324,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 324,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 324,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 385,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 385,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 385,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 432,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 432,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 432,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 472,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 472,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 472,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 516,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 516,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 516,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 536,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 536,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 536,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 550,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 550,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 550,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    },
+    {
+      "frame": 576,
+      "object": "Cuerpo_Vidrio_2.2mm_Pico_Integrado",
+      "inside": true
+    },
+    {
+      "frame": 576,
+      "object": "Taza_Vidrio_Pared_2.4mm",
+      "inside": true
+    },
+    {
+      "frame": 576,
+      "object": "Embolo_Pomo_Negro",
+      "inside": true
+    }
+  ],
+  "lidPlacement": [
+    {
+      "frame": 296,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.01475997269153595,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 297,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.020524725317955017,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 298,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.035974256694316864,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 299,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.05834146589040756,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 300,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.08485930413007736,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 301,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.11276067793369293,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 302,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.13927851617336273,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 303,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.16164572536945343,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 304,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.17709524929523468,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 305,
+      "centerOffsetM": 0.15014062275437495,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 306,
+      "centerOffsetM": 0.1466437376305494,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 307,
+      "centerOffsetM": 0.13705550138388606,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 308,
+      "centerOffsetM": 0.12272953467675145,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 309,
+      "centerOffsetM": 0.1050194773135201,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 310,
+      "centerOffsetM": 0.08527898057934175,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 311,
+      "centerOffsetM": 0.06486165317836512,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 312,
+      "centerOffsetM": 0.04512115243729786,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 313,
+      "centerOffsetM": 0.027411097824899634,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 314,
+      "centerOffsetM": 0.013085132493181608,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 315,
+      "centerOffsetM": 0.003496889846878343,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 316,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.18285998702049255,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 317,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.18109826743602753,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 318,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.17645373940467834,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 319,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.16988733410835266,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 320,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.16235999763011932,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 321,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.1548326462507248,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 322,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.1482662409543991,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 323,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.14362171292304993,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    },
+    {
+      "frame": 324,
+      "centerOffsetM": 0.0,
+      "filterBottomZ": 0.1418599933385849,
+      "clearOfGlass": true,
+      "knobInCamera": true
+    }
+  ],
+  "streamClearance": [
+    {
+      "frame": 517,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 518,
+      "spoutAboveCupRimM": 0.04639997333288193,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 519,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 520,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 521,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 522,
+      "spoutAboveCupRimM": 0.04640001803636551,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 523,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 524,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 525,
+      "spoutAboveCupRimM": 0.04639997333288193,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 526,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 527,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 528,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 529,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 530,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 531,
+      "spoutAboveCupRimM": 0.04639997333288193,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 532,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 533,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 534,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 535,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 536,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 537,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 538,
+      "spoutAboveCupRimM": 0.04640001803636551,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 539,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 540,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 541,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 542,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 543,
+      "spoutAboveCupRimM": 0.04639997333288193,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 544,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 545,
+      "spoutAboveCupRimM": 0.046400003135204315,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 546,
+      "spoutAboveCupRimM": 0.04640001803636551,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 547,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 548,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 549,
+      "spoutAboveCupRimM": 0.04639998823404312,
+      "headInsideCupXY": true
+    },
+    {
+      "frame": 550,
+      "spoutAboveCupRimM": 0.04636836796998978,
+      "headInsideCupXY": true
+    }
+  ],
+  "external_images": [],
+  "frames": 576,
+  "fps": 24,
+  "recipe": {
+    "coffee_g": 30,
+    "water_g": 480,
+    "temperature_c": [
+      92,
+      96
+    ],
+    "steep_minutes": 4,
+    "extra_rinse_ml": 80,
+    "served_ml": 420,
+    "retained_ml": 60
+  }
+}

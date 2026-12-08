@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "decodedFrames": [
+    {
+      "frame": 124,
+      "meanAbsoluteError": 0.002300519496202469,
+      "percentile99": 0.019607841968536377
+    },
+    {
+      "frame": 251,
+      "meanAbsoluteError": 0.002320274943485856,
+      "percentile99": 0.019607841968536377
+    },
+    {
+      "frame": 310,
+      "meanAbsoluteError": 0.0023909995798021555,
+      "percentile99": 0.019607901573181152
+    },
+    {
+      "frame": 385,
+      "meanAbsoluteError": 0.0017865701811388135,
+      "percentile99": 0.0156862735748291
+    },
+    {
+      "frame": 536,
+      "meanAbsoluteError": 0.002524878829717636,
+      "percentile99": 0.027450978755950928
+    },
+    {
+      "frame": 576,
+      "meanAbsoluteError": 0.0026634635869413614,
+      "percentile99": 0.027450978755950928
+    }
+  ],
+  "movieFrameCount": 576,
+  "thresholdMeanAbsoluteError": 0.025
+}
