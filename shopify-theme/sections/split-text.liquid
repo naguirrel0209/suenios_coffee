@@ -8,9 +8,16 @@
       <div><p>{{ 'story.split_text1' | t }}</p><p>{{ 'story.split_text2' | t }}</p></div>
     {%- else -%}
       <div><span class="eyebrow">{{ 'origins.split_eyebrow' | t }}</span><h2>{{ 'origins.split_title_html' | t }}</h2></div>
-      <div><p>{{ 'origins.split_text1' | t }}</p><p>{{ 'origins.split_text2' | t }}</p><a href="https://www.cafcom.com.gt/index.php/regiones-del-cafe/acatenango" class="photo-credit" target="_blank" rel="noopener noreferrer">{{ 'origins.credit' | t }} ↗</a></div>
+      <div><p>{{ 'origins.split_text1' | t }}</p><p>{{ 'origins.split_text2' | t }}</p></div>
   {%- endcase -%}
+  {%- if section.settings.image != blank -%}
+    <figure class="split-landscape">
+      {%- assign alt = 'photos.farm_alt' | t -%}
+      {% render 'theme-image', image: section.settings.image, alt: alt, sizes: '(max-width: 700px) 88vw, 88vw' %}
+    </figure>
+  {%- endif -%}
 </section>
+
 
 {% schema %}
 {
@@ -21,7 +28,8 @@
       { "value": "origins", "label": "Orígenes: el paisaje de Acatenango" },
       { "value": "collection", "label": "Colección: raíces volcánicas" },
       { "value": "story", "label": "Historia: la filosofía Sueños" }
-    ], "default": "origins" }
+    ], "default": "origins" },
+    { "type": "image_picker", "id": "image", "label": "Paisaje junto a la historia" }
   ],
   "presets": [{ "name": "Texto a dos columnas" }]
 }

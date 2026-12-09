@@ -349,5 +349,17 @@
     "contact_faq": "Contacto y preguntas",
     "copyright": "SUEÑOS COFFEE BY DEAUTOR",
     "tagline": "CON INTENCIÓN, DESDE GUATEMALA"
+  },
+  "photos": {
+    "cover_alt": "Frutos de café y cafetales verdes bajo los volcanes de Guatemala",
+    "farm_alt": "Cafetales, personas cosechando y un paisaje volcánico",
+    "volcano_alt": "Cumbres volcánicas sobre las nubes con luz cálida de la mañana",
+    "fruit_alt": "Frutos rojos de café con volcanes al fondo",
+    "night_alt": "Un volcán iluminado bajo un cielo nocturno lleno de estrellas",
+    "gallery_eyebrow": "GUATEMALA · UN PAISAJE POR DESCUBRIR",
+    "gallery_title": "Donde comienza la historia.",
+    "volcano_caption": "Entre volcanes.",
+    "fruit_caption": "El fruto del café.",
+    "night_caption": "Al caer la noche."
   }
 }

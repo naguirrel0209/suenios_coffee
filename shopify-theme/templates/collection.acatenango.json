@@ -3,7 +3,8 @@
     "hero": {
       "type": "origin-hero",
       "settings": {
-        "variant": "collection"
+        "variant": "collection",
+        "image": "shopify://shop_images/fruto_acatenango.jpg"
       }
     },
     "split": {

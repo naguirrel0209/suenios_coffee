@@ -2,12 +2,15 @@
   "sections": {
     "hero": {
       "type": "story",
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/noche_volcan.jpg"
+      }
     },
     "split": {
       "type": "split-text",
       "settings": {
-        "variant": "story"
+        "variant": "story",
+        "image": "shopify://shop_images/finca_acatenango.jpg"
       }
     },
     "values": {

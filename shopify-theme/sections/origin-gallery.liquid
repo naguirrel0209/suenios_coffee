@@ -1,0 +1,59 @@
+{%- assign gallery_eyebrow = 'photos.gallery_eyebrow' | t -%}
+{%- assign gallery_heading = 'photos.gallery_title' | t -%}
+<section class="section origin-gallery">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">{{ section.settings.eyebrow | default: gallery_eyebrow | escape }}</span>
+      <h2>{{ section.settings.heading | default: gallery_heading | escape }}</h2>
+    </div>
+  </div>
+  <div class="origin-gallery-grid">
+    {%- for block in section.blocks -%}
+      {%- if block.settings.image != blank -%}
+        {%- liquid
+          assign alt_key = 'photos.' | append: block.settings.scene | append: '_alt'
+          assign caption_key = 'photos.' | append: block.settings.scene | append: '_caption'
+          assign alt = alt_key | t
+          assign caption = caption_key | t
+          if block.settings.caption != blank
+            assign caption = block.settings.caption
+          endif
+          assign image_sizes = '(max-width: 700px) 88vw, 32vw'
+          if forloop.first
+            assign image_sizes = '(max-width: 700px) 88vw, 55vw'
+          endif
+        -%}
+        <figure class="origin-gallery-item" {{ block.shopify_attributes }}>
+          <div class="origin-gallery-photo">{% render 'theme-image', image: block.settings.image, alt: alt, sizes: image_sizes %}</div>
+          <figcaption>{{ caption | escape }}</figcaption>
+        </figure>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Paisajes de origen",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "info": "Vacío: texto traducido del tema." },
+    { "type": "text", "id": "heading", "label": "Título", "info": "Vacío: texto traducido del tema." }
+  ],
+  "max_blocks": 3,
+  "blocks": [{
+    "type": "landscape",
+    "name": "Paisaje",
+    "settings": [
+      { "type": "image_picker", "id": "image", "label": "Imagen" },
+      { "type": "select", "id": "scene", "label": "Descripción traducida", "options": [
+        { "value": "volcano", "label": "Entre volcanes" },
+        { "value": "fruit", "label": "El fruto del café" },
+        { "value": "night", "label": "Al caer la noche" }
+      ], "default": "volcano" },
+      { "type": "text", "id": "caption", "label": "Pie de foto personalizado", "info": "Vacío: descripción traducida." }
+    ]
+  }],
+  "presets": [{ "name": "Paisajes de origen", "blocks": [{ "type": "landscape" }, { "type": "landscape" }, { "type": "landscape" }] }]
+}
+{% endschema %}

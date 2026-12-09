@@ -4,6 +4,12 @@ Versión en Liquid del sitio React/Vite de este repositorio. Conserva diseño, t
 
 El sitio React sigue intacto en `src/` para Vercel.
 
+## Fotografías de origen
+
+El lote del 9 de diciembre de 2026 incorpora las cinco imágenes facilitadas por el usuario, almacenadas en Archivos de Shopify. La portada usa `portada.jpg`; la galería del inicio combina `vista_volcan.jpg`, `fruto_acatenango.jpg` y `noche_volcan.jpg`; el editorial y los bloques de historia usan `finca_acatenango.jpg`. Orígenes, Nuestra historia y la colección Acatenango también tienen imágenes seleccionadas en sus plantillas.
+
+Las selecciones `shopify://shop_images/...` se pueden cambiar con los selectores del editor. Al instalar el tema en otra tienda, hay que subir las imágenes y volver a seleccionarlas. `assets/origin-photos.css` contiene los estilos de este lote y `DESIGN.md` registra el sistema visual existente. Las nuevas descripciones y los pies de foto tienen versiones ES/EN. Este lote se guarda en el tema personalizado de Shopify; el prototipo React conserva su estado anterior.
+
 ## Estructura
 
 | Carpeta | Contenido |

@@ -1,6 +1,10 @@
 {%- assign is_collection = false -%}
 {%- if section.settings.variant == 'collection' -%}{%- assign is_collection = true -%}{%- endif -%}
 {%- assign alt = 'origins.hero_alt' | t -%}
+{%- if section.settings.image != blank -%}
+  {%- if is_collection -%}{%- assign alt = 'photos.fruit_alt' | t -%}
+  {%- else -%}{%- assign alt = 'photos.volcano_alt' | t -%}{%- endif -%}
+{%- endif -%}
 <section class="collection-hero">
   {%- assign image = section.settings.image -%}
   {%- if image == blank and is_collection and collection.image -%}{%- assign image = collection.image -%}{%- endif -%}

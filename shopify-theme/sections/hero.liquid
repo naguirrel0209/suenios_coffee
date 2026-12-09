@@ -1,4 +1,7 @@
 {%- assign alt = 'home.hero_alt' | t -%}
+{%- if section.settings.image != blank -%}
+  {%- assign alt = 'photos.cover_alt' | t -%}
+{%- endif -%}
 <section class="hero">
   <div class="hero-copy">
     <span class="eyebrow light">{{ 'home.hero_eyebrow' | t }}</span>
@@ -10,11 +13,12 @@
     </div>
     <div class="hero-foot"><span>{{ 'general.route' | t }}</span><span>{{ 'home.hero_foot' | t }}</span></div>
   </div>
-  <div class="hero-image">
-    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', alt: alt, priority: true, sizes: '(max-width: 900px) 100vw, 50vw' %}
-    <span class="vertical">{{ 'home.hero_vertical' | t }}</span>
+  <div class="hero-image{% if section.settings.image != blank %} hero-image--landscape{% endif %}">
+    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', fallback_width: 1024, fallback_height: 1536, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
+    {%- if section.settings.image == blank -%}<span class="vertical">{{ 'home.hero_vertical' | t }}</span>{%- endif -%}
   </div>
 </section>
+
 
 {% schema %}
 {

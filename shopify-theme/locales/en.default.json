@@ -349,5 +349,17 @@
     "contact_faq": "Contact and FAQ",
     "copyright": "SUEÑOS COFFEE BY DEAUTOR",
     "tagline": "WITH INTENTION, FROM GUATEMALA"
+  },
+  "photos": {
+    "cover_alt": "Coffee cherries and green coffee fields beneath the volcanoes of Guatemala",
+    "farm_alt": "Coffee fields, harvesters and a volcanic landscape",
+    "volcano_alt": "Volcanic peaks above clouds in warm morning light",
+    "fruit_alt": "Ripe red coffee cherries with volcanoes in the background",
+    "night_alt": "A glowing volcano beneath a star-filled night sky",
+    "gallery_eyebrow": "GUATEMALA · A LANDSCAPE TO DISCOVER",
+    "gallery_title": "Where the story begins.",
+    "volcano_caption": "Between volcanoes.",
+    "fruit_caption": "The coffee fruit.",
+    "night_caption": "As night falls."
   }
 }

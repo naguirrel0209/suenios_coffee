@@ -1,4 +1,5 @@
 {%- assign alt = 'home.editorial_alt' | t -%}
+{%- if section.settings.image != blank -%}{%- assign alt = 'photos.farm_alt' | t -%}{%- endif -%}
 <section class="editorial dark-section">
   <div class="editorial-img">
     {% render 'theme-image', image: section.settings.image, fallback: 'acatenango.jpg', alt: alt, sizes: '(max-width: 900px) 100vw, 50vw' %}
