@@ -20,6 +20,12 @@
       assign french_src = source.url
     endif
   endfor
+  assign espresso_src = section.settings.espresso_video_url
+  for source in section.settings.espresso_video.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign espresso_src = source.url
+    endif
+  endfor
 -%}
 <div data-brew-guide>
   <section class="section brew-settings">
@@ -90,10 +96,25 @@
         <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span><button class="journey-toggle" type="button" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button></div>
         <div class="brew-walk-layout">
           <div class="brew-visual">
-            {%- if method == 'french' and french_src != blank -%}
-              <div class="brew-film" aria-hidden="true" data-brew-film data-src="{{ french_src }}" data-frames="576" data-fps="24">
-                <video muted playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback{% if section.settings.french_start_url != blank %} poster="{{ section.settings.french_start_url }}"{% endif %} data-brew-film-video></video>
-                {%- if section.settings.french_poster_url != blank -%}<img src="{{ section.settings.french_poster_url }}" alt="" width="960" height="720" loading="lazy" data-brew-film-poster hidden>{%- endif -%}
+            {%- liquid
+              if method == 'french'
+                assign film_src = french_src
+                assign film_start = section.settings.french_start_url
+                assign film_poster = section.settings.french_poster_url
+                assign film_w = 960
+                assign film_h = 720
+              else
+                assign film_src = espresso_src
+                assign film_start = section.settings.espresso_start_url
+                assign film_poster = section.settings.espresso_poster_url
+                assign film_w = 768
+                assign film_h = 768
+              endif
+            -%}
+            {%- if film_src != blank -%}
+              <div class="brew-film" aria-hidden="true" style="--film-ratio:{{ film_w }}/{{ film_h }};--film-r:{{ film_w | times: 1.0 | divided_by: film_h | round: 4 }}" data-brew-film data-src="{{ film_src }}" data-frames="576" data-fps="24">
+                <video muted playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback{% if film_start != blank %} poster="{{ film_start }}"{% endif %} data-brew-film-video></video>
+                {%- if film_poster != blank -%}<img src="{{ film_poster }}" alt="" width="{{ film_w }}" height="{{ film_h }}" loading="lazy" data-brew-film-poster hidden>{%- endif -%}
               </div>
             {%- else -%}
               {% render 'brew-scene', method: method %}
@@ -127,7 +148,13 @@
     { "type": "video", "id": "french_video", "label": "Video de prensa francesa (prensa-francesa.mp4)" },
     { "type": "url", "id": "french_video_url", "label": "O URL del video de prensa francesa (MP4)" },
     { "type": "url", "id": "french_start_url", "label": "URL de la imagen inicial (prensa-inicio.webp)" },
-    { "type": "url", "id": "french_poster_url", "label": "URL de la imagen final, taza servida (prensa-poster.webp)" }
+    { "type": "url", "id": "french_poster_url", "label": "URL de la imagen final, taza servida (prensa-poster.webp)" },
+    { "type": "header", "content": "Animación espresso" },
+    { "type": "paragraph", "content": "Video cuadrado de 576 fotogramas a 24 fps que avanza con el scroll. Sin video se muestra la ilustración animada." },
+    { "type": "video", "id": "espresso_video", "label": "Video de espresso (espresso-suenos.mp4)" },
+    { "type": "url", "id": "espresso_video_url", "label": "O URL del video de espresso (MP4)" },
+    { "type": "url", "id": "espresso_start_url", "label": "URL de la imagen inicial (espresso-inicio.webp)" },
+    { "type": "url", "id": "espresso_poster_url", "label": "URL de la imagen final, taza servida (espresso-poster.webp)" }
   ],
   "presets": [{ "name": "Guía de preparación" }]
 }
