@@ -1,0 +1,18 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {}
+    },
+    "closing": {
+      "type": "closing",
+      "settings": {
+        "variant": "product"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "closing"
+  ]
+}

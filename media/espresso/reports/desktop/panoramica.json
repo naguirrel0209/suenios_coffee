@@ -1,0 +1,13 @@
+{
+  "width": 1920,
+  "height": 864,
+  "fps": 24,
+  "frames": 576,
+  "durationSeconds": 24,
+  "derivative": "square source scaled to 864x864, feathered edges on espresso gradient; no change to equipment or timing",
+  "squareLeft": 296,
+  "squareSide": 864,
+  "textMarginRight": 760,
+  "sourceSHA256": "e4fd4a70d5f9b93b570e2ef33e76697b2ef64854be31a2f4238abbdaf694c461",
+  "videoSHA256": "3889e6986160a58f17bba5e2c339392f2f0f0935fdb0d308378fe801b01f6b1e"
+}

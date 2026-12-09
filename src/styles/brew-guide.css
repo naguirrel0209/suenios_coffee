@@ -1,0 +1,44 @@
+.brew-settings{padding-top:45px;padding-bottom:55px}
+.brew-settings .method-grid{margin-bottom:45px}
+.brew-calculator{display:grid;grid-template-columns:1.2fr 1fr;gap:8%;align-items:center}
+.brew-calculator h2{margin-bottom:12px}.brew-calculator p{margin-bottom:0}
+.brew-calculator label{font-size:12px;font-weight:600;display:block}
+.brew-calculator input{max-width:210px;font:500 28px var(--font-display);padding:15px}
+.brew-calculator input[aria-invalid="true"]{border-color:var(--brand-copper)}
+.brew-calculator #dose-hint{font-size:12px;margin-top:10px}
+.brew-results{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;padding:30px 0;border-block:1px solid var(--color-line);margin-top:35px}
+.brew-results strong{display:block;font:500 clamp(27px,3.5vw,46px) var(--font-display);white-space:normal}
+.brew-results strong small{font-size:.55em;color:var(--color-muted)}
+.brew-results span{display:block;font-size:9px;letter-spacing:.14em;margin-top:12px;color:var(--color-accent-text)}
+.brew-note{font-size:12px;max-width:780px;margin:22px 0 0}
+.brew-walkthrough{background:var(--brand-espresso);color:var(--brand-cream);padding:0 6%;isolation:isolate}
+.brew-walk-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 20%, transparent);padding:24px 0}
+.brew-walk-toolbar .eyebrow{margin:0}
+.brew-walk-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:5%;max-width:1440px;margin:auto;align-items:start}
+.brew-visual{position:sticky;top:106px;grid-column:2;grid-row:1;height:calc(100svh - 126px);max-height:800px;min-height:380px;display:flex;flex-direction:column;justify-content:center;align-items:center;pointer-events:none}
+.brew-art{width:100%;height:100%;min-height:0;max-height:680px;overflow:visible}
+.brew-visual>.eyebrow{font-size:9px;text-align:center;margin:0;padding:20px 0;letter-spacing:.16em}
+.brew-instructions{grid-column:1;grid-row:1}
+.brew-instruction{min-height:72svh;padding:65px 0;display:flex;flex-direction:column;align-items:start;justify-content:center}
+.brew-instruction h2{font-size:clamp(34px,3.6vw,54px);margin-bottom:20px}
+.brew-instruction p{color:var(--brand-sand);max-width:410px}
+.brew-part{transform-box:view-box;transform-origin:300px 300px}
+.brew-kettle{transform-origin:240px 170px}.brew-pour{transform-origin:283px 127px;opacity:0}
+.brew-bloom{transform-origin:340px 250px;opacity:0}.brew-drip{transform-origin:340px 368px;opacity:0}
+.brew-coffee{transform-origin:340px 446px;opacity:0}.brew-steam{opacity:0}
+.brew-water{transform-origin:300px 472px}.brew-grounds{transform-origin:300px 440px}
+.brew-serve{opacity:0}.brew-portafilter{transform-origin:329px 315px}.brew-espresso-stream{transform-origin:330px 330px;opacity:0}
+.brew-walkthrough[data-static="true"] .brew-instruction{min-height:300px}
+@media(max-width:700px){
+  .brew-calculator{grid-template-columns:1fr;gap:20px}.brew-calculator input{max-width:none}
+  .brew-results{gap:12px}.brew-results strong{font-size:26px}.brew-results span{font-size:8px;line-height:1.7;letter-spacing:.08em}
+  .brew-walk-toolbar{align-items:start;flex-direction:column;gap:12px}
+  .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
+  .brew-art{max-width:100%;width:auto;max-height:345px}.brew-visual>.eyebrow{font-size:8px;padding:5px 0 12px}
+  .brew-instruction{min-height:63svh;padding:40px 0}.brew-instruction h2{font-size:34px}.brew-instruction p{font-size:14px}
+  .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
+  .brew-walkthrough[data-static="true"] .brew-instruction{min-height:0;padding:35px 0}
+}
+@media(prefers-reduced-motion:reduce){.brew-instruction{min-height:300px}}
+@media(prefers-reduced-motion:reduce) and (max-width:700px){.brew-visual{position:relative;top:0}.brew-instruction{min-height:0;padding:35px 0}}
+@media(max-height:540px) and (min-width:701px){.brew-visual{min-height:0;top:96px;height:calc(100svh - 106px)}.brew-instruction{min-height:450px}}

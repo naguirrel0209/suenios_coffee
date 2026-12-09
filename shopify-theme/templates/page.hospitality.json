@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hospitality",
+      "settings": {}
+    },
+    "services": {
+      "type": "services",
+      "settings": {}
+    },
+    "experiences": {
+      "type": "experiences",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "services",
+    "experiences"
+  ]
+}

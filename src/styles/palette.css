@@ -1,0 +1,103 @@
+/* Official Sueños Coffee palette. Keep typography and layout in their existing files. */
+:root {
+  --brand-cream: #f2ebe1;
+  --brand-espresso: #1b1714;
+  --brand-copper: #b36f3e;
+  --brand-sand: #e4d7c5;
+  --brand-coffee-field: #2e4a3b;
+
+  --color-text: var(--brand-espresso);
+  --color-muted: color-mix(in srgb, var(--brand-espresso) 76%, var(--brand-cream));
+  --color-accent-text: var(--brand-coffee-field);
+  --color-line: color-mix(in srgb, var(--brand-espresso) 22%, var(--brand-sand));
+  --color-control-border: color-mix(in srgb, var(--brand-espresso) 48%, var(--brand-sand));
+  --color-copper-light: color-mix(in srgb, var(--brand-copper) 80%, var(--brand-cream));
+  /* Pure copper / espresso is 4.46:1. A deeper espresso gives small CTA text >4.5:1. */
+  --color-on-copper: color-mix(in srgb, var(--brand-espresso) 85%, black);
+  --color-shadow: color-mix(in srgb, var(--brand-espresso) 16%, transparent);
+  --color-overlay: color-mix(in srgb, var(--brand-espresso) 58%, transparent);
+}
+
+button {
+  color: inherit;
+}
+
+:is(.hero, .dark-section, .values, .contact-card, .story-hero, .collection-hero,
+    .coffee-journey, .brew-walkthrough, .collection-tile:not(.cream)) {
+  --color-text: var(--brand-cream);
+  --color-muted: var(--brand-sand);
+  --color-accent-text: var(--color-copper-light);
+}
+
+em, .eyebrow, .desktop-nav a.active, .desktop-nav a:hover, .mobile-nav a.active,
+.brand i, .product-spec span, .detail-copy legend span, .recipe-spec span,
+.step span, .faq-item summary span, .faq-item button span, .catalog-facts dt,
+.brew-results span {
+  color: var(--color-accent-text);
+}
+
+.eyebrow.light, .announcement span, .journey-caption, .journey-number,
+.value-grid span {
+  color: var(--color-copper-light);
+}
+
+.origin-grid span, .brand-mark > span, .remove, .catalog-tasting {
+  color: var(--brand-coffee-field);
+}
+
+.collection-tile.earth {
+  background: var(--brand-coffee-field);
+}
+
+.button.dark, .button.ivory {
+  background: var(--brand-copper);
+  color: var(--color-on-copper);
+}
+
+.button.dark:hover, .button.ivory:hover, .button.outline-light:hover {
+  background: var(--brand-sand);
+  color: var(--brand-espresso);
+}
+
+.button.outline-light {
+  color: var(--brand-cream);
+  border-color: var(--brand-sand);
+}
+
+.button.outline-dark {
+  color: var(--brand-espresso);
+  border-color: var(--color-control-border);
+}
+
+.button.outline-dark:hover {
+  background: var(--brand-sand);
+}
+
+.cart-count {
+  color: var(--color-on-copper);
+}
+
+.filter-group button.active, .options button.selected, .method-grid button.selected {
+  background: var(--brand-coffee-field);
+  border-color: var(--brand-coffee-field);
+  color: var(--brand-cream);
+}
+
+.filter-group button, .options button, input, textarea, .form-card select,
+.purchase-fields select, .header-actions .language-button, .qty {
+  border-color: var(--color-control-border);
+}
+
+.brew-calculator input[aria-invalid="true"] {
+  border-color: var(--brand-copper);
+}
+
+.journey-toggle {
+  color: var(--brand-sand);
+  border-color: var(--brand-sand);
+}
+
+.journey-toggle:hover {
+  color: var(--brand-cream);
+  border-color: var(--brand-copper);
+}

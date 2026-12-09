@@ -1,0 +1,20 @@
+{%- doc -%}
+  Imagen elegida en el editor o, si falta, la imagen incluida en el tema.
+  @param {image} [image] - Imagen del selector.
+  @param {string} fallback - Archivo en assets/.
+  @param {string} alt - Texto alternativo.
+  @param {boolean} [priority] - Carga inmediata.
+  @param {string} [sizes] - Atributo sizes.
+{%- enddoc -%}
+{%- liquid
+  assign loading = 'lazy'
+  if priority
+    assign loading = 'eager'
+  endif
+  assign image_sizes = sizes | default: '100vw'
+-%}
+{%- if image != blank -%}
+  {{ image | image_url: width: 1800 | image_tag: widths: '480, 800, 1200, 1800', sizes: image_sizes, loading: loading, alt: alt }}
+{%- else -%}
+  <img src="{{ fallback | asset_url }}" alt="{{ alt | escape }}" loading="{{ loading }}" decoding="async">
+{%- endif -%}

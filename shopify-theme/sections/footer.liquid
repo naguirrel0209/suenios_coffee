@@ -1,0 +1,47 @@
+<footer>
+  <div class="footer-grid">
+    <div>
+      {% render 'logo', footer: true %}
+      <p>{{ 'footer.text' | t }}</p>
+      <span class="eyebrow">{{ 'general.route' | t }}</span>
+    </div>
+    <div>
+      <h3>{{ 'footer.discover' | t }}</h3>
+      {%- if section.settings.menu_discover != blank -%}
+        {%- for link in section.settings.menu_discover.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+      {%- else -%}
+        <a href="{% render 'suenos-url', key: 'shop' %}">{{ 'footer.our_coffee' | t }}</a>
+        <a href="{% render 'suenos-url', key: 'acatenango' %}">{{ 'nav.acatenango' | t }}</a>
+        <a href="{% render 'suenos-url', key: 'origins' %}">{{ 'footer.our_origins' | t }}</a>
+      {%- endif -%}
+    </div>
+    <div>
+      <h3>{{ 'footer.world' | t }}</h3>
+      {%- if section.settings.menu_world != blank -%}
+        {%- for link in section.settings.menu_world.links -%}<a href="{{ link.url }}">{{ link.title | escape }}</a>{%- endfor -%}
+      {%- else -%}
+        <a href="{% render 'suenos-url', key: 'story' %}">{{ 'nav.story' | t }}</a>
+        <a href="{% render 'suenos-url', key: 'brew' %}">{{ 'footer.brew_guide' | t }}</a>
+        <a href="{% render 'suenos-url', key: 'hospitality' %}">{{ 'nav.hospitality' | t }}</a>
+        <a href="{% render 'suenos-url', key: 'contact' %}">{{ 'footer.contact_faq' | t }}</a>
+      {%- endif -%}
+    </div>
+    <div>
+      <h3>{{ 'footer.invite' | t }}</h3>
+      <p>{{ 'footer.invite_text' | t }}</p>
+      <a href="{{ settings.instagram_url }}" class="text-link" target="_blank" rel="noopener noreferrer">{{ settings.instagram_handle }} ↗</a>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© {{ 'now' | date: '%Y' }} {{ 'footer.copyright' | t }}</span><span>{{ 'footer.tagline' | t }}</span></div>
+</footer>
+
+{% schema %}
+{
+  "name": "Pie de página",
+  "tag": "div",
+  "settings": [
+    { "type": "link_list", "id": "menu_discover", "label": "Menú Descubre", "info": "Vacío: Nuestro café, Acatenango y Nuestros orígenes." },
+    { "type": "link_list", "id": "menu_world", "label": "Menú El mundo Sueños", "info": "Vacío: Nuestra historia, Guía de preparación, Hospitality y Contacto." }
+  ]
+}
+{% endschema %}

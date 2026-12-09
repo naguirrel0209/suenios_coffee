@@ -1,2 +1,8 @@
 node_modules/
 dist/
+
+# Documentos y referencias personales: conservar solo en esta computadora.
+/Documents/
+/manual-shopify-cafe.md
+/Referencia_Stitch/
+/stitch_sue_os_coffee_shopify_storefront.zip

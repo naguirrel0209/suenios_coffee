@@ -1,0 +1,20 @@
+<section id="coffee-collections" class="section collections">
+  <div class="section-heading">
+    <div><span class="eyebrow">{{ 'home.world_eyebrow' | t }}</span><h2>{{ 'home.world_title_html' | t }}</h2></div>
+    <p>{{ 'home.world_text' | t }}</p>
+  </div>
+  <div class="collection-grid">
+    <a class="collection-tile feature" href="{% render 'suenos-url', key: 'acatenango' %}"><span>{{ 'home.tile1_label' | t }}</span><div><h3>{{ 'home.tile1_title_html' | t }}</h3><p>{{ 'home.tile1_text' | t }}</p><b>{{ 'home.tile1_link' | t }} ↗</b></div></a>
+    <a class="collection-tile cream" href="{% render 'suenos-url', key: 'brew' %}"><span>{{ 'home.tile2_label' | t }}</span><div><h3>{{ 'home.tile2_title_html' | t }}</h3><p>{{ 'home.tile2_text' | t }}</p><b>{{ 'home.tile2_link' | t }} ↗</b></div></a>
+    <a class="collection-tile earth" href="{% render 'suenos-url', key: 'hospitality' %}"><span>{{ 'home.tile3_label' | t }}</span><div><h3>{{ 'home.tile3_title_html' | t }}</h3><p>{{ 'home.tile3_text' | t }}</p><b>{{ 'home.tile3_link' | t }} ↗</b></div></a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "El mundo Sueños",
+  "tag": "div",
+  "settings": [],
+  "presets": [{ "name": "El mundo Sueños" }]
+}
+{% endschema %}

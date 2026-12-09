@@ -1,0 +1,3458 @@
+[
+  {
+    "frame": 1,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 2,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 3,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 4,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 5,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 6,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 7,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 8,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 9,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 10,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 11,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 12,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 13,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 14,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.1210524560929046,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 15,
+    "server_target_ml": 0.7133,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.1219008951981965,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 16,
+    "server_target_ml": 2.7435,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.132667200208808,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 17,
+    "server_target_ml": 5.9259,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.14186568429499813,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 18,
+    "server_target_ml": 10.096,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.15273888785632828,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 19,
+    "server_target_ml": 15.0892,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.1666812338875486,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 20,
+    "server_target_ml": 20.7407,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.18020457062204645,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 21,
+    "server_target_ml": 26.8861,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.19344904789481096,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 22,
+    "server_target_ml": 33.3608,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2097414287055221,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 23,
+    "server_target_ml": 40.0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.22458561938620777,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 24,
+    "server_target_ml": 46.6392,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2377899840966611,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 25,
+    "server_target_ml": 53.1139,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.25200815409966215,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 26,
+    "server_target_ml": 59.2593,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2675422624412413,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 27,
+    "server_target_ml": 64.9108,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2794873110801013,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 28,
+    "server_target_ml": 69.904,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2888703058328769,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 29,
+    "server_target_ml": 74.0741,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.2964255115221959,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 30,
+    "server_target_ml": 77.2565,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3017875455826952,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 31,
+    "server_target_ml": 79.2867,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3048750651720674,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 32,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3058777211462166,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 33,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3063066375086419,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 34,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3063066375086419,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 35,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": 0.3063066375086419,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 36,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 3.7451060544702783
+  },
+  {
+    "frame": 37,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 13.403537458104156
+  },
+  {
+    "frame": 38,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 26.60996407123619
+  },
+  {
+    "frame": 39,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 40.99905575420094
+  },
+  {
+    "frame": 40,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 54.20548236733298
+  },
+  {
+    "frame": 41,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 63.86391377096686
+  },
+  {
+    "frame": 42,
+    "server_target_ml": 80,
+    "cup_target_ml": 0,
+    "waste_target_ml": 0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 43,
+    "server_target_ml": 78.4259,
+    "cup_target_ml": 0,
+    "waste_target_ml": 1.5741,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 44,
+    "server_target_ml": 74.0741,
+    "cup_target_ml": 0,
+    "waste_target_ml": 5.9259,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 45,
+    "server_target_ml": 67.5,
+    "cup_target_ml": 0,
+    "waste_target_ml": 12.5,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 46,
+    "server_target_ml": 59.2593,
+    "cup_target_ml": 0,
+    "waste_target_ml": 20.7407,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 47,
+    "server_target_ml": 49.9074,
+    "cup_target_ml": 0,
+    "waste_target_ml": 30.0926,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 48,
+    "server_target_ml": 40.0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 40.0,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 49,
+    "server_target_ml": 30.0926,
+    "cup_target_ml": 0,
+    "waste_target_ml": 49.9074,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 50,
+    "server_target_ml": 20.7407,
+    "cup_target_ml": 0,
+    "waste_target_ml": 59.2593,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 51,
+    "server_target_ml": 12.5,
+    "cup_target_ml": 0,
+    "waste_target_ml": 67.5,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 52,
+    "server_target_ml": 5.9259,
+    "cup_target_ml": 0,
+    "waste_target_ml": 74.0741,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 53,
+    "server_target_ml": 1.5741,
+    "cup_target_ml": 0,
+    "waste_target_ml": 78.4259,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 54,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 67.60901982543714
+  },
+  {
+    "frame": 55,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 65.7159672703249
+  },
+  {
+    "frame": 56,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 60.57768176359168
+  },
+  {
+    "frame": 57,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 53.00547154314272
+  },
+  {
+    "frame": 58,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 43.81064484688326
+  },
+  {
+    "frame": 59,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 33.80450991271857
+  },
+  {
+    "frame": 60,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 23.79837497855387
+  },
+  {
+    "frame": 61,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 14.603548282294428
+  },
+  {
+    "frame": 62,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 7.031338061845454
+  },
+  {
+    "frame": 63,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 1.8930525551122415
+  },
+  {
+    "frame": 64,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 65,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 66,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 67,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 68,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 69,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 70,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 71,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 72,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 73,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 74,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 75,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 76,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 77,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 78,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 79,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 80,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 81,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 82,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 83,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 84,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 85,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 86,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 87,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 88,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 89,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 90,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 91,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 92,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 93,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 94,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 95,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 96,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 97,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 98,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 99,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 100,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 101,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 102,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 103,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 104,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 105,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 106,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 107,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 108,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 109,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 110,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 111,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 112,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 113,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 114,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 115,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 116,
+    "server_target_ml": 0,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12179245524150409,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 117,
+    "server_target_ml": 0.0187,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12113406242303398,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 118,
+    "server_target_ml": 0.0741,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12229102960289653,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 119,
+    "server_target_ml": 0.1649,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12397367937799371,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 120,
+    "server_target_ml": 0.2896,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1251270030921494,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 121,
+    "server_target_ml": 0.4472,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12379812670746228,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 122,
+    "server_target_ml": 0.6363,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1228557277997563,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 123,
+    "server_target_ml": 0.8556,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12502393454668148,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 124,
+    "server_target_ml": 1.1038,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12576438040920507,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 125,
+    "server_target_ml": 1.3796,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12818542886854126,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 126,
+    "server_target_ml": 1.6818,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1280255067612212,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 127,
+    "server_target_ml": 2.009,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13046794684133786,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 128,
+    "server_target_ml": 2.36,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13135574040830994,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 129,
+    "server_target_ml": 2.7336,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13364382807603623,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 130,
+    "server_target_ml": 3.1283,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13197041532801412,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 131,
+    "server_target_ml": 3.543,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13325174022805922,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 132,
+    "server_target_ml": 3.9763,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13487244098826826,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 133,
+    "server_target_ml": 4.4269,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13629546397527956,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 134,
+    "server_target_ml": 4.8936,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.13891643623529773,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 135,
+    "server_target_ml": 5.3751,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1406103650617618,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 136,
+    "server_target_ml": 5.8701,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1415418432483253,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 137,
+    "server_target_ml": 6.3773,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1434056567442585,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 138,
+    "server_target_ml": 6.8955,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.14512922825452557,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 139,
+    "server_target_ml": 7.4232,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.14656464151476062,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 140,
+    "server_target_ml": 7.9594,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.14777518301732276,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 141,
+    "server_target_ml": 8.5026,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.14879280264522562,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 142,
+    "server_target_ml": 9.0516,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15118629939978873,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 143,
+    "server_target_ml": 9.605,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15190328577419127,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 144,
+    "server_target_ml": 10.1617,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15302951258575392,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 145,
+    "server_target_ml": 10.7204,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15489797368187697,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 146,
+    "server_target_ml": 11.2796,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15666917550433773,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 147,
+    "server_target_ml": 11.8383,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15835444602792215,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 148,
+    "server_target_ml": 12.395,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.15997735694015122,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 149,
+    "server_target_ml": 12.9484,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.16151579187358123,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 150,
+    "server_target_ml": 13.4974,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.16300428366361444,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 151,
+    "server_target_ml": 14.0406,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.16439022804489822,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 152,
+    "server_target_ml": 14.5768,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.16566130553826092,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 153,
+    "server_target_ml": 15.1045,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1666374411778337,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 154,
+    "server_target_ml": 15.6227,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1675917571471583,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 155,
+    "server_target_ml": 16.1299,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.16861876761809677,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 156,
+    "server_target_ml": 16.6249,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1696967875036037,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 157,
+    "server_target_ml": 17.1064,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17080522135596685,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 158,
+    "server_target_ml": 17.5731,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17194022046584795,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 159,
+    "server_target_ml": 18.0237,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1732783399986439,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 160,
+    "server_target_ml": 18.457,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17442796388218626,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 161,
+    "server_target_ml": 18.8717,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17527768219261292,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 162,
+    "server_target_ml": 19.2664,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17590773242197613,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 163,
+    "server_target_ml": 19.64,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17628072212709103,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 164,
+    "server_target_ml": 19.991,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17710298262212062,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 165,
+    "server_target_ml": 20.3182,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17827126656582737,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 166,
+    "server_target_ml": 20.6204,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.17957567582395378,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 167,
+    "server_target_ml": 20.8962,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1806538362852448,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 168,
+    "server_target_ml": 21.1444,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18132830472779526,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 169,
+    "server_target_ml": 21.3637,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18154121915799434,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 170,
+    "server_target_ml": 21.5528,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18162719103339156,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 171,
+    "server_target_ml": 21.7104,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18148411749887822,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 172,
+    "server_target_ml": 21.8351,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1809610461912945,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 173,
+    "server_target_ml": 21.9259,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18143794483315695,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 174,
+    "server_target_ml": 21.9813,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18279549666164224,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 175,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18356148883885598,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 176,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 177,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 178,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 179,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 180,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 181,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 182,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 183,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 184,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 185,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 186,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 187,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 188,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 189,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 190,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 191,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 192,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 193,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 194,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 195,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 196,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 197,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 198,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 199,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 200,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 201,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 202,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 203,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 204,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1821761984839252,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 205,
+    "server_target_ml": 22,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18313907310371863,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 206,
+    "server_target_ml": 22.0985,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1832239333236287,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 207,
+    "server_target_ml": 22.3908,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18385835356231275,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 208,
+    "server_target_ml": 22.8721,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18430197288730746,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 209,
+    "server_target_ml": 23.5376,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18500714625275078,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 210,
+    "server_target_ml": 24.3825,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.18567109764524173,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 211,
+    "server_target_ml": 25.4021,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.1903693317061052,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 212,
+    "server_target_ml": 26.5916,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.19352345233092016,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 213,
+    "server_target_ml": 27.9462,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.19694003388022222,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 214,
+    "server_target_ml": 29.461,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.20047282169288239,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 215,
+    "server_target_ml": 31.1314,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.20404102811772232,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 216,
+    "server_target_ml": 32.9525,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.20824106723191305,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 217,
+    "server_target_ml": 34.9195,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.21300475431990568,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 218,
+    "server_target_ml": 37.0277,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.217658289707869,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 219,
+    "server_target_ml": 39.2722,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.22241695579931858,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 220,
+    "server_target_ml": 41.6484,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.22725112585722804,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 221,
+    "server_target_ml": 44.1514,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.23215999126617928,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 222,
+    "server_target_ml": 46.7763,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.2375517605415821,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 223,
+    "server_target_ml": 49.5185,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.24408525160954775,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 224,
+    "server_target_ml": 52.3732,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.25018327775502236,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 225,
+    "server_target_ml": 55.3355,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.2579548683366326,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 226,
+    "server_target_ml": 58.4007,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.26532221701405273,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 227,
+    "server_target_ml": 61.564,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.27223444542318714,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 228,
+    "server_target_ml": 64.8206,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.2788631665248087,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 229,
+    "server_target_ml": 68.1657,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.285227594333434,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 230,
+    "server_target_ml": 71.5945,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.29149112779307473,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 231,
+    "server_target_ml": 75.1023,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.29785164072671766,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 232,
+    "server_target_ml": 78.6843,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.30378614093168943,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 233,
+    "server_target_ml": 82.3356,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.31180888730837736,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 234,
+    "server_target_ml": 86.0516,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.32040295158751514,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 235,
+    "server_target_ml": 89.8274,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.32866927519993877,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 236,
+    "server_target_ml": 93.6581,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3366078233634442,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 237,
+    "server_target_ml": 97.5392,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3441273819976335,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 238,
+    "server_target_ml": 101.4657,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.352045204334191,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 239,
+    "server_target_ml": 105.4328,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3594998224843477,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 240,
+    "server_target_ml": 109.4359,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3667441840995854,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 241,
+    "server_target_ml": 113.47,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3737605855339697,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 242,
+    "server_target_ml": 117.5305,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.3812542321445802,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 243,
+    "server_target_ml": 121.6125,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.38854386293152576,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 244,
+    "server_target_ml": 125.7113,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.39553848808019715,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 245,
+    "server_target_ml": 129.822,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.40370265237762964,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 246,
+    "server_target_ml": 133.9399,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.41254276182067856,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 247,
+    "server_target_ml": 138.0601,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.42136190014900093,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 248,
+    "server_target_ml": 142.178,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4298200073031191,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 249,
+    "server_target_ml": 146.2887,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4379202420364845,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 250,
+    "server_target_ml": 150.3875,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4456618132245926,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 251,
+    "server_target_ml": 154.4695,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4528280903128201,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 252,
+    "server_target_ml": 158.53,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.46000388440959283,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 253,
+    "server_target_ml": 162.5641,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.46750390541713466,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 254,
+    "server_target_ml": 166.5672,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.47478551878070335,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 255,
+    "server_target_ml": 170.5343,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4813958811521523,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 256,
+    "server_target_ml": 174.4608,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.487930941486948,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 257,
+    "server_target_ml": 178.3419,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.4944067313385295,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 258,
+    "server_target_ml": 182.1726,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5020351034362968,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 259,
+    "server_target_ml": 185.9484,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.510569641418517,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 260,
+    "server_target_ml": 189.6644,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5186037547626118,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 261,
+    "server_target_ml": 193.3157,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5260388185449701,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 262,
+    "server_target_ml": 196.8977,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5335212760039962,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 263,
+    "server_target_ml": 200.4055,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5406728260572431,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 264,
+    "server_target_ml": 203.8343,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5474755912574736,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 265,
+    "server_target_ml": 207.1794,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5539121261424024,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 266,
+    "server_target_ml": 210.436,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5599306437194063,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 267,
+    "server_target_ml": 213.5993,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5658016237867379,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 268,
+    "server_target_ml": 216.6645,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5714604014252805,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 269,
+    "server_target_ml": 219.6268,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.576799185044445,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 270,
+    "server_target_ml": 222.4815,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.58189218187129,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 271,
+    "server_target_ml": 225.2237,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5864069587111048,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 272,
+    "server_target_ml": 227.8486,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.590995711701547,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 273,
+    "server_target_ml": 230.3516,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.5956022556184232,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 274,
+    "server_target_ml": 232.7278,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6000845811086685,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 275,
+    "server_target_ml": 234.9723,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.604282175118586,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 276,
+    "server_target_ml": 237.0805,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6085060698852245,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 277,
+    "server_target_ml": 239.0475,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6124328752498454,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 278,
+    "server_target_ml": 240.8686,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6164448174498238,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 279,
+    "server_target_ml": 242.539,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6198608997982877,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 280,
+    "server_target_ml": 244.0538,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6228944807261195,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 281,
+    "server_target_ml": 245.4084,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6256846358220871,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 282,
+    "server_target_ml": 246.5979,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6283082839751616,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 283,
+    "server_target_ml": 247.6175,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6307431570772467,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 284,
+    "server_target_ml": 248.4624,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6328808696559636,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 285,
+    "server_target_ml": 249.1279,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6345534629818832,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 286,
+    "server_target_ml": 249.6092,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6355914530564944,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 287,
+    "server_target_ml": 249.9015,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6359359761444118,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 288,
+    "server_target_ml": 250,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6357407288159406,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 289,
+    "server_target_ml": 250,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.635496293992023,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 290,
+    "server_target_ml": 250.1046,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.635785903694077,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 291,
+    "server_target_ml": 250.4084,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6367278145185062,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 292,
+    "server_target_ml": 250.8967,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6381006352056355,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 293,
+    "server_target_ml": 251.5548,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6396793686544925,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 294,
+    "server_target_ml": 252.3679,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6413125984881053,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 295,
+    "server_target_ml": 253.3212,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6428698382317329,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 296,
+    "server_target_ml": 254.3999,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6450816661610987,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 297,
+    "server_target_ml": 255.5894,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6475175719936566,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 298,
+    "server_target_ml": 256.8748,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6493560150015396,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 299,
+    "server_target_ml": 258.2414,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6524353494478456,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 300,
+    "server_target_ml": 259.6744,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6555880594984136,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 301,
+    "server_target_ml": 261.1591,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6588243212104596,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 302,
+    "server_target_ml": 262.6807,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6618168290402161,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 303,
+    "server_target_ml": 264.2244,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6646768809023031,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 304,
+    "server_target_ml": 265.7756,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6675416783135472,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 305,
+    "server_target_ml": 267.3193,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6704430443311096,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 306,
+    "server_target_ml": 268.8409,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6731383366769171,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 307,
+    "server_target_ml": 270.3256,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.676148058684355,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 308,
+    "server_target_ml": 271.7586,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6791409035622685,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 309,
+    "server_target_ml": 273.1252,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6819117791646019,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 310,
+    "server_target_ml": 274.4106,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6843911639723547,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 311,
+    "server_target_ml": 275.6001,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.686587862960504,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 312,
+    "server_target_ml": 276.6788,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6887156129745897,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 313,
+    "server_target_ml": 277.6321,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6902444150712133,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 314,
+    "server_target_ml": 278.4452,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6916472293074443,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 315,
+    "server_target_ml": 279.1033,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6929739586568185,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 316,
+    "server_target_ml": 279.5916,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6940958296529308,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 317,
+    "server_target_ml": 279.8954,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6948496945089659,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 318,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6948996021608644,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 319,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6953345360494994,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 320,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6950486822198177,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 321,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6948052850781933,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 322,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.694752676667332,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 323,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6948627404221448,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 324,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949934801347681,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 325,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6950312458441147,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 326,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 327,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 328,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 329,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 330,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 331,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.6949848454080397,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 332,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 1.796795645530262
+  },
+  {
+    "frame": 333,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 6.6738123976838315
+  },
+  {
+    "frame": 334,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 13.860994979804877
+  },
+  {
+    "frame": 335,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 22.58828811523758
+  },
+  {
+    "frame": 336,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 32.0856365273261
+  },
+  {
+    "frame": 337,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 41.58298493941463
+  },
+  {
+    "frame": 338,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 50.310278074847325
+  },
+  {
+    "frame": 339,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 57.497460656968386
+  },
+  {
+    "frame": 340,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 62.374477409121944
+  },
+  {
+    "frame": 341,
+    "server_target_ml": 280,
+    "cup_target_ml": 0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.1716210764627861,
+    "jar_angle_degrees": 64.1712730546522
+  },
+  {
+    "frame": 342,
+    "server_target_ml": 278.7893,
+    "cup_target_ml": 1.2107,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.17578546323489816,
+    "jar_angle_degrees": 64.34795897947598
+  },
+  {
+    "frame": 343,
+    "server_target_ml": 275.2845,
+    "cup_target_ml": 4.7155,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.18576819340351283,
+    "jar_angle_degrees": 64.85691992710268
+  },
+  {
+    "frame": 344,
+    "server_target_ml": 269.6768,
+    "cup_target_ml": 10.3232,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.2008056348369442,
+    "jar_angle_degrees": 65.66651065726533
+  },
+  {
+    "frame": 345,
+    "server_target_ml": 262.1575,
+    "cup_target_ml": 17.8425,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.217880113307924,
+    "jar_angle_degrees": 66.74508592969703
+  },
+  {
+    "frame": 346,
+    "server_target_ml": 252.9176,
+    "cup_target_ml": 27.0824,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.24343441517305733,
+    "jar_angle_degrees": 68.06100050413079
+  },
+  {
+    "frame": 347,
+    "server_target_ml": 242.1484,
+    "cup_target_ml": 37.8516,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.2706549806032091,
+    "jar_angle_degrees": 69.58260914029971
+  },
+  {
+    "frame": 348,
+    "server_target_ml": 230.041,
+    "cup_target_ml": 49.959,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.29813314753022807,
+    "jar_angle_degrees": 71.27826659793682
+  },
+  {
+    "frame": 349,
+    "server_target_ml": 216.7865,
+    "cup_target_ml": 63.2135,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.33158696990496556,
+    "jar_angle_degrees": 73.11632763677518
+  },
+  {
+    "frame": 350,
+    "server_target_ml": 202.5762,
+    "cup_target_ml": 77.4238,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.3632446086703163,
+    "jar_angle_degrees": 75.06514701654784
+  },
+  {
+    "frame": 351,
+    "server_target_ml": 187.6013,
+    "cup_target_ml": 92.3987,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.3992612042454289,
+    "jar_angle_degrees": 77.09307949698787
+  },
+  {
+    "frame": 352,
+    "server_target_ml": 172.0528,
+    "cup_target_ml": 107.9472,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.43212139667274624,
+    "jar_angle_degrees": 79.1684798378283
+  },
+  {
+    "frame": 353,
+    "server_target_ml": 156.122,
+    "cup_target_ml": 123.878,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.4686027334041092,
+    "jar_angle_degrees": 81.25970279880221
+  },
+  {
+    "frame": 354,
+    "server_target_ml": 140.0,
+    "cup_target_ml": 140.0,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.503219312647959,
+    "jar_angle_degrees": 83.33510313964265
+  },
+  {
+    "frame": 355,
+    "server_target_ml": 123.878,
+    "cup_target_ml": 156.122,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.5355265952879616,
+    "jar_angle_degrees": 85.36303562008268
+  },
+  {
+    "frame": 356,
+    "server_target_ml": 107.9472,
+    "cup_target_ml": 172.0528,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.5663678270343357,
+    "jar_angle_degrees": 87.31185499985534
+  },
+  {
+    "frame": 357,
+    "server_target_ml": 92.3987,
+    "cup_target_ml": 187.6013,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.6006596382896111,
+    "jar_angle_degrees": 89.1499160386937
+  },
+  {
+    "frame": 358,
+    "server_target_ml": 77.4238,
+    "cup_target_ml": 202.5762,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.6308085540415161,
+    "jar_angle_degrees": 90.8455734963308
+  },
+  {
+    "frame": 359,
+    "server_target_ml": 63.2135,
+    "cup_target_ml": 216.7865,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.6566938813168455,
+    "jar_angle_degrees": 92.36718213249972
+  },
+  {
+    "frame": 360,
+    "server_target_ml": 49.959,
+    "cup_target_ml": 230.041,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.6798211651565297,
+    "jar_angle_degrees": 93.6830967069335
+  },
+  {
+    "frame": 361,
+    "server_target_ml": 37.8516,
+    "cup_target_ml": 242.1484,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7067810811437467,
+    "jar_angle_degrees": 94.76167197936519
+  },
+  {
+    "frame": 362,
+    "server_target_ml": 27.0824,
+    "cup_target_ml": 252.9176,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7286866487033722,
+    "jar_angle_degrees": 95.57126270952784
+  },
+  {
+    "frame": 363,
+    "server_target_ml": 17.8425,
+    "cup_target_ml": 262.1575,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7470501868031836,
+    "jar_angle_degrees": 96.08022365715453
+  },
+  {
+    "frame": 364,
+    "server_target_ml": 10.3232,
+    "cup_target_ml": 269.6768,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7613498995979142,
+    "jar_angle_degrees": 96.2569095819783
+  },
+  {
+    "frame": 365,
+    "server_target_ml": 4.7155,
+    "cup_target_ml": 275.2845,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7716791178285834,
+    "jar_angle_degrees": 96.2569095819783
+  },
+  {
+    "frame": 366,
+    "server_target_ml": 1.2107,
+    "cup_target_ml": 278.7893,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7779162989430254,
+    "jar_angle_degrees": 96.2569095819783
+  },
+  {
+    "frame": 367,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800207421644819,
+    "jar_angle_degrees": 96.2569095819783
+  },
+  {
+    "frame": 368,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 94.01501311538077
+  },
+  {
+    "frame": 369,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 87.86787764245203
+  },
+  {
+    "frame": 370,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 78.6833340534879
+  },
+  {
+    "frame": 371,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 67.32921323878423
+  },
+  {
+    "frame": 372,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 54.673346088636826
+  },
+  {
+    "frame": 373,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 41.5835634933415
+  },
+  {
+    "frame": 374,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 28.927696343194082
+  },
+  {
+    "frame": 375,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 17.573575528490405
+  },
+  {
+    "frame": 376,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 8.389031939526275
+  },
+  {
+    "frame": 377,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": null,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 2.2418964665975456
+  },
+  {
+    "frame": 378,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 379,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 380,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 381,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 382,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 383,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  },
+  {
+    "frame": 384,
+    "server_target_ml": 0,
+    "cup_target_ml": 280,
+    "waste_target_ml": 80,
+    "jar_plane_local": 0.12215046171281667,
+    "cup_height_local": 0.7800416763319311,
+    "jar_angle_degrees": 0.0
+  }
+]

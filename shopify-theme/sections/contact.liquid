@@ -1,0 +1,67 @@
+{%- capture services_raw -%}{% render 'services-list' %}{%- endcapture -%}
+{%- assign services = services_raw | strip | newline_to_br | split: '<br />' -%}
+<section class="section contact-grid" data-contact
+  data-template="{{ 'contact.message_template' | t | escape }}"
+  data-email-line="{{ 'contact.message_email' | t | escape }}">
+  <div class="form-card">
+    <span class="eyebrow">{{ 'contact.form_eyebrow' | t }}</span>
+    <h2>{{ 'contact.form_title' | t }}</h2>
+    <p>{{ 'contact.form_text' | t }}</p>
+    {%- form 'contact', id: 'ContactForm', class: 'contact-form' -%}
+      {%- if form.errors -%}<div class="notice" role="alert">{{ form.errors | default_errors }}</div>{%- endif -%}
+      <div class="form-row">
+        <label>{{ 'contact.name' | t }}<input required name="contact[name]" autocomplete="name" data-contact-name></label>
+        <label>{{ 'contact.email' | t }}<input required type="email" name="contact[email]" autocomplete="email" data-contact-email></label>
+      </div>
+      <label>{{ 'contact.subject' | t }}
+        <select data-contact-subject>
+          <option value="coffee">{{ 'contact.subject_coffee' | t }}</option>
+          <option value="tasting">{{ 'contact.subject_tasting' | t }}</option>
+          <option value="gifting">{{ 'contact.subject_gifting' | t }}</option>
+          <option value="hospitality">Hospitality</option>
+          {%- for line in services -%}
+            {%- assign parts = line | strip | split: '|' -%}
+            <option value="{{ parts[1] | escape }}">{{ parts[1] }}</option>
+          {%- endfor -%}
+          {%- for product in collections.all.products limit: 50 -%}
+            <option value="coffee-{{ product.handle }}">{{ product.title | escape }}{% if product.metafields.suenos.grams != blank %} · {{ product.metafields.suenos.grams }} g{% endif %}</option>
+          {%- endfor -%}
+        </select>
+      </label>
+      <label>{{ 'contact.message' | t }}<textarea required rows="5" data-contact-message></textarea></label>
+      <input type="hidden" name="contact[body]" data-contact-body>
+      <button class="button dark" type="submit">{{ 'contact.prepare' | t }} ↗</button>
+    {%- endform -%}
+    <div class="prepared-inquiry"{% unless form.posted_successfully? %} hidden{% endunless %} data-contact-result>
+      <h3 role="status">{{ 'contact.sent' | t }}</h3>
+      <div data-contact-share hidden>
+      <p>{{ 'contact.also_share' | t }}</p>
+      <label>{{ 'contact.prepared' | t }}<textarea rows="6" data-contact-prepared></textarea></label>
+      <div class="button-row">
+        <a class="button dark" href="#" target="_blank" rel="noopener noreferrer" data-contact-whatsapp>{{ 'contact.open_whatsapp' | t }} ↗</a>
+        <button type="button" class="button outline-dark" data-contact-copy>{{ 'contact.copy' | t }}</button>
+      </div>
+      <p>{{ 'contact.instagram_help' | t }}</p>
+      <a class="text-link" href="{{ settings.instagram_url }}" target="_blank" rel="noopener noreferrer">{{ 'contact.open_instagram' | t }} ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="contact-card">
+    <span class="eyebrow light">{{ 'contact.card_eyebrow' | t }}</span>
+    <h2>{{ 'contact.card_title_html' | t }}</h2>
+    <p>{{ 'contact.card_text' | t }}</p>
+    <a class="text-link" href="{{ settings.instagram_url }}" target="_blank" rel="noopener noreferrer">{{ settings.instagram_handle }} ↗</a>
+    <div class="contact-line">{{ 'general.route' | t }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Contacto",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "La consulta se envía con el formulario de contacto de Shopify (llega al correo de la tienda) y luego se ofrece el mismo mensaje para WhatsApp o Instagram." }
+  ],
+  "presets": [{ "name": "Contacto" }]
+}
+{% endschema %}

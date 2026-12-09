@@ -1,0 +1,113 @@
+/* Compact logo sizing explicitly requested by the user after reviewing the full-size mark. */
+:root {
+  --site-header-height: 92px;
+  --brand-logo-width: 92px;
+  --brand-logo-clear-space: 12px;
+}
+
+header {
+  height: var(--site-header-height);
+}
+
+.brand-mark {
+  display: inline-flex;
+  flex-shrink: 0;
+  min-width: 0;
+  gap: var(--brand-logo-clear-space);
+  padding: var(--brand-logo-clear-space);
+}
+
+.brand-mark picture {
+  display: block;
+  flex-shrink: 0;
+}
+
+.brand-mark img, .footer-brand.brand-mark img {
+  display: block;
+  width: var(--brand-logo-width);
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-mark > .brand-endorsement {
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.brand-mark .brand-endorsement img {
+  width: 80px;
+  height: auto;
+}
+
+.footer-brand.brand-mark .brand-endorsement img {
+  width: 96px;
+}
+
+.footer-brand.brand-mark {
+  --brand-logo-width: 128px;
+  --brand-logo-clear-space: 16px;
+  flex-direction: column;
+  align-items: center;
+  width: max-content;
+  max-width: 100%;
+}
+
+.hero-copy h1 {
+  font-size: clamp(38px, 4.4vw, 64px);
+  text-wrap: balance;
+}
+
+.mobile-nav {
+  position: absolute;
+  top: 100%;
+  /* Leave room for the announcement, and scroll the menu on short screens. */
+  max-height: calc(100svh - var(--site-header-height) - 60px);
+}
+
+#coffee-collections {
+  scroll-margin-top: calc(var(--site-header-height) + 14px);
+}
+
+@media (min-width: 701px) {
+  .hero-image {
+    height: auto;
+    min-height: 680px;
+  }
+
+  .hero-image img {
+    position: absolute;
+    inset: 0;
+  }
+
+  .journey-stage, .brew-visual {
+    top: calc(var(--site-header-height) + 20px);
+    height: calc(100svh - var(--site-header-height) - 40px);
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --site-header-height: 68px;
+  }
+
+  header .brand-mark {
+    padding: 0;
+    gap: 0;
+  }
+
+  header .brand-mark img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .footer-brand.brand-mark > span {
+    display: block;
+  }
+}
+
+@media (max-height: 540px) and (min-width: 701px) {
+  .journey-stage, .brew-visual {
+    top: calc(var(--site-header-height) + 10px);
+    height: calc(100svh - var(--site-header-height) - 20px);
+  }
+}

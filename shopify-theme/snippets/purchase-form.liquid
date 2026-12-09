@@ -1,0 +1,31 @@
+{%- doc -%}
+  Formulario de compra: preparación preferida, cantidad (1–99) y botón con total.
+  @param {product} product - Producto que se agrega al carrito.
+  @param {boolean} [compact] - Versión compacta para la portada.
+{%- enddoc -%}
+{%- assign variant = product.selected_or_first_available_variant -%}
+{%- assign form_id = 'purchase-' | append: product.id | append: '-' | append: section.id -%}
+<form class="purchase{% if compact %} purchase-compact{% endif %}" action="{{ routes.cart_add_url }}" method="post" data-purchase-form data-price="{{ variant.price }}">
+  <input type="hidden" name="id" value="{{ variant.id }}">
+  <p class="price">{{ variant.price | money }} <small>{{ cart.currency.iso_code }}{% if product.metafields.suenos.grams != blank %} / {{ product.metafields.suenos.grams }} g{% endif %}</small></p>
+  <div class="purchase-fields">
+    <label for="{{ form_id }}-method">{{ 'preferences.label' | t }}
+      <select id="{{ form_id }}-method" name="properties[{{ 'preferences.property' | t }}]">
+        {%- assign preferences = 'v60,espresso,french,drip,help' | split: ',' -%}
+        {%- for key in preferences -%}
+          <option value="{{ 'preferences.' | append: key | t }}">{{ 'preferences.' | append: key | t }}</option>
+        {%- endfor -%}
+      </select>
+    </label>
+    <label for="{{ form_id }}-qty">{{ 'purchase.canisters' | t }}
+      <input id="{{ form_id }}-qty" type="number" name="quantity" inputmode="numeric" min="1" max="99" step="1" required value="1">
+    </label>
+  </div>
+  {%- if variant.available -%}
+    <button class="button dark wide" type="submit" data-purchase-submit>{{ 'purchase.add' | t }} — <span data-purchase-total>{{ variant.price | money }}</span></button>
+  {%- else -%}
+    <button class="button dark wide" type="submit" disabled>{{ 'purchase.sold_out' | t }}</button>
+  {%- endif -%}
+  <p class="purchase-error" role="alert" data-purchase-error hidden></p>
+  <p class="purchase-note">{{ 'purchase.note' | t }}</p>
+</form>

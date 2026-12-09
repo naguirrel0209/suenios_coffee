@@ -1,0 +1,28 @@
+{%- assign alt = 'home.hero_alt' | t -%}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow light">{{ 'home.hero_eyebrow' | t }}</span>
+    <h1>{{ 'home.hero_title_html' | t }}</h1>
+    <p>{{ 'home.hero_text' | t }}</p>
+    <div class="button-row">
+      <a class="button ivory" href="{% render 'suenos-url', key: 'shop' %}">{{ 'home.hero_shop' | t }} ↗</a>
+      <a class="button outline-light" href="{% render 'suenos-url', key: 'hospitality' %}">{{ 'home.hero_hospitality' | t }} ↗</a>
+    </div>
+    <div class="hero-foot"><span>{{ 'general.route' | t }}</span><span>{{ 'home.hero_foot' | t }}</span></div>
+  </div>
+  <div class="hero-image">
+    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', alt: alt, priority: true, sizes: '(max-width: 900px) 100vw, 50vw' %}
+    <span class="vertical">{{ 'home.hero_vertical' | t }}</span>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Portada",
+  "tag": "div",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Imagen", "info": "Vacío: frasco Acatenango lavado de 250 g." }
+  ],
+  "presets": [{ "name": "Portada" }]
+}
+{% endschema %}

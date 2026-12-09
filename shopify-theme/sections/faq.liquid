@@ -1,0 +1,15 @@
+<section class="section faq">
+  <div class="center"><span class="eyebrow">{{ 'contact.faq_eyebrow' | t }}</span><h2>{{ 'contact.faq_title_html' | t }}</h2></div>
+  {%- for n in (1..6) -%}
+    <details class="faq-item"><summary>{{ 'contact.q' | append: n | t }}<span aria-hidden="true">+</span></summary><p>{{ 'contact.a' | append: n | t }}</p></details>
+  {%- endfor -%}
+</section>
+
+{% schema %}
+{
+  "name": "Preguntas frecuentes",
+  "tag": "div",
+  "settings": [],
+  "presets": [{ "name": "Preguntas frecuentes" }]
+}
+{% endschema %}

@@ -1,0 +1,330 @@
+00:01.906  blend            | Read blend: "C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\v60-suenos.blend"
+00:02.110  cycles           | WARNING Driver version is too old
+BlenderMCP addon registered
+RENDER_DEVICES [('NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'CUDA', False), ('AMD Ryzen 7 8845HS', 'CPU', False), ('NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'OPTIX', True)]
+00:06.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0001.webp'
+V60_FRAME 1 SECONDS 4.18
+00:09.641  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0002.webp'
+V60_FRAME 2 SECONDS 3.34
+00:12.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0003.webp'
+V60_FRAME 3 SECONDS 3.31
+00:16.235  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0004.webp'
+V60_FRAME 4 SECONDS 3.28
+00:19.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0005.webp'
+V60_FRAME 5 SECONDS 3.29
+00:22.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0006.webp'
+V60_FRAME 6 SECONDS 3.28
+00:26.110  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0007.webp'
+V60_FRAME 7 SECONDS 3.3
+00:29.438  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0008.webp'
+V60_FRAME 8 SECONDS 3.33
+00:32.750  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0009.webp'
+V60_FRAME 9 SECONDS 3.32
+00:36.078  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0010.webp'
+V60_FRAME 10 SECONDS 3.32
+00:39.391  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0011.webp'
+V60_FRAME 11 SECONDS 3.32
+00:42.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0012.webp'
+V60_FRAME 12 SECONDS 3.31
+00:46.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0013.webp'
+V60_FRAME 13 SECONDS 3.35
+00:49.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0014.webp'
+V60_FRAME 14 SECONDS 3.41
+00:52.891  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0015.webp'
+V60_FRAME 15 SECONDS 3.44
+00:56.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0016.webp'
+V60_FRAME 16 SECONDS 3.43
+00:59.766  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0017.webp'
+V60_FRAME 17 SECONDS 3.44
+01:03.235  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0018.webp'
+V60_FRAME 18 SECONDS 3.47
+01:06.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0019.webp'
+V60_FRAME 19 SECONDS 3.47
+01:10.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0020.webp'
+V60_FRAME 20 SECONDS 3.42
+01:13.578  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0021.webp'
+V60_FRAME 21 SECONDS 3.44
+01:16.985  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0022.webp'
+V60_FRAME 22 SECONDS 3.41
+01:20.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0023.webp'
+V60_FRAME 23 SECONDS 3.46
+01:23.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0024.webp'
+V60_FRAME 24 SECONDS 3.46
+01:27.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0025.webp'
+V60_FRAME 25 SECONDS 3.45
+01:30.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0026.webp'
+V60_FRAME 26 SECONDS 3.42
+01:34.250  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0027.webp'
+V60_FRAME 27 SECONDS 3.45
+01:37.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0028.webp'
+V60_FRAME 28 SECONDS 3.46
+01:41.172  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0029.webp'
+V60_FRAME 29 SECONDS 3.47
+01:44.625  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0030.webp'
+V60_FRAME 30 SECONDS 3.45
+01:48.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0031.webp'
+V60_FRAME 31 SECONDS 3.42
+01:51.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0032.webp'
+V60_FRAME 32 SECONDS 3.48
+01:55.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0033.webp'
+V60_FRAME 33 SECONDS 3.47
+01:58.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0034.webp'
+V60_FRAME 34 SECONDS 3.46
+02:01.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0035.webp'
+V60_FRAME 35 SECONDS 3.47
+02:05.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0036.webp'
+V60_FRAME 36 SECONDS 3.45
+02:08.860  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0037.webp'
+V60_FRAME 37 SECONDS 3.48
+02:12.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0038.webp'
+V60_FRAME 38 SECONDS 3.48
+02:15.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0039.webp'
+V60_FRAME 39 SECONDS 3.44
+02:19.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0040.webp'
+V60_FRAME 40 SECONDS 3.44
+02:22.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0041.webp'
+V60_FRAME 41 SECONDS 3.45
+02:26.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0042.webp'
+V60_FRAME 42 SECONDS 3.47
+02:29.578  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0043.webp'
+V60_FRAME 43 SECONDS 3.44
+02:33.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0044.webp'
+V60_FRAME 44 SECONDS 3.48
+02:36.578  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0045.webp'
+V60_FRAME 45 SECONDS 3.51
+02:40.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0046.webp'
+V60_FRAME 46 SECONDS 3.47
+02:43.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0047.webp'
+V60_FRAME 47 SECONDS 3.47
+02:46.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0048.webp'
+V60_FRAME 48 SECONDS 3.47
+02:50.406  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0049.webp'
+V60_FRAME 49 SECONDS 3.43
+02:53.828  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0050.webp'
+V60_FRAME 50 SECONDS 3.43
+02:57.266  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0051.webp'
+V60_FRAME 51 SECONDS 3.44
+03:00.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0052.webp'
+V60_FRAME 52 SECONDS 3.45
+03:04.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0053.webp'
+V60_FRAME 53 SECONDS 3.42
+03:07.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0054.webp'
+V60_FRAME 54 SECONDS 3.4
+03:10.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0055.webp'
+V60_FRAME 55 SECONDS 3.39
+03:14.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0056.webp'
+V60_FRAME 56 SECONDS 3.37
+03:17.688  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0057.webp'
+V60_FRAME 57 SECONDS 3.39
+03:21.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0058.webp'
+V60_FRAME 58 SECONDS 3.4
+03:24.610  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0059.webp'
+V60_FRAME 59 SECONDS 3.51
+03:28.016  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0060.webp'
+V60_FRAME 60 SECONDS 3.41
+03:31.391  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0061.webp'
+V60_FRAME 61 SECONDS 3.37
+03:34.750  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0062.webp'
+V60_FRAME 62 SECONDS 3.36
+03:38.078  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0063.webp'
+V60_FRAME 63 SECONDS 3.33
+03:41.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0064.webp'
+V60_FRAME 64 SECONDS 3.39
+03:44.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0065.webp'
+V60_FRAME 65 SECONDS 3.34
+03:48.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0066.webp'
+V60_FRAME 66 SECONDS 3.35
+03:51.485  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0067.webp'
+V60_FRAME 67 SECONDS 3.33
+03:54.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0068.webp'
+V60_FRAME 68 SECONDS 3.32
+03:58.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0069.webp'
+V60_FRAME 69 SECONDS 3.35
+04:01.485  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0070.webp'
+V60_FRAME 70 SECONDS 3.33
+04:04.844  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0071.webp'
+V60_FRAME 71 SECONDS 3.35
+04:08.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0072.webp'
+V60_FRAME 72 SECONDS 3.35
+04:11.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0073.webp'
+V60_FRAME 73 SECONDS 3.33
+04:14.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0074.webp'
+V60_FRAME 74 SECONDS 3.39
+04:18.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0075.webp'
+V60_FRAME 75 SECONDS 3.31
+04:21.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0076.webp'
+V60_FRAME 76 SECONDS 3.34
+04:24.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0077.webp'
+V60_FRAME 77 SECONDS 3.36
+04:28.250  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0078.webp'
+V60_FRAME 78 SECONDS 3.32
+04:31.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0079.webp'
+V60_FRAME 79 SECONDS 3.34
+04:34.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0080.webp'
+V60_FRAME 80 SECONDS 3.35
+04:38.250  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0081.webp'
+V60_FRAME 81 SECONDS 3.32
+04:41.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0082.webp'
+V60_FRAME 82 SECONDS 3.31
+04:44.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0083.webp'
+V60_FRAME 83 SECONDS 3.31
+04:48.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0084.webp'
+V60_FRAME 84 SECONDS 3.31
+04:51.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0085.webp'
+V60_FRAME 85 SECONDS 3.32
+04:54.828  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0086.webp'
+V60_FRAME 86 SECONDS 3.32
+04:58.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0087.webp'
+V60_FRAME 87 SECONDS 3.33
+05:01.485  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0088.webp'
+V60_FRAME 88 SECONDS 3.32
+05:04.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0089.webp'
+V60_FRAME 89 SECONDS 3.31
+05:08.110  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0090.webp'
+V60_FRAME 90 SECONDS 3.33
+05:11.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0091.webp'
+V60_FRAME 91 SECONDS 3.34
+05:14.766  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0092.webp'
+V60_FRAME 92 SECONDS 3.32
+05:18.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0093.webp'
+V60_FRAME 93 SECONDS 3.33
+05:21.422  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0094.webp'
+V60_FRAME 94 SECONDS 3.32
+05:24.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0095.webp'
+V60_FRAME 95 SECONDS 3.38
+05:28.125  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0096.webp'
+V60_FRAME 96 SECONDS 3.32
+05:31.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0097.webp'
+V60_FRAME 97 SECONDS 3.35
+05:34.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0098.webp'
+V60_FRAME 98 SECONDS 3.33
+05:38.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0099.webp'
+V60_FRAME 99 SECONDS 3.34
+05:41.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0100.webp'
+V60_FRAME 100 SECONDS 3.33
+05:44.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0101.webp'
+V60_FRAME 101 SECONDS 3.31
+05:48.110  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0102.webp'
+V60_FRAME 102 SECONDS 3.33
+05:51.422  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0103.webp'
+V60_FRAME 103 SECONDS 3.31
+05:54.735  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0104.webp'
+V60_FRAME 104 SECONDS 3.32
+05:58.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0105.webp'
+V60_FRAME 105 SECONDS 3.31
+06:01.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0106.webp'
+V60_FRAME 106 SECONDS 3.29
+06:04.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0107.webp'
+V60_FRAME 107 SECONDS 3.33
+06:08.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0108.webp'
+V60_FRAME 108 SECONDS 3.32
+06:11.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0109.webp'
+V60_FRAME 109 SECONDS 3.35
+06:14.656  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0110.webp'
+V60_FRAME 110 SECONDS 3.31
+06:17.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0111.webp'
+V60_FRAME 111 SECONDS 3.31
+06:21.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0112.webp'
+V60_FRAME 112 SECONDS 3.35
+06:24.656  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0113.webp'
+V60_FRAME 113 SECONDS 3.34
+06:27.985  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0114.webp'
+V60_FRAME 114 SECONDS 3.31
+06:31.313  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0115.webp'
+V60_FRAME 115 SECONDS 3.33
+06:34.656  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0116.webp'
+V60_FRAME 116 SECONDS 3.34
+06:38.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0117.webp'
+V60_FRAME 117 SECONDS 3.35
+06:41.391  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0118.webp'
+V60_FRAME 118 SECONDS 3.39
+06:44.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0119.webp'
+V60_FRAME 119 SECONDS 3.42
+06:48.203  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0120.webp'
+V60_FRAME 120 SECONDS 3.4
+06:51.610  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0121.webp'
+V60_FRAME 121 SECONDS 3.4
+06:55.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0122.webp'
+V60_FRAME 122 SECONDS 3.45
+06:58.485  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0123.webp'
+V60_FRAME 123 SECONDS 3.42
+07:01.844  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0124.webp'
+V60_FRAME 124 SECONDS 3.37
+07:05.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0125.webp'
+V60_FRAME 125 SECONDS 3.36
+07:08.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0126.webp'
+V60_FRAME 126 SECONDS 3.38
+07:11.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0127.webp'
+V60_FRAME 127 SECONDS 3.36
+07:15.360  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0128.webp'
+V60_FRAME 128 SECONDS 3.4
+07:18.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0129.webp'
+V60_FRAME 129 SECONDS 3.37
+07:22.110  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0130.webp'
+V60_FRAME 130 SECONDS 3.38
+07:25.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0131.webp'
+V60_FRAME 131 SECONDS 3.36
+07:28.860  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0132.webp'
+V60_FRAME 132 SECONDS 3.4
+07:32.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0133.webp'
+V60_FRAME 133 SECONDS 3.36
+07:35.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0134.webp'
+V60_FRAME 134 SECONDS 3.33
+07:38.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0135.webp'
+V60_FRAME 135 SECONDS 3.37
+07:42.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0136.webp'
+V60_FRAME 136 SECONDS 3.36
+07:45.641  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0137.webp'
+V60_FRAME 137 SECONDS 3.35
+07:48.985  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0138.webp'
+V60_FRAME 138 SECONDS 3.35
+07:52.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0139.webp'
+V60_FRAME 139 SECONDS 3.36
+07:55.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0140.webp'
+V60_FRAME 140 SECONDS 3.36
+07:59.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0141.webp'
+V60_FRAME 141 SECONDS 3.37
+08:02.438  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0142.webp'
+V60_FRAME 142 SECONDS 3.35
+08:05.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0143.webp'
+V60_FRAME 143 SECONDS 3.38
+08:09.172  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0144.webp'
+V60_FRAME 144 SECONDS 3.36
+08:12.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0145.webp'
+V60_FRAME 145 SECONDS 3.38
+08:15.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0146.webp'
+V60_FRAME 146 SECONDS 3.39
+08:19.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0147.webp'
+V60_FRAME 147 SECONDS 3.4
+08:22.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0148.webp'
+V60_FRAME 148 SECONDS 3.38
+08:26.110  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0149.webp'
+V60_FRAME 149 SECONDS 3.39
+08:29.578  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0150.webp'
+V60_FRAME 150 SECONDS 3.46
+08:33.172  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0151.webp'
+V60_FRAME 151 SECONDS 3.59
+08:36.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0152.webp'
+V60_FRAME 152 SECONDS 3.54
+08:41.235  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0153.webp'
+V60_FRAME 153 SECONDS 4.54
+08:44.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0154.webp'
+V60_FRAME 154 SECONDS 3.73
+08:48.360  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0155.webp'
+V60_FRAME 155 SECONDS 3.39
+08:51.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0156.webp'
+V60_FRAME 156 SECONDS 3.43
+08:55.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0157.webp'
+V60_FRAME 157 SECONDS 3.39
+08:58.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0158.webp'
+V60_FRAME 158 SECONDS 3.36
+09:01.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0159.webp'
+V60_FRAME 159 SECONDS 3.37
+09:05.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0160.webp'
+V60_FRAME 160 SECONDS 3.35
+09:08.625  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0161.webp'
+V60_FRAME 161 SECONDS 3.35
+09:11.985  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0162.webp'
+V60_FRAME 162 SECONDS 3.35
+09:15.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0163.webp'
+V60_FRAME 163 SECONDS 3.36

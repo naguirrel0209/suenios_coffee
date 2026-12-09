@@ -1,0 +1,27 @@
+{%- doc -%}
+  Logo oficial con la firma by Deautor.
+  @param {boolean} [footer] - Versión del pie, sin emblema móvil.
+{%- enddoc -%}
+<a class="{% if footer %}footer-brand{% else %}brand{% endif %} brand-mark" href="{{ routes.root_url }}" aria-label="{{ 'general.home_aria' | t }}">
+  <picture>
+    {%- unless footer -%}
+      {%- if settings.logo_mobile != blank -%}
+        <source media="(max-width: 700px)" srcset="{{ settings.logo_mobile | image_url: width: 240 }}">
+      {%- else -%}
+        <source media="(max-width: 700px)" srcset="{{ 'suenos-emblema-oficial.png' | asset_url }}">
+      {%- endif -%}
+    {%- endunless -%}
+    {%- if settings.logo != blank -%}
+      {{ settings.logo | image_url: width: 400 | image_tag: alt: shop.name, width: 1117, height: 810 }}
+    {%- else -%}
+      <img src="{{ 'suenos-logo-oficial.png' | asset_url }}" width="1117" height="810" alt="Sueños Coffee">
+    {%- endif -%}
+  </picture>
+  <span class="brand-endorsement">
+    {%- if settings.endorsement != blank -%}
+      {{ settings.endorsement | image_url: width: 300 | image_tag: alt: 'by Deautor', width: 802, height: 294 }}
+    {%- else -%}
+      <img src="{{ 'by-deautor-firma-oficial.png' | asset_url }}" width="802" height="294" alt="by Deautor">
+    {%- endif -%}
+  </span>
+</a>

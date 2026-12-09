@@ -1,0 +1,586 @@
+00:02.766  blend            | Read blend: "C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\prensa-francesa-animada.blend"
+00:02.938  cycles           | WARNING Driver version is too old
+00:09.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0001.png'
+BlenderMCP addon registered
+FRAME_COMPLETE 1
+00:14.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0002.png'
+FRAME_COMPLETE 2
+00:19.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0003.png'
+FRAME_COMPLETE 3
+00:24.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0004.png'
+FRAME_COMPLETE 4
+00:29.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0005.png'
+FRAME_COMPLETE 5
+00:34.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0006.png'
+FRAME_COMPLETE 6
+00:39.406  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0007.png'
+FRAME_COMPLETE 7
+00:44.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0008.png'
+FRAME_COMPLETE 8
+00:49.250  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0009.png'
+FRAME_COMPLETE 9
+00:54.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0010.png'
+FRAME_COMPLETE 10
+00:59.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0011.png'
+FRAME_COMPLETE 11
+01:04.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0012.png'
+FRAME_COMPLETE 12
+01:08.984  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0013.png'
+FRAME_COMPLETE 13
+01:13.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0014.png'
+FRAME_COMPLETE 14
+01:18.828  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0015.png'
+FRAME_COMPLETE 15
+01:23.766  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0016.png'
+FRAME_COMPLETE 16
+01:28.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0017.png'
+FRAME_COMPLETE 17
+01:33.625  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0018.png'
+FRAME_COMPLETE 18
+01:38.578  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0019.png'
+FRAME_COMPLETE 19
+01:43.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0020.png'
+FRAME_COMPLETE 20
+01:48.359  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0021.png'
+FRAME_COMPLETE 21
+01:53.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0022.png'
+FRAME_COMPLETE 22
+01:58.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0023.png'
+FRAME_COMPLETE 23
+02:03.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0024.png'
+FRAME_COMPLETE 24
+02:08.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0025.png'
+FRAME_COMPLETE 25
+02:13.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0026.png'
+FRAME_COMPLETE 26
+02:18.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0027.png'
+FRAME_COMPLETE 27
+02:22.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0028.png'
+FRAME_COMPLETE 28
+02:27.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0029.png'
+FRAME_COMPLETE 29
+02:32.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0030.png'
+FRAME_COMPLETE 30
+02:37.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0031.png'
+FRAME_COMPLETE 31
+02:42.609  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0032.png'
+FRAME_COMPLETE 32
+02:47.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0033.png'
+FRAME_COMPLETE 33
+02:52.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0034.png'
+FRAME_COMPLETE 34
+02:57.391  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0035.png'
+FRAME_COMPLETE 35
+03:02.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0036.png'
+FRAME_COMPLETE 36
+03:07.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0037.png'
+FRAME_COMPLETE 37
+03:12.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0038.png'
+FRAME_COMPLETE 38
+03:17.156  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0039.png'
+FRAME_COMPLETE 39
+03:22.125  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0040.png'
+FRAME_COMPLETE 40
+03:27.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0041.png'
+FRAME_COMPLETE 41
+03:32.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0042.png'
+FRAME_COMPLETE 42
+03:36.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0043.png'
+FRAME_COMPLETE 43
+03:41.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0044.png'
+FRAME_COMPLETE 44
+03:46.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0045.png'
+FRAME_COMPLETE 45
+03:51.891  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0046.png'
+FRAME_COMPLETE 46
+03:56.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0047.png'
+FRAME_COMPLETE 47
+04:01.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0048.png'
+FRAME_COMPLETE 48
+04:06.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0049.png'
+FRAME_COMPLETE 49
+04:11.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0050.png'
+FRAME_COMPLETE 50
+04:17.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0051.png'
+FRAME_COMPLETE 51
+04:22.125  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0052.png'
+FRAME_COMPLETE 52
+04:27.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0053.png'
+FRAME_COMPLETE 53
+04:32.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0054.png'
+FRAME_COMPLETE 54
+04:37.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0055.png'
+FRAME_COMPLETE 55
+04:42.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0056.png'
+FRAME_COMPLETE 56
+04:47.750  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0057.png'
+FRAME_COMPLETE 57
+04:52.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0058.png'
+FRAME_COMPLETE 58
+04:58.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0059.png'
+FRAME_COMPLETE 59
+05:03.406  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0060.png'
+FRAME_COMPLETE 60
+05:08.641  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0061.png'
+FRAME_COMPLETE 61
+05:13.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0062.png'
+FRAME_COMPLETE 62
+05:19.234  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0063.png'
+FRAME_COMPLETE 63
+05:24.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0064.png'
+FRAME_COMPLETE 64
+05:29.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0065.png'
+FRAME_COMPLETE 65
+05:35.266  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0066.png'
+FRAME_COMPLETE 66
+05:40.625  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0067.png'
+FRAME_COMPLETE 67
+05:46.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0068.png'
+FRAME_COMPLETE 68
+05:51.453  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0069.png'
+FRAME_COMPLETE 69
+05:56.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0070.png'
+FRAME_COMPLETE 70
+06:02.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0071.png'
+FRAME_COMPLETE 71
+06:07.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0072.png'
+FRAME_COMPLETE 72
+06:13.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0073.png'
+FRAME_COMPLETE 73
+06:18.484  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0074.png'
+FRAME_COMPLETE 74
+06:23.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0075.png'
+FRAME_COMPLETE 75
+06:29.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0076.png'
+FRAME_COMPLETE 76
+06:34.719  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0077.png'
+FRAME_COMPLETE 77
+06:40.125  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0078.png'
+FRAME_COMPLETE 78
+06:45.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0079.png'
+FRAME_COMPLETE 79
+06:50.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0080.png'
+FRAME_COMPLETE 80
+06:56.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0081.png'
+FRAME_COMPLETE 81
+07:01.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0082.png'
+FRAME_COMPLETE 82
+07:07.203  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0083.png'
+FRAME_COMPLETE 83
+07:12.641  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0084.png'
+FRAME_COMPLETE 84
+07:18.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0085.png'
+FRAME_COMPLETE 85
+07:23.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0086.png'
+FRAME_COMPLETE 86
+07:28.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0087.png'
+FRAME_COMPLETE 87
+07:34.313  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0088.png'
+FRAME_COMPLETE 88
+07:39.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0089.png'
+FRAME_COMPLETE 89
+07:45.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0090.png'
+FRAME_COMPLETE 90
+07:50.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0091.png'
+FRAME_COMPLETE 91
+07:56.109  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0092.png'
+FRAME_COMPLETE 92
+08:01.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0093.png'
+FRAME_COMPLETE 93
+08:06.984  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0094.png'
+FRAME_COMPLETE 94
+08:12.422  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0095.png'
+FRAME_COMPLETE 95
+08:17.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0096.png'
+FRAME_COMPLETE 96
+08:23.359  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0097.png'
+FRAME_COMPLETE 97
+08:29.078  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0098.png'
+FRAME_COMPLETE 98
+08:35.031  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0099.png'
+FRAME_COMPLETE 99
+08:40.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0100.png'
+FRAME_COMPLETE 100
+08:46.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0101.png'
+FRAME_COMPLETE 101
+08:51.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0102.png'
+FRAME_COMPLETE 102
+08:57.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0103.png'
+FRAME_COMPLETE 103
+09:02.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0104.png'
+FRAME_COMPLETE 104
+09:07.984  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0105.png'
+FRAME_COMPLETE 105
+09:13.484  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0106.png'
+FRAME_COMPLETE 106
+09:18.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0107.png'
+FRAME_COMPLETE 107
+09:24.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0108.png'
+FRAME_COMPLETE 108
+09:29.938  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0109.png'
+FRAME_COMPLETE 109
+09:35.438  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0110.png'
+FRAME_COMPLETE 110
+09:40.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0111.png'
+FRAME_COMPLETE 111
+09:46.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0112.png'
+FRAME_COMPLETE 112
+09:51.688  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0113.png'
+FRAME_COMPLETE 113
+09:57.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0114.png'
+FRAME_COMPLETE 114
+10:04.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0115.png'
+FRAME_COMPLETE 115
+10:09.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0116.png'
+FRAME_COMPLETE 116
+10:14.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0117.png'
+FRAME_COMPLETE 117
+10:20.438  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0118.png'
+FRAME_COMPLETE 118
+10:26.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0119.png'
+FRAME_COMPLETE 119
+10:31.406  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0120.png'
+FRAME_COMPLETE 120
+10:36.750  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0121.png'
+FRAME_COMPLETE 121
+10:42.203  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0122.png'
+FRAME_COMPLETE 122
+10:47.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0123.png'
+FRAME_COMPLETE 123
+10:52.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0124.png'
+FRAME_COMPLETE 124
+10:58.031  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0125.png'
+FRAME_COMPLETE 125
+11:03.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0126.png'
+FRAME_COMPLETE 126
+11:08.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0127.png'
+FRAME_COMPLETE 127
+11:13.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0128.png'
+FRAME_COMPLETE 128
+11:19.094  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0129.png'
+FRAME_COMPLETE 129
+11:24.359  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0130.png'
+FRAME_COMPLETE 130
+11:29.641  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0131.png'
+FRAME_COMPLETE 131
+11:34.984  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0132.png'
+FRAME_COMPLETE 132
+11:40.281  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0133.png'
+FRAME_COMPLETE 133
+11:45.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0134.png'
+FRAME_COMPLETE 134
+11:50.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0135.png'
+FRAME_COMPLETE 135
+11:56.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0136.png'
+FRAME_COMPLETE 136
+12:01.359  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0137.png'
+FRAME_COMPLETE 137
+12:06.688  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0138.png'
+FRAME_COMPLETE 138
+12:11.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0139.png'
+FRAME_COMPLETE 139
+12:17.234  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0140.png'
+FRAME_COMPLETE 140
+12:22.484  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0141.png'
+FRAME_COMPLETE 141
+12:27.766  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0142.png'
+FRAME_COMPLETE 142
+12:33.031  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0143.png'
+FRAME_COMPLETE 143
+12:38.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0144.png'
+FRAME_COMPLETE 144
+12:43.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0145.png'
+FRAME_COMPLETE 145
+12:48.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0146.png'
+FRAME_COMPLETE 146
+12:53.984  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0147.png'
+FRAME_COMPLETE 147
+12:59.172  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0148.png'
+FRAME_COMPLETE 148
+13:04.359  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0149.png'
+FRAME_COMPLETE 149
+13:09.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0150.png'
+FRAME_COMPLETE 150
+13:14.797  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0151.png'
+FRAME_COMPLETE 151
+13:20.031  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0152.png'
+FRAME_COMPLETE 152
+13:25.313  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0153.png'
+FRAME_COMPLETE 153
+13:30.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0154.png'
+FRAME_COMPLETE 154
+13:35.734  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0155.png'
+FRAME_COMPLETE 155
+13:40.922  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0156.png'
+FRAME_COMPLETE 156
+13:46.047  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0157.png'
+FRAME_COMPLETE 157
+13:51.188  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0158.png'
+FRAME_COMPLETE 158
+13:56.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0159.png'
+FRAME_COMPLETE 159
+14:01.469  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0160.png'
+FRAME_COMPLETE 160
+14:06.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0161.png'
+FRAME_COMPLETE 161
+14:11.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0162.png'
+FRAME_COMPLETE 162
+14:16.750  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0163.png'
+FRAME_COMPLETE 163
+14:21.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0164.png'
+FRAME_COMPLETE 164
+14:26.875  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0165.png'
+FRAME_COMPLETE 165
+14:32.266  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0166.png'
+FRAME_COMPLETE 166
+14:37.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0167.png'
+FRAME_COMPLETE 167
+14:43.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0168.png'
+FRAME_COMPLETE 168
+14:48.406  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0169.png'
+FRAME_COMPLETE 169
+14:53.609  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0170.png'
+FRAME_COMPLETE 170
+14:58.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0171.png'
+FRAME_COMPLETE 171
+15:03.734  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0172.png'
+FRAME_COMPLETE 172
+15:08.891  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0173.png'
+FRAME_COMPLETE 173
+15:13.953  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0174.png'
+FRAME_COMPLETE 174
+15:19.063  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0175.png'
+FRAME_COMPLETE 175
+15:24.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0176.png'
+FRAME_COMPLETE 176
+15:29.234  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0177.png'
+FRAME_COMPLETE 177
+15:34.328  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0178.png'
+FRAME_COMPLETE 178
+15:39.422  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0179.png'
+FRAME_COMPLETE 179
+15:44.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0180.png'
+FRAME_COMPLETE 180
+15:49.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0181.png'
+FRAME_COMPLETE 181
+15:54.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0182.png'
+FRAME_COMPLETE 182
+15:59.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0183.png'
+FRAME_COMPLETE 183
+16:04.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0184.png'
+FRAME_COMPLETE 184
+16:10.125  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0185.png'
+FRAME_COMPLETE 185
+16:15.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0186.png'
+FRAME_COMPLETE 186
+16:20.375  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0187.png'
+FRAME_COMPLETE 187
+16:25.484  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0188.png'
+FRAME_COMPLETE 188
+16:30.594  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0189.png'
+FRAME_COMPLETE 189
+16:35.703  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0190.png'
+FRAME_COMPLETE 190
+16:40.813  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0191.png'
+FRAME_COMPLETE 191
+16:45.906  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\preview-frames\0192.png'
+FRAME_COMPLETE 192
+C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\renderizar-preview.py:55: DeprecationWarning: 'ImageStrip.frame_final_duration' is expected to be removed in Blender 6.0
+  strip.frame_final_duration = 192
+16:46.016  render           | Video append frame 1
+16:46.031  render           | Video append frame 2
+16:46.047  render           | Video append frame 3
+16:46.063  render           | Video append frame 4
+16:46.078  render           | Video append frame 5
+16:46.094  render           | Video append frame 6
+16:46.109  render           | Video append frame 7
+16:46.125  render           | Video append frame 8
+16:46.141  render           | Video append frame 9
+16:46.156  render           | Video append frame 10
+16:46.188  render           | Video append frame 11
+16:46.203  render           | Video append frame 12
+16:46.203  render           | Video append frame 13
+16:46.234  render           | Video append frame 14
+16:46.250  render           | Video append frame 15
+16:46.266  render           | Video append frame 16
+16:46.281  render           | Video append frame 17
+16:46.297  render           | Video append frame 18
+16:46.313  render           | Video append frame 19
+16:46.328  render           | Video append frame 20
+16:46.344  render           | Video append frame 21
+16:46.359  render           | Video append frame 22
+16:46.391  render           | Video append frame 23
+16:46.406  render           | Video append frame 24
+16:46.422  render           | Video append frame 25
+16:46.438  render           | Video append frame 26
+16:46.453  render           | Video append frame 27
+16:46.469  render           | Video append frame 28
+16:46.484  render           | Video append frame 29
+16:46.500  render           | Video append frame 30
+16:46.516  render           | Video append frame 31
+16:46.531  render           | Video append frame 32
+16:46.547  render           | Video append frame 33
+16:46.563  render           | Video append frame 34
+16:46.578  render           | Video append frame 35
+16:46.609  render           | Video append frame 36
+16:46.625  render           | Video append frame 37
+16:46.641  render           | Video append frame 38
+16:46.656  render           | Video append frame 39
+16:46.672  render           | Video append frame 40
+16:46.688  render           | Video append frame 41
+16:46.703  render           | Video append frame 42
+16:46.719  render           | Video append frame 43
+16:46.734  render           | Video append frame 44
+16:46.766  render           | Video append frame 45
+16:46.781  render           | Video append frame 46
+16:46.797  render           | Video append frame 47
+16:46.813  render           | Video append frame 48
+16:46.828  render           | Video append frame 49
+16:46.844  render           | Video append frame 50
+16:46.859  render           | Video append frame 51
+16:46.875  render           | Video append frame 52
+16:46.891  render           | Video append frame 53
+16:46.906  render           | Video append frame 54
+16:46.922  render           | Video append frame 55
+16:46.938  render           | Video append frame 56
+16:46.953  render           | Video append frame 57
+16:46.969  render           | Video append frame 58
+16:46.984  render           | Video append frame 59
+16:47.000  render           | Video append frame 60
+16:47.016  render           | Video append frame 61
+16:47.047  render           | Video append frame 62
+16:47.063  render           | Video append frame 63
+16:47.078  render           | Video append frame 64
+16:47.094  render           | Video append frame 65
+16:47.109  render           | Video append frame 66
+16:47.125  render           | Video append frame 67
+16:47.141  render           | Video append frame 68
+16:47.156  render           | Video append frame 69
+16:47.172  render           | Video append frame 70
+16:47.203  render           | Video append frame 71
+16:47.219  render           | Video append frame 72
+16:47.234  render           | Video append frame 73
+16:47.250  render           | Video append frame 74
+16:47.266  render           | Video append frame 75
+16:47.281  render           | Video append frame 76
+16:47.297  render           | Video append frame 77
+16:47.313  render           | Video append frame 78
+16:47.328  render           | Video append frame 79
+16:47.344  render           | Video append frame 80
+16:47.359  render           | Video append frame 81
+16:47.375  render           | Video append frame 82
+16:47.391  render           | Video append frame 83
+16:47.406  render           | Video append frame 84
+16:47.438  render           | Video append frame 85
+16:47.453  render           | Video append frame 86
+16:47.469  render           | Video append frame 87
+16:47.484  render           | Video append frame 88
+16:47.500  render           | Video append frame 89
+16:47.516  render           | Video append frame 90
+16:47.531  render           | Video append frame 91
+16:47.563  render           | Video append frame 92
+16:47.563  render           | Video append frame 93
+16:47.594  render           | Video append frame 94
+16:47.609  render           | Video append frame 95
+16:47.625  render           | Video append frame 96
+16:47.641  render           | Video append frame 97
+16:47.656  render           | Video append frame 98
+16:47.672  render           | Video append frame 99
+16:47.688  render           | Video append frame 100
+16:47.703  render           | Video append frame 101
+16:47.719  render           | Video append frame 102
+16:47.734  render           | Video append frame 103
+16:47.734  render           | Video append frame 104
+16:47.750  render           | Video append frame 105
+16:47.766  render           | Video append frame 106
+16:47.781  render           | Video append frame 107
+16:47.797  render           | Video append frame 108
+16:47.813  render           | Video append frame 109
+16:47.828  render           | Video append frame 110
+16:47.844  render           | Video append frame 111
+16:47.859  render           | Video append frame 112
+16:47.875  render           | Video append frame 113
+16:47.891  render           | Video append frame 114
+16:47.891  render           | Video append frame 115
+16:47.906  render           | Video append frame 116
+16:47.922  render           | Video append frame 117
+16:47.938  render           | Video append frame 118
+16:47.953  render           | Video append frame 119
+16:47.969  render           | Video append frame 120
+16:47.984  render           | Video append frame 121
+16:48.000  render           | Video append frame 122
+16:48.016  render           | Video append frame 123
+16:48.031  render           | Video append frame 124
+16:48.047  render           | Video append frame 125
+16:48.063  render           | Video append frame 126
+16:48.078  render           | Video append frame 127
+16:48.094  render           | Video append frame 128
+16:48.109  render           | Video append frame 129
+16:48.125  render           | Video append frame 130
+16:48.141  render           | Video append frame 131
+16:48.156  render           | Video append frame 132
+16:48.172  render           | Video append frame 133
+16:48.172  render           | Video append frame 134
+16:48.188  render           | Video append frame 135
+16:48.203  render           | Video append frame 136
+16:48.219  render           | Video append frame 137
+16:48.234  render           | Video append frame 138
+16:48.250  render           | Video append frame 139
+16:48.266  render           | Video append frame 140
+16:48.281  render           | Video append frame 141
+16:48.297  render           | Video append frame 142
+16:48.313  render           | Video append frame 143
+16:48.328  render           | Video append frame 144
+16:48.344  render           | Video append frame 145
+16:48.344  render           | Video append frame 146
+16:48.359  render           | Video append frame 147
+16:48.375  render           | Video append frame 148
+16:48.391  render           | Video append frame 149
+16:48.406  render           | Video append frame 150
+16:48.422  render           | Video append frame 151
+16:48.438  render           | Video append frame 152
+16:48.453  render           | Video append frame 153
+16:48.469  render           | Video append frame 154
+16:48.484  render           | Video append frame 155
+16:48.500  render           | Video append frame 156
+16:48.516  render           | Video append frame 157
+16:48.531  render           | Video append frame 158
+16:48.547  render           | Video append frame 159
+16:48.563  render           | Video append frame 160
+16:48.578  render           | Video append frame 161
+16:48.594  render           | Video append frame 162
+16:48.609  render           | Video append frame 163
+16:48.609  render           | Video append frame 164
+16:48.625  render           | Video append frame 165
+16:48.641  render           | Video append frame 166
+16:48.656  render           | Video append frame 167
+16:48.672  render           | Video append frame 168
+16:48.688  render           | Video append frame 169
+16:48.703  render           | Video append frame 170
+16:48.719  render           | Video append frame 171
+16:48.734  render           | Video append frame 172
+16:48.750  render           | Video append frame 173
+16:48.766  render           | Video append frame 174
+16:48.781  render           | Video append frame 175
+16:48.797  render           | Video append frame 176
+16:48.813  render           | Video append frame 177
+16:48.828  render           | Video append frame 178
+16:48.844  render           | Video append frame 179
+16:48.859  render           | Video append frame 180
+16:48.875  render           | Video append frame 181
+16:48.891  render           | Video append frame 182
+16:48.906  render           | Video append frame 183
+16:48.922  render           | Video append frame 184
+16:48.922  render           | Video append frame 185
+16:48.953  render           | Video append frame 186
+16:48.953  render           | Video append frame 187
+16:48.969  render           | Video append frame 188
+16:48.984  render           | Video append frame 189
+16:49.000  render           | Video append frame 190
+16:49.016  render           | Video append frame 191
+16:49.031  render           | Video append frame 192
+MP4_COMPLETE C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\video\blender\prensa-francesa-preview.mp4
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

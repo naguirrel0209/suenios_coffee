@@ -1,0 +1,31 @@
+{%- doc -%}
+  Tarjeta de café del catálogo.
+  @param {product} product - Producto a mostrar.
+{%- enddoc -%}
+{%- liquid
+  assign meta = product.metafields.suenos
+  assign inquiry = false
+  if product.tags contains settings.inquiry_tag
+    assign inquiry = true
+  endif
+  assign alt = 'catalog.photo_alt' | t: title: product.title
+-%}
+<article class="product-card">
+  <a class="product-image catalog-image" href="{{ product.url }}">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 1024 | image_tag: widths: '360, 540, 720, 1024', sizes: '(max-width: 700px) 100vw, 33vw', loading: 'lazy', alt: alt }}
+    {%- else -%}
+      <img src="{{ 'canister-250.jpg' | asset_url }}" width="1024" height="1536" loading="lazy" alt="{{ alt }}">
+    {%- endif -%}
+    {%- if meta.grams != blank -%}<span class="image-tag">{{ meta.grams }} g</span>{%- endif -%}
+  </a>
+  <div class="product-info">
+    <span class="eyebrow">{{ meta.region }}{% if meta.region != blank and meta.process != blank %} · {% endif %}{{ meta.process }}</span>
+    <a href="{{ product.url }}"><h3>{{ product.title }}</h3></a>
+    <p>{% if meta.notes != blank %}{{ meta.notes }}{% else %}{{ 'catalog.default_notes' | t }}{% endif %}</p>
+    <div>
+      <span>{% if inquiry %}{{ 'catalog.price_inquiry' | t }}{% else %}{{ product.price | money_with_currency }}{% endif %}</span>
+      <a href="{{ product.url }}" aria-label="{{ 'catalog.view_aria' | t: title: product.title }}">{{ 'catalog.view' | t }}</a>
+    </div>
+  </div>
+</article>

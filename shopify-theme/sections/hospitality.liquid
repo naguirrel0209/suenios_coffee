@@ -1,0 +1,15 @@
+<section class="hospitality-hero section dark-section">
+  <span class="eyebrow light">{{ 'hospitality.hero_eyebrow' | t }}</span>
+  <h1>{{ 'hospitality.hero_title_html' | t }}</h1>
+  <p>{{ 'hospitality.hero_text' | t }}</p>
+  <a class="button ivory" href="{% render 'suenos-url', key: 'contact', query: 'interest=hospitality' %}">{{ 'hospitality.hero_link' | t }} ↗</a>
+</section>
+
+{% schema %}
+{
+  "name": "Hospitality: portada",
+  "tag": "div",
+  "settings": [],
+  "presets": [{ "name": "Hospitality: portada" }]
+}
+{% endschema %}

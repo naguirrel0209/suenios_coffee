@@ -1,0 +1,18 @@
+{
+  "sections": {
+    "intro": {
+      "type": "page-intro",
+      "settings": {
+        "variant": "shop"
+      }
+    },
+    "catalog": {
+      "type": "catalog-grid",
+      "settings": {}
+    }
+  },
+  "order": [
+    "intro",
+    "catalog"
+  ]
+}

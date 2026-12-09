@@ -1,0 +1,55 @@
+{%- doc -%}
+  Devuelve la URL de un destino del sitio, respetando el idioma activo.
+  @param {string} key - home, shop, acatenango, origins, story, brew, hospitality, contact o cart
+  @param {string} [query] - Parámetros opcionales, sin el signo ?
+{%- enddoc -%}
+{%- liquid
+  assign root = routes.root_url | append: '/' | replace: '//', '/' | remove_last: '/'
+  case key
+    when 'home'
+      assign url = routes.root_url
+    when 'shop'
+      assign url = settings.shop_url
+      if url == blank
+        assign url = root | append: '/collections/all'
+      endif
+    when 'acatenango'
+      assign url = settings.acatenango_url
+      if url == blank
+        assign url = root | append: '/collections/acatenango'
+      endif
+    when 'origins'
+      assign url = settings.origins_page.url | default: ''
+      if url == blank
+        assign url = root | append: '/pages/origins'
+      endif
+    when 'story'
+      assign url = settings.story_page.url | default: ''
+      if url == blank
+        assign url = root | append: '/pages/our-story'
+      endif
+    when 'brew'
+      assign url = settings.brew_page.url | default: ''
+      if url == blank
+        assign url = root | append: '/pages/brew-guide'
+      endif
+    when 'hospitality'
+      assign url = settings.hospitality_page.url | default: ''
+      if url == blank
+        assign url = root | append: '/pages/hospitality'
+      endif
+    when 'contact'
+      assign url = settings.contact_page.url | default: ''
+      if url == blank
+        assign url = root | append: '/pages/contact'
+      endif
+    when 'cart'
+      assign url = routes.cart_url
+    else
+      assign url = routes.root_url
+  endcase
+  if query != blank
+    assign url = url | append: '?' | append: query
+  endif
+  echo url
+-%}

@@ -1,0 +1,27 @@
+{
+  "sections": {
+    "hero": {
+      "type": "origin-hero",
+      "settings": {
+        "variant": "collection"
+      }
+    },
+    "split": {
+      "type": "split-text",
+      "settings": {
+        "variant": "collection"
+      }
+    },
+    "catalog": {
+      "type": "catalog-grid",
+      "settings": {
+        "region": "Acatenango"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "split",
+    "catalog"
+  ]
+}

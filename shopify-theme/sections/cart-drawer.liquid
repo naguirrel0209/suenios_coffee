@@ -1,0 +1,16 @@
+<div class="overlay" data-cart-drawer hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" data-cart-panel>
+    <div class="drawer-head">
+      <div><span class="eyebrow">{{ 'cart.eyebrow' | t }}</span><h2 id="cart-title">{{ 'cart.title' | t }}</h2></div>
+      <button type="button" aria-label="{{ 'cart.close' | t }}" data-cart-close>×</button>
+    </div>
+    {% render 'cart-contents' %}
+  </aside>
+</div>
+
+{% schema %}
+{
+  "name": "Carrito lateral",
+  "settings": []
+}
+{% endschema %}

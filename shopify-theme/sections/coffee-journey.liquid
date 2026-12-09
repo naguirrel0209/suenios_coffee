@@ -1,0 +1,38 @@
+<section class="coffee-journey" data-coffee-journey aria-label="{{ 'journey.aria' | t }}">
+  <div class="journey-toolbar">
+    <span class="eyebrow light">{{ 'journey.toolbar' | t }}</span>
+    <div>
+      <button type="button" class="journey-toggle" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button>
+      <a href="#coffee-collections">{{ 'journey.skip' | t }} ↓</a>
+    </div>
+  </div>
+  <div class="journey-layout">
+    <div class="journey-stage">
+      <div class="journey-scene">{% render 'journey-scene' %}</div>
+      <div class="journey-caption" aria-hidden="true"><span data-motion="originLabel">{{ 'journey.caption1' | t }}</span><span data-motion="brewLabel">{{ 'journey.caption2' | t }}</span><span data-motion="cupLabel">{{ 'journey.caption3' | t }}</span></div>
+      <div class="journey-track" aria-hidden="true"><span data-motion="progress"></span></div>
+    </div>
+    <div class="journey-chapters">
+      {%- assign targets = 'origins,brew,shop' | split: ',' -%}
+      {%- for target in targets -%}
+        {%- assign prefix = 'journey.chapter' | append: forloop.index -%}
+        <article class="journey-chapter">
+          <span class="journey-number" aria-hidden="true">0{{ forloop.index }}</span>
+          <span class="eyebrow light">{{ prefix | append: '_label' | t }}</span>
+          <h2>{{ prefix | append: '_title_html' | t }}</h2>
+          <p>{{ prefix | append: '_text' | t }}</p>
+          <a class="text-link" href="{% render 'suenos-url', key: target %}">{{ prefix | append: '_link' | t }} ↗</a>
+        </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Del grano a la taza",
+  "tag": "div",
+  "settings": [],
+  "presets": [{ "name": "Del grano a la taza" }]
+}
+{% endschema %}

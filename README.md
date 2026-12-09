@@ -1,26 +1,38 @@
-# Sueños Coffee — prototipo
+# Sueños Coffee
 
-Frontend de demostración en React y Vite. No hay pagos, envíos de formularios ni integración con Shopify.
+Repositorio del prototipo React/Vite, el tema Shopify y las animaciones de preparación creadas en Blender.
 
-## Ejecutar
+| Carpeta | Contenido |
+| --- | --- |
+| `src/` | Prototipo React: componentes, páginas, estilos, datos, contexto y lógica |
+| `public/` | Recursos que publica Vite, conservando sus URLs |
+| `shopify-theme/` | Tema Liquid con su estructura de publicación |
+| `media/` | Fuentes Blender, videos, imágenes, recursos web, scripts e informes por método |
+| `docs/` | Guías técnicas, configuración, referencias del prototipo e informes de organización |
+| `tests/` | Pruebas de lógica del prototipo |
+| `Documents/` | Documentos y referencias privados locales, excluidos de Git |
+
+## Trabajar con el prototipo
+
+Desde la raíz del repositorio:
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Abrir la URL local que imprime Vite. `npm run build` genera la versión de producción. Para servirla en un hosting estático, configurar la redirección de rutas a `index.html`.
+```sh
+npm run check
+```
 
-## Publicar en Vercel
+`check` ejecuta las pruebas y la compilación. `npm test` y `npm run build` permiten ejecutarlas por separado. Vite genera `dist/`, excluido de Git; `npm run preview` sirve esa compilación localmente.
 
-Importar el repositorio de GitHub en Vercel y seleccionar la carpeta que contiene `package.json` como directorio raíz.
+## Documentación
 
-- Framework Preset: `Vite`.
-- Install Command: `npm install`.
-- Build Command: `npm run build`.
-- Output Directory: `dist`.
-- Variables de entorno: ninguna para este prototipo.
+- [Estructura y preparación del repositorio](docs/estructura.md).
+- [Prototipo React, contenido, interacciones y publicación en Vercel](docs/prototipo.md).
+- [Tema Shopify: instalación y configuración](shopify-theme/README.md).
+- [Guía de dominio, correo y tienda](docs/setup/guia-josue-shopify-dominio.md).
+- [Animaciones: archivos, formatos y rangos de fotogramas](media/README.md).
 
-El archivo `vercel.json` configura la reescritura a `index.html` para que las rutas como `/shop` y `/contact` funcionen al abrirlas directamente o recargar la página.
-
-Productos, precios, procesos y notas son ilustrativos y están centralizados al comienzo de `src/main.jsx`. Las recetas y preguntas frecuentes son de muestra. Las imágenes de los empaques son locales; algunas imágenes de origen y las fuentes proceden de URLs externas. No se encontró un archivo maestro independiente del logotipo: se usa texto provisional.
+Las instrucciones del proyecto están en [AGENTS.md](AGENTS.md). Los documentos de marca y las referencias personales permanecen únicamente en `Documents/`.

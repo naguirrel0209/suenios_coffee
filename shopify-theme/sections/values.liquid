@@ -1,0 +1,19 @@
+<section class="values section">
+  <span class="eyebrow">{{ 'story.values_eyebrow' | t }}</span>
+  <h2>{{ 'story.values_title_html' | t }}</h2>
+  <div class="value-grid">
+    {%- for n in (1..3) -%}
+      {%- assign prefix = 'story.value' | append: n -%}
+      <div><span>0{{ n }}</span><h3>{{ prefix | append: '_title' | t }}</h3><p>{{ prefix | append: '_text' | t }}</p></div>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Valores",
+  "tag": "div",
+  "settings": [],
+  "presets": [{ "name": "Valores" }]
+}
+{% endschema %}

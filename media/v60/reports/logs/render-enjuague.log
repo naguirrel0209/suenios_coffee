@@ -1,0 +1,47 @@
+00:02.625  blend            | Read blend: "C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\v60-suenos.blend"
+00:02.735  cycles           | WARNING Driver version is too old
+BlenderMCP addon registered
+RENDER_DEVICES [('NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'CUDA', False), ('AMD Ryzen 7 8845HS', 'CPU', False), ('NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'OPTIX', True)]
+00:10.344  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0014.webp'
+V60_FRAME 14 SECONDS 7.61
+00:17.297  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0015.webp'
+V60_FRAME 15 SECONDS 6.95
+00:24.969  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0016.webp'
+V60_FRAME 16 SECONDS 7.68
+00:32.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0017.webp'
+V60_FRAME 17 SECONDS 7.54
+00:39.781  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0018.webp'
+V60_FRAME 18 SECONDS 7.27
+00:46.688  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0019.webp'
+V60_FRAME 19 SECONDS 6.91
+00:53.219  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0020.webp'
+V60_FRAME 20 SECONDS 6.52
+00:59.000  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0021.webp'
+V60_FRAME 21 SECONDS 5.79
+01:03.672  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0022.webp'
+V60_FRAME 22 SECONDS 4.67
+01:07.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0023.webp'
+V60_FRAME 23 SECONDS 3.85
+01:11.141  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0024.webp'
+V60_FRAME 24 SECONDS 3.62
+01:14.735  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0025.webp'
+V60_FRAME 25 SECONDS 3.59
+01:18.563  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0026.webp'
+V60_FRAME 26 SECONDS 3.83
+01:22.516  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0027.webp'
+V60_FRAME 27 SECONDS 3.95
+01:26.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0028.webp'
+V60_FRAME 28 SECONDS 4.03
+01:30.547  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0029.webp'
+V60_FRAME 29 SECONDS 4.0
+01:34.531  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0030.webp'
+V60_FRAME 30 SECONDS 3.99
+01:38.500  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0031.webp'
+V60_FRAME 31 SECONDS 3.96
+01:42.485  render           | Saved: 'C:\Users\norma\OneDrive\Documentos\Norman\SueniosCoffee\videos\v60\web\frames\v60-0032.webp'
+V60_FRAME 32 SECONDS 3.99
+V60_RENDER_COMPLETE 14 32
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

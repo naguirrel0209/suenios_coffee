@@ -1,0 +1,43 @@
+{%- assign menu = section.settings.menu -%}
+<header data-site-header>
+  {% render 'logo' %}
+  <nav class="desktop-nav" aria-label="{{ 'general.nav_main' | t }}">
+    {% render 'nav-links', menu: menu %}
+  </nav>
+  <div class="header-actions">
+    {%- liquid
+      assign other_language = 'en'
+      if request.locale.iso_code contains 'en'
+        assign other_language = 'es'
+      endif
+    -%}
+    {%- form 'localization', class: 'language-form' -%}
+      <input type="hidden" name="language_code" value="{{ other_language }}">
+      <button class="language-button" type="submit" aria-label="{{ 'general.switch_language' | t }}" lang="{{ other_language }}">{{ 'general.language_code_other' | t }}</button>
+    {%- endform -%}
+    <a href="{{ routes.cart_url }}" class="cart-button" data-cart-open aria-label="{{ 'general.cart_open' | t: count: cart.item_count }}" aria-haspopup="dialog">
+      <svg width="21" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 8h16l-1 13H5L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+      <span class="cart-count" data-cart-count>{{ cart.item_count }}</span>
+    </a>
+    <button type="button" class="menu-button" data-menu-toggle aria-label="{{ 'general.menu_open' | t }}" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+  </div>
+  <nav id="mobile-menu" class="mobile-nav" aria-label="{{ 'general.nav_mobile' | t }}" hidden>
+    {% render 'nav-links', menu: menu %}
+  </nav>
+</header>
+
+{% schema %}
+{
+  "name": "Cabecera",
+  "tag": "div",
+  "class": "section-header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menú",
+      "info": "Vacío: muestra Café, Acatenango, Nuestra historia, Orígenes, Preparación, Hospitality y Contacto."
+    }
+  ]
+}
+{% endschema %}

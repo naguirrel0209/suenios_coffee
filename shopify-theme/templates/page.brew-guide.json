@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "intro": {
+      "type": "page-intro",
+      "settings": {
+        "variant": "brew"
+      }
+    },
+    "guide": {
+      "type": "brew-guide",
+      "settings": {
+        "video_mobile_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/v60-suenos.mp4?v=1796717344",
+        "video_desktop_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/v60-desktop.mp4?v=1796717344",
+        "french_video_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-francesa.mp4?v=1796770064",
+        "french_start_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-inicio.webp?v=1796770064",
+        "french_poster_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/prensa-poster.webp?v=1796770064",
+        "espresso_video_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/espresso-suenos.mp4?v=1796775510",
+        "espresso_start_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/espresso-inicio.webp?v=1796775510",
+        "espresso_poster_url": "https://cdn.shopify.com/s/files/1/0803/3530/6920/files/espresso-poster.webp?v=1796775510"
+      }
+    },
+    "closing": {
+      "type": "closing",
+      "settings": {
+        "variant": "brew"
+      }
+    }
+  },
+  "order": [
+    "intro",
+    "guide",
+    "closing"
+  ]
+}

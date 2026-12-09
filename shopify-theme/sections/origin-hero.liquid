@@ -1,0 +1,34 @@
+{%- assign is_collection = false -%}
+{%- if section.settings.variant == 'collection' -%}{%- assign is_collection = true -%}{%- endif -%}
+{%- assign alt = 'origins.hero_alt' | t -%}
+<section class="collection-hero">
+  {%- assign image = section.settings.image -%}
+  {%- if image == blank and is_collection and collection.image -%}{%- assign image = collection.image -%}{%- endif -%}
+  {% render 'theme-image', image: image, fallback: 'acatenango.jpg', alt: alt, priority: true %}
+  <div>
+    <span class="eyebrow light">{{ 'origins.hero_eyebrow' | t }}</span>
+    {%- if is_collection -%}
+      <h1>{{ 'origins.collection_title_html' | t }}</h1>
+      <p>{{ 'origins.collection_text' | t }}</p>
+    {%- else -%}
+      <h1>{{ 'origins.hero_title_html' | t }}</h1>
+      <p>{{ 'origins.hero_text' | t }}</p>
+    {%- endif -%}
+    <a class="button ivory" href="{% render 'suenos-url', key: 'shop' %}">{{ 'origins.hero_link' | t }} ↗</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Origen: portada",
+  "tag": "div",
+  "settings": [
+    { "type": "select", "id": "variant", "label": "Contenido", "options": [
+      { "value": "origins", "label": "Orígenes: cada origen tiene una historia" },
+      { "value": "collection", "label": "Colección: Acatenango, Guatemala" }
+    ], "default": "origins" },
+    { "type": "image_picker", "id": "image", "label": "Imagen", "info": "Vacío: imagen de la colección o paisaje de Acatenango." }
+  ],
+  "presets": [{ "name": "Origen: portada" }]
+}
+{% endschema %}

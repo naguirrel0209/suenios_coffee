@@ -1,0 +1,161 @@
+{%- liquid
+  assign methods = 'v60,french,espresso' | split: ','
+  assign ratios = '16,16,2' | split: ','
+  assign doses = '20,30,18' | split: ','
+  assign mobile_src = section.settings.video_mobile_url
+  assign desktop_src = section.settings.video_desktop_url
+  for source in section.settings.video_mobile.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign mobile_src = source.url
+    endif
+  endfor
+  for source in section.settings.video_desktop.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign desktop_src = source.url
+    endif
+  endfor
+  assign french_src = section.settings.french_video_url
+  for source in section.settings.french_video.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign french_src = source.url
+    endif
+  endfor
+  assign espresso_src = section.settings.espresso_video_url
+  for source in section.settings.espresso_video.sources
+    if source.mime_type == 'video/mp4' and source.height <= 1080
+      assign espresso_src = source.url
+    endif
+  endfor
+-%}
+<div data-brew-guide>
+  <section class="section brew-settings">
+    <div class="method-grid" role="tablist" aria-label="{{ 'brew.tablist' | t }}">
+      {%- for method in methods -%}
+        {%- assign name_key = 'brew.' | append: method | append: '.name' -%}
+        <button type="button" role="tab" id="tab-{{ method }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="brew-panel-{{ method }}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}"{% if forloop.first %} class="selected"{% endif %} data-brew-tab="{{ method }}">
+          <span>0{{ forloop.index }} / {{ 'brew.method' | t }}</span>
+          <strong>{{ name_key | t }}</strong>
+          <small><span data-state-selected{% unless forloop.first %} hidden{% endunless %}>{{ 'brew.selected' | t }}</span><span data-state-explore{% if forloop.first %} hidden{% endif %}>{{ 'brew.explore' | t }}</span> ↗</small>
+        </button>
+      {%- endfor -%}
+    </div>
+    {%- for method in methods -%}
+      {%- assign i = forloop.index0 -%}
+      {%- assign prefix = 'brew.' | append: method -%}
+      <div id="brew-panel-{{ method }}" role="tabpanel" aria-labelledby="tab-{{ method }}" data-brew-panel="{{ method }}" data-ratio="{{ ratios[i] }}" data-dose="{{ doses[i] }}"{% unless forloop.first %} hidden{% endunless %}>
+        <div class="brew-calculator">
+          <div><span class="eyebrow">{{ 'brew.recipe_eyebrow' | t }}</span><h2>{{ prefix | append: '.name' | t }}</h2><p>{{ prefix | append: '.grind' | t }}</p></div>
+          <div>
+            <label for="coffee-dose-{{ method }}">{{ 'brew.dose_label' | t }}</label>
+            <input id="coffee-dose-{{ method }}" type="number" inputmode="decimal" min="1" max="100" step="0.1" value="{{ doses[i] }}" aria-invalid="false" aria-describedby="dose-hint-{{ method }}" data-brew-dose>
+            <p id="dose-hint-{{ method }}" data-valid="{{ 'brew.dose_hint' | t | escape }}" data-invalid="{{ 'brew.dose_invalid' | t | escape }}">{{ 'brew.dose_hint' | t }}</p>
+          </div>
+        </div>
+        <div class="brew-results" aria-live="polite" aria-atomic="true">
+          <div><strong><span data-brew-out="dose">{{ doses[i] }}</span> <small>g</small></strong><span>{{ 'brew.coffee' | t }}</span></div>
+          <div><strong><span data-brew-out="output">{{ doses[i] | times: ratios[i] }}</span> <small>g</small></strong><span>{% if method == 'espresso' %}{{ 'brew.espresso_yield' | t }}{% else %}{{ 'brew.water' | t }}{% endif %}</span></div>
+          <div><strong>{{ prefix | append: '.time' | t }}</strong><span>{{ 'brew.time' | t }}</span></div>
+        </div>
+        <p class="brew-note">{% if method == 'espresso' %}{{ 'brew.note_espresso' | t }}{% else %}{{ 'brew.note_filter' | t }}{% endif %}</p>
+      </div>
+    {%- endfor -%}
+  </section>
+
+  <div data-brew-visual="v60">
+    <section class="v60-ritual" data-v60-ritual data-static="false" data-src-mobile="{{ mobile_src }}" data-src-desktop="{{ desktop_src }}" data-poster-mobile="{{ 'v60-inicio.webp' | asset_url }}" data-poster-desktop="{{ 'v60-desktop-inicio.webp' | asset_url }}" aria-label="{{ 'brew.v60_aria' | t }}">
+      <div class="v60-toolbar">
+        <span>{{ 'brew.v60.name' | t }} <span aria-hidden="true">·</span> SUEÑOS COFFEE</span>
+        <button type="button" class="journey-toggle" aria-pressed="false" data-v60-toggle>{{ 'general.motion_off' | t }}</button>
+      </div>
+      <div class="v60-track" data-v60-track>
+        <div class="v60-stage" data-v60-stage>
+          <div class="v60-film" aria-hidden="true">
+            <video muted playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback data-v60-video></video>
+            <img class="v60-poster" src="{{ 'v60-poster.webp' | asset_url }}" alt="" width="768" height="768" data-v60-poster hidden>
+          </div>
+          <div class="v60-notes">
+            {%- for n in (1..4) -%}
+              {%- assign step = 'brew.v60.step' | append: n -%}
+              <article class="v60-step{% unless forloop.first %} is-inactive{% endunless %}"{% if forloop.first %} aria-current="step"{% endif %} data-v60-step>
+                <span class="v60-step-number">0{{ n }} <span aria-hidden="true">/ 04</span></span>
+                <h2>{{ step | append: '_title' | t }}</h2>
+                <p>{{ step | append: '_text' | t }}</p>
+              </article>
+            {%- endfor -%}
+            <span class="v60-scroll-cue" aria-hidden="true" data-v60-cue>{{ 'brew.scroll_cue' | t }} <span>↓</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  {%- for method in methods offset: 1 -%}
+    {%- assign prefix = 'brew.' | append: method -%}
+    <div data-brew-visual="{{ method }}" hidden>
+      <section class="brew-walkthrough brew-{{ method }}" data-brew-walkthrough="{{ method }}" aria-label="{{ 'brew.walk_aria' | t }}">
+        <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span><button class="journey-toggle" type="button" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button></div>
+        <div class="brew-walk-layout">
+          <div class="brew-visual">
+            {%- liquid
+              if method == 'french'
+                assign film_src = french_src
+                assign film_start = section.settings.french_start_url
+                assign film_poster = section.settings.french_poster_url
+                assign film_w = 960
+                assign film_h = 720
+              else
+                assign film_src = espresso_src
+                assign film_start = section.settings.espresso_start_url
+                assign film_poster = section.settings.espresso_poster_url
+                assign film_w = 768
+                assign film_h = 768
+              endif
+            -%}
+            {%- if film_src != blank -%}
+              <div class="brew-film" aria-hidden="true" style="--film-ratio:{{ film_w }}/{{ film_h }};--film-r:{{ film_w | times: 1.0 | divided_by: film_h | round: 4 }}" data-brew-film data-src="{{ film_src }}" data-frames="576" data-fps="24">
+                <video muted playsinline preload="auto" tabindex="-1" disablepictureinpicture disableremoteplayback{% if film_start != blank %} poster="{{ film_start }}"{% endif %} data-brew-film-video></video>
+                {%- if film_poster != blank -%}<img src="{{ film_poster }}" alt="" width="{{ film_w }}" height="{{ film_h }}" loading="lazy" data-brew-film-poster hidden>{%- endif -%}
+              </div>
+            {%- else -%}
+              {% render 'brew-scene', method: method %}
+            {%- endif -%}
+            <span class="eyebrow light">{{ prefix | append: '.name' | t }} · SUEÑOS COFFEE</span></div>
+          <div class="brew-instructions">
+            {%- for n in (1..4) -%}
+              {%- assign step = prefix | append: '.step' | append: n -%}
+              <article class="brew-instruction"><span class="journey-number">0{{ n }}</span><h2>{{ step | append: '_title' | t }}</h2><p>{{ step | append: '_text' | t }}</p></article>
+            {%- endfor -%}
+          </div>
+        </div>
+      </section>
+    </div>
+  {%- endfor -%}
+</div>
+
+{% schema %}
+{
+  "name": "Guía de preparación",
+  "tag": "div",
+  "settings": [
+    { "type": "header", "content": "Animación V60" },
+    { "type": "paragraph", "content": "Sin video, la guía muestra el póster final y los cuatro pasos en lista." },
+    { "type": "video", "id": "video_mobile", "label": "Video móvil y tablet (cuadrado, v60-suenos.mp4)" },
+    { "type": "url", "id": "video_mobile_url", "label": "O URL del video móvil (MP4)" },
+    { "type": "video", "id": "video_desktop", "label": "Video escritorio (panorámico, v60-desktop.mp4)" },
+    { "type": "url", "id": "video_desktop_url", "label": "O URL del video de escritorio (MP4)" },
+    { "type": "header", "content": "Animación prensa francesa" },
+    { "type": "paragraph", "content": "Video 4:3 de 576 fotogramas a 24 fps que avanza con el scroll. Sin video se muestra la ilustración animada." },
+    { "type": "video", "id": "french_video", "label": "Video de prensa francesa (prensa-francesa.mp4)" },
+    { "type": "url", "id": "french_video_url", "label": "O URL del video de prensa francesa (MP4)" },
+    { "type": "url", "id": "french_start_url", "label": "URL de la imagen inicial (prensa-inicio.webp)" },
+    { "type": "url", "id": "french_poster_url", "label": "URL de la imagen final, taza servida (prensa-poster.webp)" },
+    { "type": "header", "content": "Animación espresso" },
+    { "type": "paragraph", "content": "Video cuadrado de 576 fotogramas a 24 fps que avanza con el scroll. Sin video se muestra la ilustración animada." },
+    { "type": "video", "id": "espresso_video", "label": "Video de espresso (espresso-suenos.mp4)" },
+    { "type": "url", "id": "espresso_video_url", "label": "O URL del video de espresso (MP4)" },
+    { "type": "url", "id": "espresso_start_url", "label": "URL de la imagen inicial (espresso-inicio.webp)" },
+    { "type": "url", "id": "espresso_poster_url", "label": "URL de la imagen final, taza servida (espresso-poster.webp)" }
+  ],
+  "presets": [{ "name": "Guía de preparación" }]
+}
+{% endschema %}

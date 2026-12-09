@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "decoded_frames": [
+    {
+      "frame": 90,
+      "mean_absolute_rgb_error": 0.002008,
+      "passed": true
+    },
+    {
+      "frame": 150,
+      "mean_absolute_rgb_error": 0.002066,
+      "passed": true
+    },
+    {
+      "frame": 250,
+      "mean_absolute_rgb_error": 0.002414,
+      "passed": true
+    },
+    {
+      "frame": 384,
+      "mean_absolute_rgb_error": 0.001788,
+      "passed": true
+    }
+  ],
+  "duration_frames": 384
+}

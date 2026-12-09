@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1b1714">
+    <link rel="canonical" href="{{ canonical_url }}">
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 48, height: 48 }}">
+      <link rel="apple-touch-icon" href="{{ settings.favicon | image_url: width: 180, height: 180 }}">
+    {%- else -%}
+      <link rel="icon" type="image/png" sizes="48x48" href="{{ 'favicon-48.png' | asset_url }}">
+      <link rel="apple-touch-icon" sizes="180x180" href="{{ 'apple-touch-icon.png' | asset_url }}">
+    {%- endif -%}
+    <title>
+      {{ page_title }}
+      {%- unless page_title contains shop.name %} | {{ shop.name }}{% endunless -%}
+    </title>
+    {%- if page_description -%}
+      <meta name="description" content="{{ page_description | escape }}">
+    {%- endif -%}
+    {% render 'meta-tags' %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=DM+Sans:wght@300;600&display=swap" rel="stylesheet">
+    {{ 'suenos.css' | asset_url | stylesheet_tag }}
+    <script>
+      window.SuenosTheme = {
+        locale: {{ request.locale.iso_code | json }},
+        currency: {{ cart.currency.iso_code | json }},
+        moneyFormat: {{ shop.money_format | strip_html | json }},
+        routes: {
+          cartAdd: {{ routes.cart_add_url | append: '.js' | json }},
+          cartChange: {{ routes.cart_change_url | append: '.js' | json }},
+          cart: {{ routes.cart_url | append: '.js' | json }},
+          root: {{ routes.root_url | json }}
+        },
+        whatsapp: {{ settings.whatsapp_number | json }},
+        strings: {
+          motionOn: {{ 'general.motion_on' | t | json }},
+          motionOff: {{ 'general.motion_off' | t | json }},
+          motionRetry: {{ 'general.motion_retry' | t | json }},
+          menuOpen: {{ 'general.menu_open' | t | json }},
+          menuClose: {{ 'general.menu_close' | t | json }},
+          addError: {{ 'purchase.error' | t | json }},
+          copy: {{ 'contact.copy' | t | json }},
+          copied: {{ 'contact.copied' | t | json }}
+        }
+      };
+    </script>
+    <script src="{{ 'suenos.js' | asset_url }}" defer></script>
+    {{ content_for_header }}
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">{{ 'general.skip_link' | t }}</a>
+    {% sections 'header-group' %}
+    <main id="main-content" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+    {% sections 'footer-group' %}
+    {% section 'cart-drawer' %}
+  </body>
+</html>

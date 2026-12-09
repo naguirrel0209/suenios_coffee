@@ -1,0 +1,28 @@
+<section class="section split-text">
+  {%- case section.settings.variant -%}
+    {%- when 'collection' -%}
+      <div><span class="eyebrow">{{ 'origins.collection_split_eyebrow' | t }}</span><h2>{{ 'origins.collection_split_title_html' | t }}</h2></div>
+      <div><p>{{ 'origins.collection_split_text' | t }}</p><a class="text-link" href="{% render 'suenos-url', key: 'origins' %}">{{ 'origins.collection_split_link' | t }} →</a></div>
+    {%- when 'story' -%}
+      <div><span class="eyebrow">{{ 'story.split_eyebrow' | t }}</span><h2>{{ 'story.split_title_html' | t }}</h2></div>
+      <div><p>{{ 'story.split_text1' | t }}</p><p>{{ 'story.split_text2' | t }}</p></div>
+    {%- else -%}
+      <div><span class="eyebrow">{{ 'origins.split_eyebrow' | t }}</span><h2>{{ 'origins.split_title_html' | t }}</h2></div>
+      <div><p>{{ 'origins.split_text1' | t }}</p><p>{{ 'origins.split_text2' | t }}</p><a href="https://www.cafcom.com.gt/index.php/regiones-del-cafe/acatenango" class="photo-credit" target="_blank" rel="noopener noreferrer">{{ 'origins.credit' | t }} ↗</a></div>
+  {%- endcase -%}
+</section>
+
+{% schema %}
+{
+  "name": "Texto a dos columnas",
+  "tag": "div",
+  "settings": [
+    { "type": "select", "id": "variant", "label": "Contenido", "options": [
+      { "value": "origins", "label": "Orígenes: el paisaje de Acatenango" },
+      { "value": "collection", "label": "Colección: raíces volcánicas" },
+      { "value": "story", "label": "Historia: la filosofía Sueños" }
+    ], "default": "origins" }
+  ],
+  "presets": [{ "name": "Texto a dos columnas" }]
+}
+{% endschema %}
