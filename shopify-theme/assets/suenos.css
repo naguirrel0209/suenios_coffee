@@ -524,3 +524,10 @@ a.cart-button{display:inline-block;line-height:1}
 .brew-calculator [id^="dose-hint"]{font-size:12px;margin-top:10px}
 .brew-results strong span{display:inline;font-size:inherit;letter-spacing:inherit;margin:0;color:inherit}
 [data-v60-toggle][hidden],[data-v60-cue][hidden]{display:none}
+
+#main-content > .shopify-section:has(+ .shopify-section > .closing) > .experiences { padding-bottom: 82.6px; }
+#main-content > .shopify-section:has(> .experiences) + .shopify-section > .closing { padding-top: 82.6px; }
+@media (max-width: 700px) {
+  #main-content > .shopify-section:has(+ .shopify-section > .closing) > .experiences { padding-bottom: 52.475px; }
+  #main-content > .shopify-section:has(> .experiences) + .shopify-section > .closing { padding-top: 57.475px; }
+}
