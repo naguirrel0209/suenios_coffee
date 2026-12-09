@@ -1,8 +1,8 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {clamp, journeyFrame, particleFrame} from './coffee-motion.js';
-import {useI18n} from './i18n.jsx';
-import './coffee-journey.css';
+import {clamp, journeyFrame, particleFrame} from '../lib/coffee-motion.js';
+import {useI18n} from '../context/i18n.jsx';
+import '../styles/coffee-journey.css';
 
 const chapters = [
   {number: '01', label: 'ROOTED IN GUATEMALA', title: <>Every ritual begins with <em>origin.</em></>, copy: 'From the volcanic landscapes of Acatenango to the coffee in your hands. A place, a tradition, a story worth knowing.', to: '/origins', link: 'DISCOVER OUR ORIGINS'},

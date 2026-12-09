@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync} from 'node:fs';
-import {coffees, coffeeBySlug, coffeeInquiry} from '../src/catalog.js';
-import {product} from '../src/commerce.js';
+import {coffees, coffeeBySlug, coffeeInquiry} from '../src/data/catalog.js';
+import {product} from '../src/data/commerce.js';
 
 test('seven supplied photos belong to five entries without duplicate product cards',()=>{
   assert.equal(coffees.length,5);

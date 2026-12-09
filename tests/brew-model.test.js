@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {methods,calculateRecipe,brewFrame} from '../src/brew-model.js';
+import {methods,calculateRecipe,brewFrame} from '../src/lib/brew-model.js';
 
 test('filter and immersion calculate water while espresso calculates beverage yield',()=>{
   assert.deepEqual(calculateRecipe('v60',30),{dose:30,output:480,espresso:false});

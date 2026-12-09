@@ -1,9 +1,9 @@
 import React, {useEffect, useId, useRef, useState} from 'react';
 import {Link} from 'react-router-dom';
-import {useI18n} from './i18n.jsx';
-import {methods, calculateRecipe, brewFrame} from './brew-model.js';
-import V60Ritual from './V60Ritual.jsx';
-import './brew-guide.css';
+import {useI18n} from '../context/i18n.jsx';
+import {methods, calculateRecipe, brewFrame} from '../lib/brew-model.js';
+import V60Ritual from '../components/V60Ritual.jsx';
+import '../styles/brew-guide.css';
 
 function Kettle({fill}) {
   return <g data-brew="kettle" className="brew-part brew-kettle">

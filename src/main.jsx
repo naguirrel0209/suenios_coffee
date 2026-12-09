@@ -1,18 +1,18 @@
 import React, {createContext, useContext, useEffect, useRef, useState} from 'react';
 import {createRoot} from 'react-dom/client';
 import {BrowserRouter, Routes, Route, Link, NavLink, Navigate, useLocation, useParams} from 'react-router-dom';
-import {LanguageProvider, useI18n} from './i18n.jsx';
-import {product, services, SQUARE_URL, INSTAGRAM_URL, CART_KEY, quantityOf, restoreCart, orderMessage, whatsappUrl, legacySlugs} from './commerce.js';
-import CoffeeJourney from './CoffeeJourney.jsx';
-import BrewGuide from './BrewGuide.jsx';
-import {CatalogGrid, CatalogProduct} from './Catalog.jsx';
-import {coffees, coffeeBySlug, coffeeInquiry, coffeeName} from './catalog.js';
-import './style.css';
-import './storefront.css';
-import './catalog.css';
-import './palette.css';
-import './typography.css';
-import './brand.css';
+import {LanguageProvider, useI18n} from './context/i18n.jsx';
+import {product, services, SQUARE_URL, INSTAGRAM_URL, CART_KEY, quantityOf, restoreCart, orderMessage, whatsappUrl, legacySlugs} from './data/commerce.js';
+import CoffeeJourney from './components/CoffeeJourney.jsx';
+import BrewGuide from './pages/BrewGuide.jsx';
+import {CatalogGrid, CatalogProduct} from './components/Catalog.jsx';
+import {coffees, coffeeBySlug, coffeeInquiry, coffeeName} from './data/catalog.js';
+import './styles/style.css';
+import './styles/storefront.css';
+import './styles/catalog.css';
+import './styles/palette.css';
+import './styles/typography.css';
+import './styles/brand.css';
 
 const CartContext = createContext(null);
 const navigation = [

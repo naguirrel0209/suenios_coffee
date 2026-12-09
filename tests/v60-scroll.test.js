@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {ritualProgress, ritualFrame, ritualStep, ritualTextMotion, createRitualSeeker} from '../src/v60-scroll.js';
+import {ritualProgress, ritualFrame, ritualStep, ritualTextMotion, createRitualSeeker} from '../src/lib/v60-scroll.js';
 
 test('desktop text moves continuously with scroll and fades at the viewport edges', () => {
   const a=ritualTextMotion(.25,1,900,808,190);

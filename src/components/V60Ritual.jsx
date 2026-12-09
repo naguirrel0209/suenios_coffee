@@ -1,8 +1,8 @@
 import React, {useEffect, useRef, useState} from 'react';
-import {useI18n} from './i18n.jsx';
-import {methods} from './brew-model.js';
-import {createRitualSeeker, ritualProgress, ritualStep, ritualTextMotion} from './v60-scroll.js';
-import './v60-ritual.css';
+import {useI18n} from '../context/i18n.jsx';
+import {methods} from '../lib/brew-model.js';
+import {createRitualSeeker, ritualProgress, ritualStep, ritualTextMotion} from '../lib/v60-scroll.js';
+import '../styles/v60-ritual.css';
 
 const media = `${import.meta.env.BASE_URL}assets/v60/`;
 

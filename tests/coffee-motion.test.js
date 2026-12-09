@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {journeyFrame, particleFrame} from '../src/coffee-motion.js';
+import {journeyFrame, particleFrame} from '../src/lib/coffee-motion.js';
 
 test('scroll boundaries hold the first and last scene', () => {
   assert.deepEqual(journeyFrame(-2), journeyFrame(0));

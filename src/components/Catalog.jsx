@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import {Link} from 'react-router-dom';
-import {useI18n} from './i18n.jsx';
-import {coffees, coffeeInquiry, coffeeName} from './catalog.js';
+import {useI18n} from '../context/i18n.jsx';
+import {coffees, coffeeInquiry, coffeeName} from '../data/catalog.js';
 
 function CoffeePhoto({coffee, src=coffee.image, priority=false}) {
   const {t,language}=useI18n();

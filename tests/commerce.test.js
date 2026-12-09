@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {product,quantityOf,restoreCart,orderMessage,whatsappUrl,WHATSAPP_NUMBER} from '../src/commerce.js';
+import {product,quantityOf,restoreCart,orderMessage,whatsappUrl,WHATSAPP_NUMBER} from '../src/data/commerce.js';
 
 test('the approved product is a 250 g canister at 25 USD',()=>{
   assert.equal(product.price,25);assert.equal(product.grams,250);
