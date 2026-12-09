@@ -1,0 +1,2917 @@
+{
+  "editableSHA256": "6052cfdf37c0e830b0358ed8ca062b87ba86d73214a42ef20a8da8f0fc16cc84",
+  "frameCount": 576,
+  "fps": 24,
+  "durationSeconds": 24,
+  "dimensions": [
+    768,
+    768
+  ],
+  "files": [
+    {
+      "file": "web/frames/espresso-0001.webp",
+      "bytes": 30798,
+      "sha256": "763680fe0eefd3d602cf3cf87cda08264ea58b50dcf9331c2f04698d8244a9b4"
+    },
+    {
+      "file": "web/frames/espresso-0002.webp",
+      "bytes": 32390,
+      "sha256": "e5f51f6c3e0910f9fb1c031ee50307f898ddb46941026565392fea5a0bb3d074"
+    },
+    {
+      "file": "web/frames/espresso-0003.webp",
+      "bytes": 32740,
+      "sha256": "5d06f9d943f89edcbf763ad6f59334e4d8cf42955aff07ae86c27635040cd803"
+    },
+    {
+      "file": "web/frames/espresso-0004.webp",
+      "bytes": 32356,
+      "sha256": "3be6fcdca9a8ec03bde70fd768dad6837381046dae506f74044f23cddc856b8a"
+    },
+    {
+      "file": "web/frames/espresso-0005.webp",
+      "bytes": 34534,
+      "sha256": "7f7d5743959cf972d4fac652ebe428439595f268461dbda85b985e2baba6a22e"
+    },
+    {
+      "file": "web/frames/espresso-0006.webp",
+      "bytes": 35100,
+      "sha256": "840ad95aaca33adf9f27bda3498d982dd24b1b2f19e21bb5a693b3eb092d57d1"
+    },
+    {
+      "file": "web/frames/espresso-0007.webp",
+      "bytes": 35126,
+      "sha256": "caf59e8b5f66701b69d01d748620a4d583fb7091ded038cce1f205ba13db1455"
+    },
+    {
+      "file": "web/frames/espresso-0008.webp",
+      "bytes": 34734,
+      "sha256": "adbade6bdf58aec28355e0cc7541351e9bb1c5d19462ce949895b4ce0acdf8f7"
+    },
+    {
+      "file": "web/frames/espresso-0009.webp",
+      "bytes": 34006,
+      "sha256": "9030e27156237e6232ed4f250d234792eaeea7a717cbdb9ff56c2eecbddcd834"
+    },
+    {
+      "file": "web/frames/espresso-0010.webp",
+      "bytes": 32562,
+      "sha256": "caf533db5ebf40a766b13b03546beacab315f8cffcc0d030a71b6a62d47819d9"
+    },
+    {
+      "file": "web/frames/espresso-0011.webp",
+      "bytes": 31316,
+      "sha256": "fdfe5c7123f03e8564a14875837098a80da3405c458e3f5c1595ded024807771"
+    },
+    {
+      "file": "web/frames/espresso-0012.webp",
+      "bytes": 28616,
+      "sha256": "b4fe9a48b82e77c3f2f1ed27375db0e9e5078a5a6b08de0b2c594a006d1a353e"
+    },
+    {
+      "file": "web/frames/espresso-0013.webp",
+      "bytes": 25444,
+      "sha256": "32d7cf931be9c2cd3b7b79a1c73161d8612bc2181bc8d5819562f60903e52868"
+    },
+    {
+      "file": "web/frames/espresso-0014.webp",
+      "bytes": 23524,
+      "sha256": "0382761982da716878084847cc83732d625d224b579017145c2e9eb348ea25e6"
+    },
+    {
+      "file": "web/frames/espresso-0015.webp",
+      "bytes": 20838,
+      "sha256": "60fa3c972a4b51357d8f7d66a231fb505c676cec0fcabf0f2af564d0e3b9a57a"
+    },
+    {
+      "file": "web/frames/espresso-0016.webp",
+      "bytes": 21520,
+      "sha256": "8b9c4ade897e5f8e1fc97b58dbf1f71f93984d021e5f66dcd66aea5fbea7fd55"
+    },
+    {
+      "file": "web/frames/espresso-0017.webp",
+      "bytes": 21822,
+      "sha256": "213696633abdf666a48464b67db6c1987fcea5fb57e0549a812009672fcb5db0"
+    },
+    {
+      "file": "web/frames/espresso-0018.webp",
+      "bytes": 22294,
+      "sha256": "c05da63d016f6f6d8a04413405500348771ab28fd5c209e84012e9fb28aea217"
+    },
+    {
+      "file": "web/frames/espresso-0019.webp",
+      "bytes": 22638,
+      "sha256": "ef37809ed1244bc769dea8f985f1e948c77777c4b800d35a56c657558126ca99"
+    },
+    {
+      "file": "web/frames/espresso-0020.webp",
+      "bytes": 22990,
+      "sha256": "38aeb9267586e2f61b8175ec8546b9a26085a191c8330f5ef72d93fb0e95824d"
+    },
+    {
+      "file": "web/frames/espresso-0021.webp",
+      "bytes": 22856,
+      "sha256": "9ba9073dcb57964aa5ada1befeb26a7853c0585e57d28a1165849beb288e10a8"
+    },
+    {
+      "file": "web/frames/espresso-0022.webp",
+      "bytes": 22828,
+      "sha256": "ea3055791caa4d73243f07bde57d1e4b5884f6497a936bc7add9919fcb1d6ef1"
+    },
+    {
+      "file": "web/frames/espresso-0023.webp",
+      "bytes": 23024,
+      "sha256": "919dc351312d1555becfbbb4284da4caeeebf429e2c81804083bf35b3c21de39"
+    },
+    {
+      "file": "web/frames/espresso-0024.webp",
+      "bytes": 22924,
+      "sha256": "af47eac17dd1b5664f9a21d472744eed6c6e2dc006c2ba200236d1064102906b"
+    },
+    {
+      "file": "web/frames/espresso-0025.webp",
+      "bytes": 22886,
+      "sha256": "e6d8e428fdb8f92e6d3f53ff4573861f0731fec4c919c94ed2d225e5adf53b4c"
+    },
+    {
+      "file": "web/frames/espresso-0026.webp",
+      "bytes": 23028,
+      "sha256": "038aa747a1c030af5ed638edeeb3088e2793257d81d653198e448896088350bd"
+    },
+    {
+      "file": "web/frames/espresso-0027.webp",
+      "bytes": 23066,
+      "sha256": "12fb1987069e60afa6b581974c5567ec2e9b92b73b97c4de590714dcbc0a86fd"
+    },
+    {
+      "file": "web/frames/espresso-0028.webp",
+      "bytes": 23012,
+      "sha256": "e3e1bdfac89c6e8206118b5300ad731ebc368194aa07d0403aaf3c5f9f813555"
+    },
+    {
+      "file": "web/frames/espresso-0029.webp",
+      "bytes": 23056,
+      "sha256": "6f8bbf792f762076fbc43029ae36e3eed9997ba28a45a1f2dec83dcc95ee2cb1"
+    },
+    {
+      "file": "web/frames/espresso-0030.webp",
+      "bytes": 23028,
+      "sha256": "b7330235ef52e18a78628e53b233658be62447de3bc643a7844146fa00c2ab20"
+    },
+    {
+      "file": "web/frames/espresso-0031.webp",
+      "bytes": 22934,
+      "sha256": "0830975e4349589b18e4d61d349a18cce26da307069d6326bc8312d4e637f60d"
+    },
+    {
+      "file": "web/frames/espresso-0032.webp",
+      "bytes": 23102,
+      "sha256": "e28ddd06bba484e272ca5c75f60b80bbc8378a4b0982df4bdfb53fdb862db5bd"
+    },
+    {
+      "file": "web/frames/espresso-0033.webp",
+      "bytes": 23010,
+      "sha256": "fd73fc2a81d1b3a70e0e45b1b19bc3bbb08c3bcb1fe01e107447327e6f285300"
+    },
+    {
+      "file": "web/frames/espresso-0034.webp",
+      "bytes": 23006,
+      "sha256": "bbf26d98f73df8fa5604efd2ee0a5de82d0d8b22cd4585b0234fc32d01cefc17"
+    },
+    {
+      "file": "web/frames/espresso-0035.webp",
+      "bytes": 22998,
+      "sha256": "e6bfd60d16de3639cb376083d9f379881823f5e917a16e1880aae7a2d1868711"
+    },
+    {
+      "file": "web/frames/espresso-0036.webp",
+      "bytes": 23096,
+      "sha256": "13b8beef2fc0b92aab70b8e99ef0e86ec2710a43663f7ff49d80653d730df1d8"
+    },
+    {
+      "file": "web/frames/espresso-0037.webp",
+      "bytes": 22816,
+      "sha256": "263e6d42ba890dd33f46cbf8975ef8610e89c054c01d71f730076e8b6250d131"
+    },
+    {
+      "file": "web/frames/espresso-0038.webp",
+      "bytes": 22956,
+      "sha256": "c1bef1c14ad428ea2fdd36f970a48d57403ecb55b46337268915678ac93357f1"
+    },
+    {
+      "file": "web/frames/espresso-0039.webp",
+      "bytes": 22990,
+      "sha256": "aa62dfbec9273d71361a04322396ab5f3cb02165365188b362312d8a7a98d45b"
+    },
+    {
+      "file": "web/frames/espresso-0040.webp",
+      "bytes": 23042,
+      "sha256": "e578094fe7523da997b3d7edf192f62d1caf9983f19d2f4bdc49ad707a4d5b8c"
+    },
+    {
+      "file": "web/frames/espresso-0041.webp",
+      "bytes": 23110,
+      "sha256": "7bfaf9a9c48c89ca4c3b1f8c34212077f2566b813d5e44977d74d245b50ff525"
+    },
+    {
+      "file": "web/frames/espresso-0042.webp",
+      "bytes": 23026,
+      "sha256": "16b028a9d5b97afc7500016b3e3d2c768bbbfce0ead45d2f7fdcadab5c988b8c"
+    },
+    {
+      "file": "web/frames/espresso-0043.webp",
+      "bytes": 22902,
+      "sha256": "2943662dd8d3bada62922d2c1a3ea5c58764aeb7627cdeb4e05e85861829422e"
+    },
+    {
+      "file": "web/frames/espresso-0044.webp",
+      "bytes": 23104,
+      "sha256": "c9512dad6c58d64fe16487e835591b2926e25153214a74c5912395f8372ef818"
+    },
+    {
+      "file": "web/frames/espresso-0045.webp",
+      "bytes": 22986,
+      "sha256": "a91a950fe9a081878ecb522d7d102440b5138a4f61057e4e18b5ff94f542ae3b"
+    },
+    {
+      "file": "web/frames/espresso-0046.webp",
+      "bytes": 22996,
+      "sha256": "10e4efbdd98608fa7a25ffea8d2bb3a436ed8c41185e7dcdb8af8328b495d39e"
+    },
+    {
+      "file": "web/frames/espresso-0047.webp",
+      "bytes": 22988,
+      "sha256": "39c30612f27882e66cc782bfe43c39c24cbf6c3b6162ed93869b1b4d1f3b301b"
+    },
+    {
+      "file": "web/frames/espresso-0048.webp",
+      "bytes": 23002,
+      "sha256": "af59b475174c8f300c90e6ca587ddab676828f6606c09ca4f7fae5ceef9ac4a4"
+    },
+    {
+      "file": "web/frames/espresso-0049.webp",
+      "bytes": 22962,
+      "sha256": "5ee056fa15a17bf3faa03e6866209fad8de0d8c74f5287f44110676711582072"
+    },
+    {
+      "file": "web/frames/espresso-0050.webp",
+      "bytes": 23102,
+      "sha256": "933443777dcff5fcdd2575330b11c474f356ddff83b93bd8532b7442958f54b3"
+    },
+    {
+      "file": "web/frames/espresso-0051.webp",
+      "bytes": 23064,
+      "sha256": "54692ea7ad96817e5d5d33310ab83645247c287188c9a25fe3d4eef58c289a0e"
+    },
+    {
+      "file": "web/frames/espresso-0052.webp",
+      "bytes": 23016,
+      "sha256": "4095be15fb027d71aaf7913458add4ffac03fdd3bc56df2c501f122f6e0f3c8d"
+    },
+    {
+      "file": "web/frames/espresso-0053.webp",
+      "bytes": 22924,
+      "sha256": "b9db64c1d2c3d36549be4318bc04ae7e13e5f20e0339fc2ce4a6da2fb5258b91"
+    },
+    {
+      "file": "web/frames/espresso-0054.webp",
+      "bytes": 22958,
+      "sha256": "9594b41cd49c79e8b40fbeffeb7c1c971a6d0eb5a02fa7a42a66eff9d518515c"
+    },
+    {
+      "file": "web/frames/espresso-0055.webp",
+      "bytes": 22864,
+      "sha256": "8b3b757e4f656bf4e99ddc4e8389eff3c38f269f78902ec4c3a744488191b3d9"
+    },
+    {
+      "file": "web/frames/espresso-0056.webp",
+      "bytes": 22988,
+      "sha256": "3378cad0aa56c811f75fdec226546ad702497da7ae14d1ac0d1b51ef3e4b1c9e"
+    },
+    {
+      "file": "web/frames/espresso-0057.webp",
+      "bytes": 23004,
+      "sha256": "0615c4bd106783588fb983ae80572c55d6343c2719ed6517757e0a3575ec475c"
+    },
+    {
+      "file": "web/frames/espresso-0058.webp",
+      "bytes": 23008,
+      "sha256": "f49173c5188e87c902d9353b33ec36d2488a0d429f487a38f94db439667e8e93"
+    },
+    {
+      "file": "web/frames/espresso-0059.webp",
+      "bytes": 22928,
+      "sha256": "5a29009b9113aa342e6376e747bfdc165e8c7555d5e96f1447bc269601db4c5d"
+    },
+    {
+      "file": "web/frames/espresso-0060.webp",
+      "bytes": 22986,
+      "sha256": "861d1ab07eeaca85cfd6f90f36e6e2fbdeefac52eb1a40310cddddac10cd506f"
+    },
+    {
+      "file": "web/frames/espresso-0061.webp",
+      "bytes": 22942,
+      "sha256": "9105ae940def9de7e6df334c4c0babaa785a0acca99d4ccaf5cb28bf8d5d9469"
+    },
+    {
+      "file": "web/frames/espresso-0062.webp",
+      "bytes": 22976,
+      "sha256": "c431efa358e3f7ea78da3172295014017c2df3997eea0c8d53a2e778a5560a46"
+    },
+    {
+      "file": "web/frames/espresso-0063.webp",
+      "bytes": 22842,
+      "sha256": "bf54fcf19c47dd699ce542d0b1c5432844717f976bee9e61c5af501609e67664"
+    },
+    {
+      "file": "web/frames/espresso-0064.webp",
+      "bytes": 23002,
+      "sha256": "3ffc4fe9e5c0455f345885b7b9f0f0b2ca2a1643fb7ddcbd5853a02a6f66c6af"
+    },
+    {
+      "file": "web/frames/espresso-0065.webp",
+      "bytes": 22888,
+      "sha256": "81266b27d8f36625f75d3da08d6452577d4c4feea638cbbe53ba480fbe0d745a"
+    },
+    {
+      "file": "web/frames/espresso-0066.webp",
+      "bytes": 22908,
+      "sha256": "7965e6e98e2d7a523db452ded6be46f76f889b462e2861611c0189a9017b55bc"
+    },
+    {
+      "file": "web/frames/espresso-0067.webp",
+      "bytes": 22926,
+      "sha256": "68e905a20c3198fffbe8cdad246c7597e0c8f0d8d32520ba3dfcedc1d5b7106b"
+    },
+    {
+      "file": "web/frames/espresso-0068.webp",
+      "bytes": 22968,
+      "sha256": "8c41682c5c19e8d3b18b0c60a0bf52a77fc79d23297ddf92604f1ae2722e9a55"
+    },
+    {
+      "file": "web/frames/espresso-0069.webp",
+      "bytes": 23022,
+      "sha256": "4f132f43b00c9df64579e2976c27c8e061ed134fec8995f5daa2d3b4459e9410"
+    },
+    {
+      "file": "web/frames/espresso-0070.webp",
+      "bytes": 22978,
+      "sha256": "c6ee5e349ca2e11f3c4d219b776976d22f250a2cdfd9b911c6596899afde6ae8"
+    },
+    {
+      "file": "web/frames/espresso-0071.webp",
+      "bytes": 23126,
+      "sha256": "8b5a2a32b979c56eaffe79cb312303ca134e0dca7e0eb362613eff3c45bc21f8"
+    },
+    {
+      "file": "web/frames/espresso-0072.webp",
+      "bytes": 23108,
+      "sha256": "b064eedff33e6aff73f32754d0951cc5e60e37a76d037ea68f1a8e0b9a990225"
+    },
+    {
+      "file": "web/frames/espresso-0073.webp",
+      "bytes": 23160,
+      "sha256": "d014cd361cd85a5cb2c6811baca067c9626e1cc7b47e4536ec414267566dcb9b"
+    },
+    {
+      "file": "web/frames/espresso-0074.webp",
+      "bytes": 23136,
+      "sha256": "0190258e7e2c5f35f7109136b654551f37cd1fc7505822edba94df0871c8640e"
+    },
+    {
+      "file": "web/frames/espresso-0075.webp",
+      "bytes": 23160,
+      "sha256": "ab1e15a76e21d1f5a79bd4327f5d7470b4e1ebbed86db5c3c4c2c3e81cb0e1a7"
+    },
+    {
+      "file": "web/frames/espresso-0076.webp",
+      "bytes": 23284,
+      "sha256": "22e1547bc84a296a6e5bb4fdd252354fcde70b7e1793139a6aecfcdd217f9380"
+    },
+    {
+      "file": "web/frames/espresso-0077.webp",
+      "bytes": 23244,
+      "sha256": "30c9159891c6b5e66215ce42c0ce06e4c65527544b87994bf0259c71a012b937"
+    },
+    {
+      "file": "web/frames/espresso-0078.webp",
+      "bytes": 23140,
+      "sha256": "7af0a39c3be3168689e3c04df35b995cc8e4ed447467bf1a01a71a5f930e0d15"
+    },
+    {
+      "file": "web/frames/espresso-0079.webp",
+      "bytes": 23276,
+      "sha256": "f8b62d0d8385e5e7ef201fc6fef9bdc413284f38cd9964bed21badd47be97e4c"
+    },
+    {
+      "file": "web/frames/espresso-0080.webp",
+      "bytes": 23242,
+      "sha256": "a62e53215acb5bbf0dae34a5d854c640e7f1f33b17940a03343822db85d84b04"
+    },
+    {
+      "file": "web/frames/espresso-0081.webp",
+      "bytes": 23134,
+      "sha256": "c115cea345ed27e73de3838b4451cd9d531987b4e768a7e1d38e5fa4902be169"
+    },
+    {
+      "file": "web/frames/espresso-0082.webp",
+      "bytes": 23112,
+      "sha256": "7d3a8991ba9810f51cd1d83665fce3884adfb26450e5a856cfe03346ba70f051"
+    },
+    {
+      "file": "web/frames/espresso-0083.webp",
+      "bytes": 23062,
+      "sha256": "bf3b09603120776a851bcbadb31a09ee1d0e5fa4f675c49475bcd24cdd51e3da"
+    },
+    {
+      "file": "web/frames/espresso-0084.webp",
+      "bytes": 22910,
+      "sha256": "cfa190fca2ba27b19954d5df581db438b8def112e144117ae8c38e048b362d15"
+    },
+    {
+      "file": "web/frames/espresso-0085.webp",
+      "bytes": 22848,
+      "sha256": "74a2af8ceb755d124ade608b7aebce2504835a4ce5b8d327656001de9e1f2d91"
+    },
+    {
+      "file": "web/frames/espresso-0086.webp",
+      "bytes": 22958,
+      "sha256": "0046534d554bd347839678402a48130ff1b8c1ebd0e914343912ceaafd75d683"
+    },
+    {
+      "file": "web/frames/espresso-0087.webp",
+      "bytes": 22888,
+      "sha256": "13e7c5bf35a397ee54fc50be450bdf1205a946efc65d2b97880a7fe8d8b73cf3"
+    },
+    {
+      "file": "web/frames/espresso-0088.webp",
+      "bytes": 22942,
+      "sha256": "0f3a671d452552f4eaf45bd098b061188ace9e760c3b5ce45c03342290114387"
+    },
+    {
+      "file": "web/frames/espresso-0089.webp",
+      "bytes": 23080,
+      "sha256": "9c0c636333ed4444a15c72f88a1d7e475b264e13b9a8504a5912f43e6d702f13"
+    },
+    {
+      "file": "web/frames/espresso-0090.webp",
+      "bytes": 23124,
+      "sha256": "1271073c28c346f7d609741c46faadb694e48e08592a1ca2fea7d06dfaa8ed4a"
+    },
+    {
+      "file": "web/frames/espresso-0091.webp",
+      "bytes": 23022,
+      "sha256": "01471bead1508da6585f548b5ec1131e68e2848ab0a7308e8c21b6cb6e03da78"
+    },
+    {
+      "file": "web/frames/espresso-0092.webp",
+      "bytes": 22928,
+      "sha256": "0f9be204934a79e72d850f82abaa5bf0aff827acc8cc5d9f8138bec4e93b0586"
+    },
+    {
+      "file": "web/frames/espresso-0093.webp",
+      "bytes": 23082,
+      "sha256": "3d4ad6134becdeb642aae70c76e425f6968c960dfe4ed86159845ff3be59a48b"
+    },
+    {
+      "file": "web/frames/espresso-0094.webp",
+      "bytes": 22920,
+      "sha256": "d8c9c82e15fbb8713254585d9ce8cf792cb946de00a81b2dbcb9a13391ecbfc5"
+    },
+    {
+      "file": "web/frames/espresso-0095.webp",
+      "bytes": 23004,
+      "sha256": "7e16376bbf6769f20919e5f603821be6f3da0151fc1db236586c198fe0775540"
+    },
+    {
+      "file": "web/frames/espresso-0096.webp",
+      "bytes": 23246,
+      "sha256": "de235934d36b7bf1762c21bfda5f86ce43477f4172bf819d449110ecbcf3b445"
+    },
+    {
+      "file": "web/frames/espresso-0097.webp",
+      "bytes": 23006,
+      "sha256": "19519d6f2c18940690281aab6cb4fecbd77ed32887607e5501ca39804b82ead0"
+    },
+    {
+      "file": "web/frames/espresso-0098.webp",
+      "bytes": 23204,
+      "sha256": "dcafc3ae32bb2a27167590316fcfaa23851efa71f9f7b74101e782f4615a9318"
+    },
+    {
+      "file": "web/frames/espresso-0099.webp",
+      "bytes": 23054,
+      "sha256": "9efe6a657efaa5bf2315d773a569135e811f7e8a6399239179a51501bfeef9e3"
+    },
+    {
+      "file": "web/frames/espresso-0100.webp",
+      "bytes": 22966,
+      "sha256": "3e38519fa3ee9a9df13540b6f61c100a3269b10e6dab6da62483730fdbad2ca5"
+    },
+    {
+      "file": "web/frames/espresso-0101.webp",
+      "bytes": 23142,
+      "sha256": "43acae166d19907a5805bc84e1a6658f6772b08da7b13ed9a736fa04b5dc4b94"
+    },
+    {
+      "file": "web/frames/espresso-0102.webp",
+      "bytes": 23080,
+      "sha256": "c15f71a8cd264de999a69e683b7e1053fed5d976fb2aea85aa24505c876417e6"
+    },
+    {
+      "file": "web/frames/espresso-0103.webp",
+      "bytes": 22990,
+      "sha256": "49569ca626b9e63e71946bdb6a1aedf52dc7262db40a507e5073778e50e8fc31"
+    },
+    {
+      "file": "web/frames/espresso-0104.webp",
+      "bytes": 22996,
+      "sha256": "6b76f9fc16b309478e1fc59e0b623908e3bb0c90823168c59418b6277394a457"
+    },
+    {
+      "file": "web/frames/espresso-0105.webp",
+      "bytes": 22982,
+      "sha256": "fee9d24be63aa5bb258660055d15a2c87d2527267ab86dad01960aa4032fee1e"
+    },
+    {
+      "file": "web/frames/espresso-0106.webp",
+      "bytes": 22988,
+      "sha256": "2b4ce9c3eac8ea6cf534da2d192957f7932682bfe5fdd7f96805b733117bc3da"
+    },
+    {
+      "file": "web/frames/espresso-0107.webp",
+      "bytes": 23038,
+      "sha256": "be46692133b996e2e73c545c03225ab0db3662be4de5f27f93383c1edf40a84d"
+    },
+    {
+      "file": "web/frames/espresso-0108.webp",
+      "bytes": 23116,
+      "sha256": "e9a7770f06c4fb02cb35dc7d9cda7d70f7f3a11c0e70286751638b0b824927c3"
+    },
+    {
+      "file": "web/frames/espresso-0109.webp",
+      "bytes": 22990,
+      "sha256": "27f29bc3eb2b223dbde6ac6697ca897b846d1922a43f2737beecb94627a102d6"
+    },
+    {
+      "file": "web/frames/espresso-0110.webp",
+      "bytes": 23028,
+      "sha256": "e4a349458ca59abaef70e301a95cdb525d24f64ba69af5dd6daf29360f8daa87"
+    },
+    {
+      "file": "web/frames/espresso-0111.webp",
+      "bytes": 23008,
+      "sha256": "d4dcdbf3a1c8c10b29deaed1fb05fe4c2104d915f8cc13b25d8ec77a6ba0a373"
+    },
+    {
+      "file": "web/frames/espresso-0112.webp",
+      "bytes": 23028,
+      "sha256": "95bd9e31713413576665a73f9cd7c962e3962ffade81ff98efaaf7139975d52e"
+    },
+    {
+      "file": "web/frames/espresso-0113.webp",
+      "bytes": 22778,
+      "sha256": "42c8cc8b7b9a941632ca507e1250aac06a83fa9574c8ba4cffb1b811bea75fdb"
+    },
+    {
+      "file": "web/frames/espresso-0114.webp",
+      "bytes": 22886,
+      "sha256": "8d375b8e48c46d4a737b440eceab048f08376572ddf7d1998cdc2f6f531a9a75"
+    },
+    {
+      "file": "web/frames/espresso-0115.webp",
+      "bytes": 22208,
+      "sha256": "4bead3f52d593f170f490b274c0ca320f9946fe005de66ae1eedd5b113674480"
+    },
+    {
+      "file": "web/frames/espresso-0116.webp",
+      "bytes": 21950,
+      "sha256": "110ee1cfba9f23483ae944a1ee7404bed6c4f0becf0c2762978ac572376bc8a4"
+    },
+    {
+      "file": "web/frames/espresso-0117.webp",
+      "bytes": 21358,
+      "sha256": "a63e63d4d3f3b377cd21110561ed8a3b8da8cc7f38c0667dd26e75a9ad97cc54"
+    },
+    {
+      "file": "web/frames/espresso-0118.webp",
+      "bytes": 20560,
+      "sha256": "267e3f4f3a34953f362ba09e15596eee4d1668ff8026602b636f94ed8cfdceb1"
+    },
+    {
+      "file": "web/frames/espresso-0119.webp",
+      "bytes": 20676,
+      "sha256": "f15e09aac7fc9504aa40f86f4afb30fbd059f4c87e1497c2fdb19fc94d8b910b"
+    },
+    {
+      "file": "web/frames/espresso-0120.webp",
+      "bytes": 20714,
+      "sha256": "7919672ce66adf2a631fbdf47f0e8ff79ec82a86ecfd4aa8e80ea86048cca785"
+    },
+    {
+      "file": "web/frames/espresso-0121.webp",
+      "bytes": 20464,
+      "sha256": "bec3846c66e6cef5ae86983ec36edd217f7531d29eb76e2b2948e9e12db0a984"
+    },
+    {
+      "file": "web/frames/espresso-0122.webp",
+      "bytes": 20354,
+      "sha256": "8cf4451e805677fa11e3b064d6e0c687cbb4c64d967bd8b2ddcaa535132c4b34"
+    },
+    {
+      "file": "web/frames/espresso-0123.webp",
+      "bytes": 20102,
+      "sha256": "6780c62637db01b78001839215f07287ecf7e62724af4396190696c99d9c97bf"
+    },
+    {
+      "file": "web/frames/espresso-0124.webp",
+      "bytes": 20172,
+      "sha256": "2adb4b704d3992b1f91e89eb1e38cc54948dbe9c3ac273024c080325d8d54290"
+    },
+    {
+      "file": "web/frames/espresso-0125.webp",
+      "bytes": 20442,
+      "sha256": "ba8e21e57b070d9f10f660ceef8d4c5dc3c5f1ef3a96481e5510ede621bee353"
+    },
+    {
+      "file": "web/frames/espresso-0126.webp",
+      "bytes": 21534,
+      "sha256": "732b5d45f67d267e857a64c5d7310d9d4a151412c0fa1adf3e2b44af15220cbf"
+    },
+    {
+      "file": "web/frames/espresso-0127.webp",
+      "bytes": 22070,
+      "sha256": "93219d1e76a1c34718f8716bf5e6e64b8713ba04ff9a405bf834ee09a2bd9c1b"
+    },
+    {
+      "file": "web/frames/espresso-0128.webp",
+      "bytes": 22882,
+      "sha256": "0fcf91b9ca5600235c6f2258c5426679780bfde05ed8afe62b7f4983b4997278"
+    },
+    {
+      "file": "web/frames/espresso-0129.webp",
+      "bytes": 23548,
+      "sha256": "3c92d54f955908bbe54b399422a522dd4ff6d9c923a4dd7876eeb3a370d266c7"
+    },
+    {
+      "file": "web/frames/espresso-0130.webp",
+      "bytes": 23338,
+      "sha256": "d981d190f72d4f9846a699d465aa528ff9b528c3ea8e4e877a62587bbc6a87ac"
+    },
+    {
+      "file": "web/frames/espresso-0131.webp",
+      "bytes": 22926,
+      "sha256": "d4035fb10694aed3c30725565af8c6dccbdef9c896ef406b35b0fa697f0a5410"
+    },
+    {
+      "file": "web/frames/espresso-0132.webp",
+      "bytes": 22776,
+      "sha256": "99f75af24036fc496358d8a781b63b7f0b73eaba28daf65db369c8f6b1aded45"
+    },
+    {
+      "file": "web/frames/espresso-0133.webp",
+      "bytes": 22834,
+      "sha256": "9fc823538b00ff1c63511acd7c87ed880f9217ad114cc32a4de861cf28818620"
+    },
+    {
+      "file": "web/frames/espresso-0134.webp",
+      "bytes": 23398,
+      "sha256": "d8a99c4b0cedd8e60d358220758ac570e652cf4c5890478a329affd6a590f3ef"
+    },
+    {
+      "file": "web/frames/espresso-0135.webp",
+      "bytes": 24784,
+      "sha256": "02bc94cab40c6491dd64785921384d9f39b3752d9f8033edfc71d73b5574b958"
+    },
+    {
+      "file": "web/frames/espresso-0136.webp",
+      "bytes": 26276,
+      "sha256": "4649ea82fbda126df24b42ae9a22dd73809103763a006f108d0a25f591048f16"
+    },
+    {
+      "file": "web/frames/espresso-0137.webp",
+      "bytes": 26914,
+      "sha256": "e71d634267c0c64d18557dc91dc4d3d97722b7d88808ee9fdf35340071db4c85"
+    },
+    {
+      "file": "web/frames/espresso-0138.webp",
+      "bytes": 27572,
+      "sha256": "8ac94c3e872555512910ecf991187382516436f0a7cd6651f3131748dbdd40d6"
+    },
+    {
+      "file": "web/frames/espresso-0139.webp",
+      "bytes": 28358,
+      "sha256": "4aff8ef70f5ab56460ff0386ad9e1d4b276b1739f80ea71439362e615846c137"
+    },
+    {
+      "file": "web/frames/espresso-0140.webp",
+      "bytes": 28718,
+      "sha256": "48595ed02c3029476f2f78ee2336ddb9e563bebb8bb509cdf3b2ebd52119d5fd"
+    },
+    {
+      "file": "web/frames/espresso-0141.webp",
+      "bytes": 28648,
+      "sha256": "eff29bdc1f8e61071c20b49d819aff4fae0cf4aeaca81b7a3f5ddbc26e81ea44"
+    },
+    {
+      "file": "web/frames/espresso-0142.webp",
+      "bytes": 28768,
+      "sha256": "cdc0884dc5a491e7f4b1819a7ff1c93abee83b032750966fb15804b84274ae86"
+    },
+    {
+      "file": "web/frames/espresso-0143.webp",
+      "bytes": 28986,
+      "sha256": "87aeffbf368376798e0c72d9243b213c23fa5b076c56e155cd378cd8a30d7760"
+    },
+    {
+      "file": "web/frames/espresso-0144.webp",
+      "bytes": 28896,
+      "sha256": "cb66e7c673aaa3c0fe988233736f60717c11a050dbc8e5359a79f0bc38cdc897"
+    },
+    {
+      "file": "web/frames/espresso-0145.webp",
+      "bytes": 28898,
+      "sha256": "1b8df53b24ce3eb0f5e80871074be01c6166c885cc217b752c156b33294e934b"
+    },
+    {
+      "file": "web/frames/espresso-0146.webp",
+      "bytes": 28890,
+      "sha256": "9393f742d1769bd0fa3b918d1d34050b723063b18513e252faf2f915dacf46f8"
+    },
+    {
+      "file": "web/frames/espresso-0147.webp",
+      "bytes": 28818,
+      "sha256": "f6f5f6715b1f165da5cb13b90c2d5a8a7d0632eeddace70383604e30bdfd4fa2"
+    },
+    {
+      "file": "web/frames/espresso-0148.webp",
+      "bytes": 27348,
+      "sha256": "71c6000d1285eb4714b2699a9aa76ff0ca05ee1a786f2aeb6071721455ac3e7f"
+    },
+    {
+      "file": "web/frames/espresso-0149.webp",
+      "bytes": 25960,
+      "sha256": "c67a981920c9eadd3ca2f621e7c304fafc21a91a54c4e26501562a120298b3ce"
+    },
+    {
+      "file": "web/frames/espresso-0150.webp",
+      "bytes": 27912,
+      "sha256": "b60f70749ab01723e6e3398e3a1fba25d3e0b92208aba973963b7e008ac536ea"
+    },
+    {
+      "file": "web/frames/espresso-0151.webp",
+      "bytes": 28604,
+      "sha256": "f2788db151b215c23049ee5f33f190ce010519818b5f54ee32ca7f39f85bb214"
+    },
+    {
+      "file": "web/frames/espresso-0152.webp",
+      "bytes": 28116,
+      "sha256": "4b0b4b4f8a792ecc98f8db9a1764334ecfba0871c016c50fc49a9e79b2abd2dc"
+    },
+    {
+      "file": "web/frames/espresso-0153.webp",
+      "bytes": 27178,
+      "sha256": "69db4a0546a38783f256aa655096926a1ee7dc623cee83af914045d9034f6560"
+    },
+    {
+      "file": "web/frames/espresso-0154.webp",
+      "bytes": 26532,
+      "sha256": "4d83de2d068ff48f0ce82bec1dc5b7cab982f435a0855a3fcb3069267a21a3b6"
+    },
+    {
+      "file": "web/frames/espresso-0155.webp",
+      "bytes": 26164,
+      "sha256": "3b8de986103be7f176dd1f22a39040ec97b6371982b812facdc028a379e00918"
+    },
+    {
+      "file": "web/frames/espresso-0156.webp",
+      "bytes": 26440,
+      "sha256": "b29ac0d5040e3170f3526f86e6763494b70e31595e09d50e0d9eb3eb35d7671d"
+    },
+    {
+      "file": "web/frames/espresso-0157.webp",
+      "bytes": 26820,
+      "sha256": "fd122b75229418dc6083e456b6d93ced82941b806584cf53aa7d8069a332a5b2"
+    },
+    {
+      "file": "web/frames/espresso-0158.webp",
+      "bytes": 27868,
+      "sha256": "d988a02f4f190769358b67e0223691323608e56af095c15442fbf623e018dae6"
+    },
+    {
+      "file": "web/frames/espresso-0159.webp",
+      "bytes": 27822,
+      "sha256": "fd1dfc49ba21d7c03dacd0394c507668ea0d00ca359493c972bfe607a49a45b4"
+    },
+    {
+      "file": "web/frames/espresso-0160.webp",
+      "bytes": 28302,
+      "sha256": "bcf5402a22317b0a001fefa9143ae56b1bc578aa704dc225229083491b147ae0"
+    },
+    {
+      "file": "web/frames/espresso-0161.webp",
+      "bytes": 28184,
+      "sha256": "986cfb94a6c758a618276ac725b296339c4502e339aded25dfc3344dbd1a4a41"
+    },
+    {
+      "file": "web/frames/espresso-0162.webp",
+      "bytes": 26744,
+      "sha256": "9dc870b405839a7d50a81902cbb08d4f6859cc2ea48c1f21b9542d72cbf464d8"
+    },
+    {
+      "file": "web/frames/espresso-0163.webp",
+      "bytes": 26094,
+      "sha256": "c5ef0a1850e177548be2e7ff76ecd040a7660ef2c8e404cdd84a5a89d0cc8420"
+    },
+    {
+      "file": "web/frames/espresso-0164.webp",
+      "bytes": 25936,
+      "sha256": "db099084898661bca2f59eb12e3bea1586121bc764eef608e1d73cd348951be0"
+    },
+    {
+      "file": "web/frames/espresso-0165.webp",
+      "bytes": 25820,
+      "sha256": "a739f73f4b20ec1def8f54c27773e5e37dff2dab14f3514a7def44d82e0dc2e9"
+    },
+    {
+      "file": "web/frames/espresso-0166.webp",
+      "bytes": 25968,
+      "sha256": "8687dd264834f72338c69beee3c44b7595799db873b4c07e9b38011d17b909b9"
+    },
+    {
+      "file": "web/frames/espresso-0167.webp",
+      "bytes": 25792,
+      "sha256": "d92f004b3d7c642930b72ce41769d9713c66e592291d705761dbf06262cced5a"
+    },
+    {
+      "file": "web/frames/espresso-0168.webp",
+      "bytes": 25826,
+      "sha256": "0909512fa03fcb7ac9747340921d13fe6372aed3f3afcb3db9f1f6e9ba4df687"
+    },
+    {
+      "file": "web/frames/espresso-0169.webp",
+      "bytes": 25946,
+      "sha256": "97d793cab9b999440a9e41df0db2d2d8eaed4435022fe55de2ea96822285b4e7"
+    },
+    {
+      "file": "web/frames/espresso-0170.webp",
+      "bytes": 25914,
+      "sha256": "bcc7460dbd66b4dd10ab82cb0002f7b5ed7250747ca4c0ec9df8b4b30fd08432"
+    },
+    {
+      "file": "web/frames/espresso-0171.webp",
+      "bytes": 25968,
+      "sha256": "d9820c99b204c7f6004de051cdf0adcc6a50b5d7924adbe5d4b9319f949101e2"
+    },
+    {
+      "file": "web/frames/espresso-0172.webp",
+      "bytes": 26008,
+      "sha256": "5722825f952ef0b239af1773fec8efdcbbfa91ee4025d8850867f6f334623cd7"
+    },
+    {
+      "file": "web/frames/espresso-0173.webp",
+      "bytes": 25912,
+      "sha256": "46bbb0958d42d6cbec208e457b2f2773f3b7e051da67a127e626bfc3d89e42a9"
+    },
+    {
+      "file": "web/frames/espresso-0174.webp",
+      "bytes": 25886,
+      "sha256": "d091ed531350e44043993926d41fd2ba8e10021b3e16b8a04d2c07fb8568de27"
+    },
+    {
+      "file": "web/frames/espresso-0175.webp",
+      "bytes": 25684,
+      "sha256": "d9acf22ebe9eb258b8e0a4065184d8ee476718e4ab992a4a6d45b5693c7998d6"
+    },
+    {
+      "file": "web/frames/espresso-0176.webp",
+      "bytes": 25726,
+      "sha256": "e44b6cb19119182012d683e8852733d95768abe5d5b59a619d043b7ad5268586"
+    },
+    {
+      "file": "web/frames/espresso-0177.webp",
+      "bytes": 25530,
+      "sha256": "9c76f825506e57637f69dd2e4fe5975ebdc667e4de9240149c84101a0de0641e"
+    },
+    {
+      "file": "web/frames/espresso-0178.webp",
+      "bytes": 25560,
+      "sha256": "d9b2226875ab8fc4a269f15ff173bd6d7baa5fe1409ee9e00d35ee720abebf33"
+    },
+    {
+      "file": "web/frames/espresso-0179.webp",
+      "bytes": 25508,
+      "sha256": "2fac8046f638cff7f0f71e8706d5a8245df90095d46ce8443ce8731c067ad315"
+    },
+    {
+      "file": "web/frames/espresso-0180.webp",
+      "bytes": 25442,
+      "sha256": "9ad9d00caabf1fb07a9db0057235535221f7de99e426028d88b532cb03f9b992"
+    },
+    {
+      "file": "web/frames/espresso-0181.webp",
+      "bytes": 25608,
+      "sha256": "1acd068118a09f87c0a84022dd8916674ad1471cf338ab5a6d0f1d244ccd1a9c"
+    },
+    {
+      "file": "web/frames/espresso-0182.webp",
+      "bytes": 25448,
+      "sha256": "ce648bd241f8c56428d6c8085f8930ec1b47d3a04a0f716a4359462570ad8065"
+    },
+    {
+      "file": "web/frames/espresso-0183.webp",
+      "bytes": 25488,
+      "sha256": "55b1bfd78eef23181b373b76fd243cfea54d6ea4092be30bea01a478dfe43bf8"
+    },
+    {
+      "file": "web/frames/espresso-0184.webp",
+      "bytes": 25366,
+      "sha256": "f26191bf20ffa621d98303423456e6f3c1e38ce55e58d339566690d49f3715d7"
+    },
+    {
+      "file": "web/frames/espresso-0185.webp",
+      "bytes": 25192,
+      "sha256": "6779c619e06eeb90a908061d700ba773fbe5c083b863e45dffff1b40074afb21"
+    },
+    {
+      "file": "web/frames/espresso-0186.webp",
+      "bytes": 25190,
+      "sha256": "f2206ecba3e3ced670b8b24e2fb447056394469ea44c8b65beb65fed486cfb24"
+    },
+    {
+      "file": "web/frames/espresso-0187.webp",
+      "bytes": 25350,
+      "sha256": "87fa6ab4a1618b657483313ab04885b1bae8f8b3830d36b8f554930772420403"
+    },
+    {
+      "file": "web/frames/espresso-0188.webp",
+      "bytes": 25252,
+      "sha256": "dc7db0a694858fbe166be24477123ecc3ca0b357b8940763cd7f49f7f842625e"
+    },
+    {
+      "file": "web/frames/espresso-0189.webp",
+      "bytes": 25818,
+      "sha256": "dd1cf328fd6e7defe5b508abdf262bf1538bf8849536cf9a813f8327e3a13393"
+    },
+    {
+      "file": "web/frames/espresso-0190.webp",
+      "bytes": 26802,
+      "sha256": "3b57422a6b4b76c436a7e161f92c0cb912e0b55018d9267ba95469fc7648a6b7"
+    },
+    {
+      "file": "web/frames/espresso-0191.webp",
+      "bytes": 29162,
+      "sha256": "ecf20ccfcabcc94161344a95b8bcd3f826ae472e964172663b8e20b931716f83"
+    },
+    {
+      "file": "web/frames/espresso-0192.webp",
+      "bytes": 29422,
+      "sha256": "75b7911632430eb2e822f0426f276ae72c1908dbcc999c3274b4b2077133879e"
+    },
+    {
+      "file": "web/frames/espresso-0193.webp",
+      "bytes": 29216,
+      "sha256": "2092f1adddee021bae8b03cbe59c3af4a135b2135b979b1d84075bbc6eb11b3f"
+    },
+    {
+      "file": "web/frames/espresso-0194.webp",
+      "bytes": 29118,
+      "sha256": "300c2c092c416bd5c4a9d2b1dc5b0df83603877cb63e409511a6775cf3affbf8"
+    },
+    {
+      "file": "web/frames/espresso-0195.webp",
+      "bytes": 27668,
+      "sha256": "eee55b5e8545404aec19ccd7001825e951523292bbf3cc1afb53f477aca99c40"
+    },
+    {
+      "file": "web/frames/espresso-0196.webp",
+      "bytes": 27436,
+      "sha256": "765ffb1f0018a098a9cf2235be3c37df66cd11556b9c97ce67654e5fefd72d8e"
+    },
+    {
+      "file": "web/frames/espresso-0197.webp",
+      "bytes": 27374,
+      "sha256": "ce4655ddd35b7e8eee9b730f89ef855dc9a5838fbad485ee1b8f8d3b40b54e08"
+    },
+    {
+      "file": "web/frames/espresso-0198.webp",
+      "bytes": 27402,
+      "sha256": "85418c470e7b5592fc5d3254d97c1d40a1cf8e0644af147b1bc7071819a72b09"
+    },
+    {
+      "file": "web/frames/espresso-0199.webp",
+      "bytes": 27304,
+      "sha256": "6dbf7eccb2ebb774abc6beddc9a05fc02dc1bd8919586c7398e7b9ec4987ea60"
+    },
+    {
+      "file": "web/frames/espresso-0200.webp",
+      "bytes": 27468,
+      "sha256": "48ab8b4c47a1fa808f0da9aaa0485825c486f8465faeefde968aa4c266c7f268"
+    },
+    {
+      "file": "web/frames/espresso-0201.webp",
+      "bytes": 27502,
+      "sha256": "ecddb5f5fc1ec13a95166fbb76b9710098dc3fccd231ea3aa1f64828de5de02f"
+    },
+    {
+      "file": "web/frames/espresso-0202.webp",
+      "bytes": 28298,
+      "sha256": "85708ffd052fddc8f79ed8825464fcb3ddd5835c14a545f655127fff16d46501"
+    },
+    {
+      "file": "web/frames/espresso-0203.webp",
+      "bytes": 29736,
+      "sha256": "80ec289131d09ac767e2d5955b18e3ec24f0ce268a4e1ea70a239227717b3df8"
+    },
+    {
+      "file": "web/frames/espresso-0204.webp",
+      "bytes": 30116,
+      "sha256": "ada600019683bd6050ca09be3de228241eed4eb1591513199e593e6de2fabddf"
+    },
+    {
+      "file": "web/frames/espresso-0205.webp",
+      "bytes": 29488,
+      "sha256": "15c968d295b7ff48dba32383234013a214120844dfafc3e0981d94b67afceb5b"
+    },
+    {
+      "file": "web/frames/espresso-0206.webp",
+      "bytes": 26416,
+      "sha256": "3cc9e83b01af4691e236bc802c2ae1d19048d26f5b06d9f40e7150abb3322e26"
+    },
+    {
+      "file": "web/frames/espresso-0207.webp",
+      "bytes": 27340,
+      "sha256": "038f0172345613a2dfbb856b9c94529ded30a733a6980ce440913075c0d6b350"
+    },
+    {
+      "file": "web/frames/espresso-0208.webp",
+      "bytes": 29618,
+      "sha256": "f17cf3edb0cd94bb5e21305b7b78e8fb982cbc9c8fed4be1721104e2e7ca0fa8"
+    },
+    {
+      "file": "web/frames/espresso-0209.webp",
+      "bytes": 30578,
+      "sha256": "85e9a5013eb8f7d323c665469693a5d0dc6f6e9a30402854270bf4341446a809"
+    },
+    {
+      "file": "web/frames/espresso-0210.webp",
+      "bytes": 30242,
+      "sha256": "2cc988db1402ac49e6a1e588223486839012ff59e89954fe2301eee1a8f247c3"
+    },
+    {
+      "file": "web/frames/espresso-0211.webp",
+      "bytes": 29230,
+      "sha256": "dcb4aa5c5f9758fed78dfcaabe9de9f6d59b9d76c74f2313e2ba0c10634a9e22"
+    },
+    {
+      "file": "web/frames/espresso-0212.webp",
+      "bytes": 28346,
+      "sha256": "2d204eb5f311e6975159c8af54e7a9263303485018558dcc777ad428109b8ff0"
+    },
+    {
+      "file": "web/frames/espresso-0213.webp",
+      "bytes": 29068,
+      "sha256": "58f076cc536478ca34fe0e6d0e8e53f149257e81d3ea92761efb561f9c0a8a40"
+    },
+    {
+      "file": "web/frames/espresso-0214.webp",
+      "bytes": 28036,
+      "sha256": "b33b175deaca3dbf136dc42084bde839a5479864e5ba3536fbf994841de3312a"
+    },
+    {
+      "file": "web/frames/espresso-0215.webp",
+      "bytes": 27540,
+      "sha256": "29256c0710909770b94e083638e922b8030d323e6d083d8e11eb1532ac550e9f"
+    },
+    {
+      "file": "web/frames/espresso-0216.webp",
+      "bytes": 27358,
+      "sha256": "1f6cdf00d2d68ca67dc9148c0218df7d41dc6aedac262578f4d10775297fce60"
+    },
+    {
+      "file": "web/frames/espresso-0217.webp",
+      "bytes": 27300,
+      "sha256": "b79f4ebf81ec4b930fab836fd8b2fe086c6b9b9df502a0aefde7d84ea23335db"
+    },
+    {
+      "file": "web/frames/espresso-0218.webp",
+      "bytes": 27240,
+      "sha256": "5bfdf0aa9c8c8bad7e02360bebf187909cd22ac6345f5e48aac92badb88e6d13"
+    },
+    {
+      "file": "web/frames/espresso-0219.webp",
+      "bytes": 27584,
+      "sha256": "24441f7248f7059c41f8bfda06c2bd704e66ef0d6ad41de5788d79782035748e"
+    },
+    {
+      "file": "web/frames/espresso-0220.webp",
+      "bytes": 28698,
+      "sha256": "f08c2641ee0f5be26fc9eb0f6df96cfb8aa1e32f3b6fb35c36b421ca11efd019"
+    },
+    {
+      "file": "web/frames/espresso-0221.webp",
+      "bytes": 28722,
+      "sha256": "ef4dab55d4d61bcf96218eb7c88af5d2b0628d5f2600409b5919c2f91ff2e4dc"
+    },
+    {
+      "file": "web/frames/espresso-0222.webp",
+      "bytes": 29552,
+      "sha256": "884ec865014b4c49ddb14c7d7b2c5d9508bc9edf1ca39c322735a63addd4b309"
+    },
+    {
+      "file": "web/frames/espresso-0223.webp",
+      "bytes": 29246,
+      "sha256": "46b2f81bda6d950d9ebba59ac31a524e1681775b9e557dc642e1926b437ac800"
+    },
+    {
+      "file": "web/frames/espresso-0224.webp",
+      "bytes": 26836,
+      "sha256": "abe616eea5cff962cb2e58fc8fe1b5c11209fb10d10329ab77b4bc34a8a4e556"
+    },
+    {
+      "file": "web/frames/espresso-0225.webp",
+      "bytes": 26220,
+      "sha256": "8479bf6c569b6759ca61aa6c0adb625e579ac067370e81bb0cb894aca00f8955"
+    },
+    {
+      "file": "web/frames/espresso-0226.webp",
+      "bytes": 26384,
+      "sha256": "a24831c6bb5483b9fb62d5266edccf1263481e90f6d7bc6ff1574ea2bf7b238b"
+    },
+    {
+      "file": "web/frames/espresso-0227.webp",
+      "bytes": 26384,
+      "sha256": "572c406819ac82eba7247d876d59527817d90b574f0c2e748c740b7aa48093a2"
+    },
+    {
+      "file": "web/frames/espresso-0228.webp",
+      "bytes": 26164,
+      "sha256": "2577758443fb0138cb0728f0bd2cdb950aff56edf8adb034f21248c2486dfa90"
+    },
+    {
+      "file": "web/frames/espresso-0229.webp",
+      "bytes": 26256,
+      "sha256": "bf78c3a5c3f0936e6146f3d005a08a0930a767b0eb8c1be91dcf627483ca02e8"
+    },
+    {
+      "file": "web/frames/espresso-0230.webp",
+      "bytes": 26356,
+      "sha256": "85807f61458f24d4767ebfa8af1d4d6132ff7a55a577352371b3cef54d9c61d3"
+    },
+    {
+      "file": "web/frames/espresso-0231.webp",
+      "bytes": 26282,
+      "sha256": "5451edc713bf2e6d5f02d05fc490187983eac78c8e9f8f68e3fce8492d17594d"
+    },
+    {
+      "file": "web/frames/espresso-0232.webp",
+      "bytes": 26420,
+      "sha256": "e340b53d5cecde5bc52d9ad5f4aaf1b73946920861f30f8cd9d46fbffe098c5c"
+    },
+    {
+      "file": "web/frames/espresso-0233.webp",
+      "bytes": 26266,
+      "sha256": "962be9e0e0d16bc08d53f60ff97d6dae1a07f9f01dd46ed7727705bce16a6c33"
+    },
+    {
+      "file": "web/frames/espresso-0234.webp",
+      "bytes": 26078,
+      "sha256": "355ce3c55de6a95c491409099602f4cce24a69a8fb2fd7f1adfd36b8a84b884f"
+    },
+    {
+      "file": "web/frames/espresso-0235.webp",
+      "bytes": 26028,
+      "sha256": "27c12a16c73703b3568f9ab006455c7c252e31c47cefe822c957a0c1614e383a"
+    },
+    {
+      "file": "web/frames/espresso-0236.webp",
+      "bytes": 26108,
+      "sha256": "1850fe6a5e752c44f8c327e2a1872ea6a858340a974e53e46cad4ead07098dc7"
+    },
+    {
+      "file": "web/frames/espresso-0237.webp",
+      "bytes": 26038,
+      "sha256": "aec25e2060ed8bf5c4c702d7b93c72c4803578acc505451e19128e9c79ff0308"
+    },
+    {
+      "file": "web/frames/espresso-0238.webp",
+      "bytes": 26030,
+      "sha256": "8d87ce360b92903dc29ac65c7b655e113bf73aa9e2e7d3c3e3950b1fc3279790"
+    },
+    {
+      "file": "web/frames/espresso-0239.webp",
+      "bytes": 26080,
+      "sha256": "90f6d0aecd214756a8b30d689989a442f804be86e790a576a84bb78da88c36fa"
+    },
+    {
+      "file": "web/frames/espresso-0240.webp",
+      "bytes": 26096,
+      "sha256": "8d65bf90fbb602c7599f47e95f2910aad776a1c252a7c1a64c16a153bb950318"
+    },
+    {
+      "file": "web/frames/espresso-0241.webp",
+      "bytes": 26036,
+      "sha256": "4ccea3dbbb4fc4670404649aee2542f990c6274877fc46a6dff5d20f69cc7914"
+    },
+    {
+      "file": "web/frames/espresso-0242.webp",
+      "bytes": 26062,
+      "sha256": "2f1c2be73bebdf6569082973ef8d8c4c053657bf4df4b5b48f2dccfbc2cc6637"
+    },
+    {
+      "file": "web/frames/espresso-0243.webp",
+      "bytes": 26040,
+      "sha256": "aa4d5528473eb283e9af33882225f4f481b938b77df42c037dc8f6a018228552"
+    },
+    {
+      "file": "web/frames/espresso-0244.webp",
+      "bytes": 26026,
+      "sha256": "8262c435b2be38db0da09d35d70a9b5b8f0c872ea5abc9a32b9bcc521646faee"
+    },
+    {
+      "file": "web/frames/espresso-0245.webp",
+      "bytes": 26316,
+      "sha256": "956381c87854467283fdfdc85f246967b4886c9ac93eead28ad9319764c3e0da"
+    },
+    {
+      "file": "web/frames/espresso-0246.webp",
+      "bytes": 26336,
+      "sha256": "0b1906e231f5130116cd58b22745c25aa6acc5391a3b872fd9d265483796c09e"
+    },
+    {
+      "file": "web/frames/espresso-0247.webp",
+      "bytes": 26104,
+      "sha256": "95fc5a86a0a8bad27e99a0d0b9145765c37ce1a5c022ad8d0906a75695c30012"
+    },
+    {
+      "file": "web/frames/espresso-0248.webp",
+      "bytes": 26808,
+      "sha256": "6bac0ca90a1c680b495463e8329189f53b35e31f69adda01e0f56491466fdae9"
+    },
+    {
+      "file": "web/frames/espresso-0249.webp",
+      "bytes": 28038,
+      "sha256": "17784c19d2a1cb18b686e93f4c8d856e0d6132e81b232b8237970b8bddeadfb9"
+    },
+    {
+      "file": "web/frames/espresso-0250.webp",
+      "bytes": 28516,
+      "sha256": "39acf8421fa9b081b98ec735a240183831696f3518560161a23923d9572730f9"
+    },
+    {
+      "file": "web/frames/espresso-0251.webp",
+      "bytes": 27926,
+      "sha256": "ea731a8c02ad1d22a98f10e2af5a2e4669568312e1c2dc4465e5fb8d550a38f7"
+    },
+    {
+      "file": "web/frames/espresso-0252.webp",
+      "bytes": 27426,
+      "sha256": "b8e1b8adcacd0ece3f2dadf5d1517e93e9c8831a037de9a0a0ed81614e3cb588"
+    },
+    {
+      "file": "web/frames/espresso-0253.webp",
+      "bytes": 27272,
+      "sha256": "2a266bc322a1802df843cca7d467c2c8d0355e36bddd742273bb18ed93a32af2"
+    },
+    {
+      "file": "web/frames/espresso-0254.webp",
+      "bytes": 25936,
+      "sha256": "6c43fe6c9f9af0c44641b089befdc5cd9852550be7bd21ad57a5e522222113b7"
+    },
+    {
+      "file": "web/frames/espresso-0255.webp",
+      "bytes": 25504,
+      "sha256": "dddfc13e57bb3f2ac140be1f31604f40a872c5fa40fe5e4b46028e5e1086f9c7"
+    },
+    {
+      "file": "web/frames/espresso-0256.webp",
+      "bytes": 25328,
+      "sha256": "68d6e5dcfeaa0d1255735efaea253027317a597a1f94ec249fca6c0dd0a97a87"
+    },
+    {
+      "file": "web/frames/espresso-0257.webp",
+      "bytes": 25546,
+      "sha256": "673644582be19fc6a90b3cdaa8b27c68a8b7604173225dd59ddbb56bfaf92db5"
+    },
+    {
+      "file": "web/frames/espresso-0258.webp",
+      "bytes": 25380,
+      "sha256": "02b8e616caf0a3e1cb4f7eee97100e1a15e47c19e0c282d2859a083e49e649b5"
+    },
+    {
+      "file": "web/frames/espresso-0259.webp",
+      "bytes": 25474,
+      "sha256": "57934ff81dbfb9131006ecf8278f55247863e56549b81d64b82f0a7e5da53e5f"
+    },
+    {
+      "file": "web/frames/espresso-0260.webp",
+      "bytes": 25382,
+      "sha256": "9b33c70da1a496c3e9134027966f59de878a966b1c02dc9c2fe0f24b32874a2b"
+    },
+    {
+      "file": "web/frames/espresso-0261.webp",
+      "bytes": 25540,
+      "sha256": "6fe0c08a67a0d005d298acbb7667b6ebcc910e7297799367cde5d05b79a365b2"
+    },
+    {
+      "file": "web/frames/espresso-0262.webp",
+      "bytes": 25408,
+      "sha256": "f43840f906cc07439158b2e4c151f533cd4b9cdd39d82ba507c7eb49718ccaa5"
+    },
+    {
+      "file": "web/frames/espresso-0263.webp",
+      "bytes": 25490,
+      "sha256": "a4891a504630c54bab6475eb9e017796cde5594af58de7adf2747b4a671fa789"
+    },
+    {
+      "file": "web/frames/espresso-0264.webp",
+      "bytes": 26314,
+      "sha256": "334f4a443fd4edb08e53fd86136a10b1415ddf01111567b3e2f26ec88f5066ac"
+    },
+    {
+      "file": "web/frames/espresso-0265.webp",
+      "bytes": 27500,
+      "sha256": "7bc5cd97dca223825ac29a7b5145150af3fe4f03270be0b8229fbe36d75e8c19"
+    },
+    {
+      "file": "web/frames/espresso-0266.webp",
+      "bytes": 27440,
+      "sha256": "da611c3947e73dd00ac5350b0ff1e2028da0ee09e7fc37500feb7d0f6d92c1e5"
+    },
+    {
+      "file": "web/frames/espresso-0267.webp",
+      "bytes": 27474,
+      "sha256": "a12d405d4a99b8e9f279e1cc3a8c73c8698b410421450eb02d66f3558143a089"
+    },
+    {
+      "file": "web/frames/espresso-0268.webp",
+      "bytes": 28090,
+      "sha256": "b0f5199488840f2965b0468cb8a22ddc330cb4e09377d30805291b3549e84800"
+    },
+    {
+      "file": "web/frames/espresso-0269.webp",
+      "bytes": 28584,
+      "sha256": "850e5f38adedb89a2937ac8a85d4d9ec617965605e5d2688f5262a1be008f372"
+    },
+    {
+      "file": "web/frames/espresso-0270.webp",
+      "bytes": 28576,
+      "sha256": "75dc2035f6f06b8a8600a36f485592e45d6dc0b5c7cea8a288ab23e2ab074888"
+    },
+    {
+      "file": "web/frames/espresso-0271.webp",
+      "bytes": 28812,
+      "sha256": "dd3ae8ef1ffa0e37f659261575070d77b7c23f4a1f286735df2c3f6c26944b11"
+    },
+    {
+      "file": "web/frames/espresso-0272.webp",
+      "bytes": 28978,
+      "sha256": "d0aa32923b70121e8c1a9c43e7d9f2e80c01ef4032f1b61c0e8819a589245331"
+    },
+    {
+      "file": "web/frames/espresso-0273.webp",
+      "bytes": 29014,
+      "sha256": "71743daa0bf217af2c0dee46d49885659e0a366d473da7d6e203379446560452"
+    },
+    {
+      "file": "web/frames/espresso-0274.webp",
+      "bytes": 29016,
+      "sha256": "ec2a4d9e2790fb4c0fcae58a5bef99bf5be4f2b88ea05f07c20b21b0d70ca594"
+    },
+    {
+      "file": "web/frames/espresso-0275.webp",
+      "bytes": 28908,
+      "sha256": "e63bba475a136318b0915036f777a91939c0b40c1a1121d37dbcbfe0353f4be3"
+    },
+    {
+      "file": "web/frames/espresso-0276.webp",
+      "bytes": 28866,
+      "sha256": "c6d99d96edcbc73f7909930a90bb5b69fe1e573ed90e0f62280aafeb94f13712"
+    },
+    {
+      "file": "web/frames/espresso-0277.webp",
+      "bytes": 28968,
+      "sha256": "ea74e37115d12e80687b96131626c1673656a7dbb9caabfd9ec4f8b16c09e8c5"
+    },
+    {
+      "file": "web/frames/espresso-0278.webp",
+      "bytes": 28712,
+      "sha256": "4dfa70d412a58ef9a1f37136a95467ff39b5bfa44d2914fda99bfcadcf6d15c2"
+    },
+    {
+      "file": "web/frames/espresso-0279.webp",
+      "bytes": 28500,
+      "sha256": "6da699f012c7c7974eeb4373874bf79c4093eee074f0daed0c479e8ce2c9e693"
+    },
+    {
+      "file": "web/frames/espresso-0280.webp",
+      "bytes": 29446,
+      "sha256": "fe89abaa283b44644bfe6ca11864ec6ca3f2514b438e0d2f12a918232af614fa"
+    },
+    {
+      "file": "web/frames/espresso-0281.webp",
+      "bytes": 28874,
+      "sha256": "3e596487dd76ce037fdd39412b2c9b8837bbc6ff7ee5d3233f55df1777ad159f"
+    },
+    {
+      "file": "web/frames/espresso-0282.webp",
+      "bytes": 27958,
+      "sha256": "270946fcdc96850dba8a068126c2d9b1aecbc2a0b67ba5841e38e78b6fe3f9a1"
+    },
+    {
+      "file": "web/frames/espresso-0283.webp",
+      "bytes": 31610,
+      "sha256": "fb3288d1c3836aca989ff492100352ba4e2e692c9601dcb135efddfd9ecbe8dc"
+    },
+    {
+      "file": "web/frames/espresso-0284.webp",
+      "bytes": 34320,
+      "sha256": "8820722315d75708130b009adc691af220e26160b07dc5840fe2b19401687628"
+    },
+    {
+      "file": "web/frames/espresso-0285.webp",
+      "bytes": 36268,
+      "sha256": "932a09bc6fc44e6ae232270b0a99f1437b62f3d39e491ec21e10e93e25b5d3fb"
+    },
+    {
+      "file": "web/frames/espresso-0286.webp",
+      "bytes": 37692,
+      "sha256": "d1fc463859df0e6bbd0222110eb343f44f790b5f232157ae34e740a64509a4d2"
+    },
+    {
+      "file": "web/frames/espresso-0287.webp",
+      "bytes": 36518,
+      "sha256": "ebc1fef581de195faeb7923e2ff4c1c7240b77093208ba67ed231d089e87c0a4"
+    },
+    {
+      "file": "web/frames/espresso-0288.webp",
+      "bytes": 34354,
+      "sha256": "3e5e0bcc51d57951293f6dec21a0d3c15546c473bcd0dbd1de197f6f0289b71a"
+    },
+    {
+      "file": "web/frames/espresso-0289.webp",
+      "bytes": 33064,
+      "sha256": "3af40c019c68f73d3041c60c1b1bf8b8855d2e62378f7718212426743a2cdea4"
+    },
+    {
+      "file": "web/frames/espresso-0290.webp",
+      "bytes": 32536,
+      "sha256": "c20b7e99cb069b7bdaaea1ec881b4b75238efa5c66162ab6696bd123965cadd3"
+    },
+    {
+      "file": "web/frames/espresso-0291.webp",
+      "bytes": 31652,
+      "sha256": "bb9c8035d21f1c52928553d6aed9e2fbf06264ad08f0606d5b8469ab98f838f2"
+    },
+    {
+      "file": "web/frames/espresso-0292.webp",
+      "bytes": 32732,
+      "sha256": "c72a539f0a8cb496d8b4cfec3dde35ae98f6b445aa6d586a0d9a9ec8f7135c0d"
+    },
+    {
+      "file": "web/frames/espresso-0293.webp",
+      "bytes": 32228,
+      "sha256": "92380488c06ff9f5ae966f7ba7c3a222d4117ecc7ff67442abdad0a27879047b"
+    },
+    {
+      "file": "web/frames/espresso-0294.webp",
+      "bytes": 33928,
+      "sha256": "9bdfbac6ba628187c82721adfcb74a9b45bbcdc532aa00a1a4a9ca94ef41fc2c"
+    },
+    {
+      "file": "web/frames/espresso-0295.webp",
+      "bytes": 34786,
+      "sha256": "703d3ad424876690fee733913e8c3b8be3022f4e066ac245fd8f298bc9bd6b01"
+    },
+    {
+      "file": "web/frames/espresso-0296.webp",
+      "bytes": 36018,
+      "sha256": "9231fd58963b5d4b36a045bbc5d5a843127271942d442f5a5fb9dcc34ee05ad9"
+    },
+    {
+      "file": "web/frames/espresso-0297.webp",
+      "bytes": 36510,
+      "sha256": "7680f2a060ef9accbe454afbdcb82fbfe2a7e85be406e1ab1136217b27214897"
+    },
+    {
+      "file": "web/frames/espresso-0298.webp",
+      "bytes": 36774,
+      "sha256": "308f4df2de63636fdcd3e783532e85ebba153fb57139ffb8b2679c50d0f53689"
+    },
+    {
+      "file": "web/frames/espresso-0299.webp",
+      "bytes": 38112,
+      "sha256": "0ea1db7987b54afaac6c11072015093b10d4422304b9f47d0a72b6ce446a7f52"
+    },
+    {
+      "file": "web/frames/espresso-0300.webp",
+      "bytes": 39324,
+      "sha256": "9291127e996516a7a43c009c52a8cf6d888d6e26418c0bcddfe46aa682d8c427"
+    },
+    {
+      "file": "web/frames/espresso-0301.webp",
+      "bytes": 40186,
+      "sha256": "3771232c5a42db9600fb3e77c12d0b9f847319352703f79ffc116987ae87435b"
+    },
+    {
+      "file": "web/frames/espresso-0302.webp",
+      "bytes": 41558,
+      "sha256": "1e0306e2aeec76b59bbad6bf88bb32138dcb93a4032728ba63e650f2e69332a0"
+    },
+    {
+      "file": "web/frames/espresso-0303.webp",
+      "bytes": 42774,
+      "sha256": "e0f6dc5dfb15aed53e6bdd645fb2960bd73a49e0a5cf63c996caff0a0b60026d"
+    },
+    {
+      "file": "web/frames/espresso-0304.webp",
+      "bytes": 43686,
+      "sha256": "7d8f3e8fd9ab5b9a3f221382f9a8a7a97cf05a6bcb5a1b6b59d017ee0fac74f7"
+    },
+    {
+      "file": "web/frames/espresso-0305.webp",
+      "bytes": 44420,
+      "sha256": "e84e5bc8876bb49cc2bae0afb2bc79d0ac1e87fcf77d3939544924093bd7542c"
+    },
+    {
+      "file": "web/frames/espresso-0306.webp",
+      "bytes": 44530,
+      "sha256": "4f268dd235577a42500f28b9c296fa790a2fbf2a31d98939d137f62ea2d3d380"
+    },
+    {
+      "file": "web/frames/espresso-0307.webp",
+      "bytes": 45014,
+      "sha256": "af9f720bbedcf2368511690ffb65bbaff5700f81a90c6c2e1496d983e0c92429"
+    },
+    {
+      "file": "web/frames/espresso-0308.webp",
+      "bytes": 43486,
+      "sha256": "d4b5f4f843a146f1e0658480992fd3049b65fac23e7c42b603f9859494d53c2f"
+    },
+    {
+      "file": "web/frames/espresso-0309.webp",
+      "bytes": 43538,
+      "sha256": "26306e64544d174b8cb864401cb4f15b63ca60eeb27d35c7fececc26af8cd034"
+    },
+    {
+      "file": "web/frames/espresso-0310.webp",
+      "bytes": 43020,
+      "sha256": "8e3471931153da8d3fc8a0773eec1431a55578b897a2f691aa846c891cb5dd15"
+    },
+    {
+      "file": "web/frames/espresso-0311.webp",
+      "bytes": 42656,
+      "sha256": "309f4391efa698cca3cbaec32cbe374981431803742f90d24748e08c7e01aabc"
+    },
+    {
+      "file": "web/frames/espresso-0312.webp",
+      "bytes": 42270,
+      "sha256": "60a82180c71050b1dc4759d32946e3465cddaa7337843953dadc2c3994b0ca93"
+    },
+    {
+      "file": "web/frames/espresso-0313.webp",
+      "bytes": 41724,
+      "sha256": "db8b70bd01fbb56ec2fa6a1693b4b700c664fd7747701bd5704eb0a8c62d9436"
+    },
+    {
+      "file": "web/frames/espresso-0314.webp",
+      "bytes": 41002,
+      "sha256": "bec8df2db5a0791190149a41d1cc1c8b041ca4b54f030a13e7cdfb29c6421a0d"
+    },
+    {
+      "file": "web/frames/espresso-0315.webp",
+      "bytes": 39640,
+      "sha256": "925a8a1ebef11ddead008aef1677de53cd8337657f6e18289e11e7fd51ce7bf5"
+    },
+    {
+      "file": "web/frames/espresso-0316.webp",
+      "bytes": 39340,
+      "sha256": "fb20d474269333ac1627ae1f3aa22830942395eb6bc81abf0395430c2ce3ffa6"
+    },
+    {
+      "file": "web/frames/espresso-0317.webp",
+      "bytes": 39650,
+      "sha256": "f5ff42fa5463656f152de74a89fc4e0cc131ed2d1ea01cea070f8c8e2734c9ff"
+    },
+    {
+      "file": "web/frames/espresso-0318.webp",
+      "bytes": 39244,
+      "sha256": "537230d7c0bc55b8d50a9dfac0e046411cd2bf8063190a72f59452c8e2e0b42f"
+    },
+    {
+      "file": "web/frames/espresso-0319.webp",
+      "bytes": 39316,
+      "sha256": "1ab4fac0aacfb01b2c6d34249774ba15fcb89591748147ee698a3a71c4aa7590"
+    },
+    {
+      "file": "web/frames/espresso-0320.webp",
+      "bytes": 38850,
+      "sha256": "c0fa61f6ca6583fc212d853d06f5de35ec525acc06609dd0f4f2a2a2a044933d"
+    },
+    {
+      "file": "web/frames/espresso-0321.webp",
+      "bytes": 39694,
+      "sha256": "678592d2ebee52c5f94681fb1ef1d2e858c15d31f7c0b28cb6eb3e17c7c0d0e9"
+    },
+    {
+      "file": "web/frames/espresso-0322.webp",
+      "bytes": 38742,
+      "sha256": "89b0fe31c42ab546991db44b4f48abe7f6988093e9ae5e342a0e74f31bfa9ef1"
+    },
+    {
+      "file": "web/frames/espresso-0323.webp",
+      "bytes": 38306,
+      "sha256": "3dd3f8db405738d16901c9cb5edb49b0230d34ceb9318274b5fb6e294c65e862"
+    },
+    {
+      "file": "web/frames/espresso-0324.webp",
+      "bytes": 39648,
+      "sha256": "0312249e911a3a4dd7df02bb874711f3fcc6f49d5db82e454bac1a8c8b5cb51f"
+    },
+    {
+      "file": "web/frames/espresso-0325.webp",
+      "bytes": 40780,
+      "sha256": "94f148625e8c786f767063b49c2657f2ac95c825cd3e690ffc28226ee054bce7"
+    },
+    {
+      "file": "web/frames/espresso-0326.webp",
+      "bytes": 41042,
+      "sha256": "8156be8ec73612f163f8700795f4729f23f260094af6f3eb3c39588f326ab8d4"
+    },
+    {
+      "file": "web/frames/espresso-0327.webp",
+      "bytes": 41026,
+      "sha256": "91d25a144eca1798586b6ad91cd88fa6f4d1e4bbbba451b054207f03d4b080bb"
+    },
+    {
+      "file": "web/frames/espresso-0328.webp",
+      "bytes": 40652,
+      "sha256": "1e47f9adc93137ff6bb83f9283adf8c18aeb1c5cacf5fd340912a77f48a889cd"
+    },
+    {
+      "file": "web/frames/espresso-0329.webp",
+      "bytes": 40566,
+      "sha256": "19196697d8ffe0fb22a5f69e53e625e8d1ca56825f861700430a28999b3d0f80"
+    },
+    {
+      "file": "web/frames/espresso-0330.webp",
+      "bytes": 41162,
+      "sha256": "4fb873701f0bf033f060cc66e05c632d6c68d446ffca67c5218a8d80ff354b8f"
+    },
+    {
+      "file": "web/frames/espresso-0331.webp",
+      "bytes": 41150,
+      "sha256": "04c7c818be62f1de355a53daf0b737d9147da601cdeac7fe9e1613fd4b2a6686"
+    },
+    {
+      "file": "web/frames/espresso-0332.webp",
+      "bytes": 41140,
+      "sha256": "3e55f01f0769fb39861eb6ce1ddf90343caa6eb5fad61b6b8eceb79e235332a1"
+    },
+    {
+      "file": "web/frames/espresso-0333.webp",
+      "bytes": 41046,
+      "sha256": "c1f2fac212045a4d55cecef6e588459f3aa36d0cfbaf7b37515aaec7c873e1aa"
+    },
+    {
+      "file": "web/frames/espresso-0334.webp",
+      "bytes": 41014,
+      "sha256": "7d6b08b541e1453a483b665baff1387e0316f7febdda26a02a1f72d21a569705"
+    },
+    {
+      "file": "web/frames/espresso-0335.webp",
+      "bytes": 41018,
+      "sha256": "d3479cc7722ee9b1617b7cc2ee22bddc2b53fe334b5c31495822ec2d8611b987"
+    },
+    {
+      "file": "web/frames/espresso-0336.webp",
+      "bytes": 41104,
+      "sha256": "789146fc9aab01922638493635bb6563e94282b9365833efa3144e52c5d8ec7a"
+    },
+    {
+      "file": "web/frames/espresso-0337.webp",
+      "bytes": 40968,
+      "sha256": "01340044bffedcb16cea345cebea4db69dec7f96eedccc7425ec4f13e4a56f6f"
+    },
+    {
+      "file": "web/frames/espresso-0338.webp",
+      "bytes": 41066,
+      "sha256": "5dd334d833350ff3e4bf0f0a777c76c66c4bb233a93ce4959f89f4c90f93057d"
+    },
+    {
+      "file": "web/frames/espresso-0339.webp",
+      "bytes": 41006,
+      "sha256": "57aeb8f4956db88014814c62d6331307ecac41930092245964c2065cefbad230"
+    },
+    {
+      "file": "web/frames/espresso-0340.webp",
+      "bytes": 40996,
+      "sha256": "b4adbd472bec1dc818ceeb0e60064568f225de6ccd2279ffba6ead611ec8d402"
+    },
+    {
+      "file": "web/frames/espresso-0341.webp",
+      "bytes": 41094,
+      "sha256": "f37baee5d290fadf6e193caaaa6d10cb08ee7c6d99651a66ed483e8aa6bea292"
+    },
+    {
+      "file": "web/frames/espresso-0342.webp",
+      "bytes": 41050,
+      "sha256": "cd071b8b46dfdd3e54f0a28a90f03ea70e5a842166a5625e10fffcee60786d69"
+    },
+    {
+      "file": "web/frames/espresso-0343.webp",
+      "bytes": 40956,
+      "sha256": "bcc2b7382c0beebde9f548f7add04cef6c9b68728be0a4f0b32f0dcf645cec8b"
+    },
+    {
+      "file": "web/frames/espresso-0344.webp",
+      "bytes": 40978,
+      "sha256": "3e6f2cf4b2dfecafc74c6f29eca40205738d865a3550a7345bd92e29bc242652"
+    },
+    {
+      "file": "web/frames/espresso-0345.webp",
+      "bytes": 40992,
+      "sha256": "528869d86da3565483c58c65b70952e577046cc7004854561818dfe26b24e2d5"
+    },
+    {
+      "file": "web/frames/espresso-0346.webp",
+      "bytes": 41050,
+      "sha256": "9857b8b5727f00c1c3a9d9fad35e0ea8e4898df398cbc1b7dca590dfe1d6f386"
+    },
+    {
+      "file": "web/frames/espresso-0347.webp",
+      "bytes": 41062,
+      "sha256": "6a09ffe1157169ae74a6e30c9d9baed2e49546da261125261de0a79af676dfb7"
+    },
+    {
+      "file": "web/frames/espresso-0348.webp",
+      "bytes": 41094,
+      "sha256": "7116dc6c0a40a001d3b1851032f0fec4ac5ed48043ba46fdf67106c913735183"
+    },
+    {
+      "file": "web/frames/espresso-0349.webp",
+      "bytes": 41148,
+      "sha256": "1c949531a8e80957f1456206775759493f7504eb79cb22212ce8b54737607ad1"
+    },
+    {
+      "file": "web/frames/espresso-0350.webp",
+      "bytes": 41086,
+      "sha256": "c87e762b883d85e386e082148a3729e9bd92a634ab45127f244802a5a41079bb"
+    },
+    {
+      "file": "web/frames/espresso-0351.webp",
+      "bytes": 41064,
+      "sha256": "334e41a0f30c6d6aba1e0469d96a278a1baa772fad597c3e1baacc12bffdd7b4"
+    },
+    {
+      "file": "web/frames/espresso-0352.webp",
+      "bytes": 41036,
+      "sha256": "d6d5d712ce3d994c7e2aec74b4be1d3808a39463b13b086902241d78c51318d8"
+    },
+    {
+      "file": "web/frames/espresso-0353.webp",
+      "bytes": 41118,
+      "sha256": "597c5fda73a513be446462703a18219e15cf3219815347eef9dd2be15fe64cc6"
+    },
+    {
+      "file": "web/frames/espresso-0354.webp",
+      "bytes": 41122,
+      "sha256": "86676ceb381919548aefe910096d1097af9ed9320f3028ac0ac046e6bfc69b7a"
+    },
+    {
+      "file": "web/frames/espresso-0355.webp",
+      "bytes": 40986,
+      "sha256": "ffc01b523222766fd6f0d28ab19578fab9811586429c0bbb7530761ae42ec832"
+    },
+    {
+      "file": "web/frames/espresso-0356.webp",
+      "bytes": 41056,
+      "sha256": "5b73a70177f853eea4843d125d4068e000126fec1cf74b8eb6a8b6ceae1778f4"
+    },
+    {
+      "file": "web/frames/espresso-0357.webp",
+      "bytes": 41092,
+      "sha256": "27cb049e4bde3cef80e14ea028f0d8f0be4f04e69a2122bf7fa87c5014a7f630"
+    },
+    {
+      "file": "web/frames/espresso-0358.webp",
+      "bytes": 41042,
+      "sha256": "25b5f659a2f052de00d23ec876fa465384361b85029f4c6820399537966a78f7"
+    },
+    {
+      "file": "web/frames/espresso-0359.webp",
+      "bytes": 41128,
+      "sha256": "3215996c06d87c17e0cd0ab09f0f93162d9737283c5870511d011146c6b7c51a"
+    },
+    {
+      "file": "web/frames/espresso-0360.webp",
+      "bytes": 41040,
+      "sha256": "f3d687fdcd1a914974b1e478e0c31180b1bbad7a0bc3b90450ec6c3d5c20da67"
+    },
+    {
+      "file": "web/frames/espresso-0361.webp",
+      "bytes": 41184,
+      "sha256": "3c8160a8f04fc3806280813b4a194deb6dbc4e11f987be0ae46c5fc2076bf94e"
+    },
+    {
+      "file": "web/frames/espresso-0362.webp",
+      "bytes": 41140,
+      "sha256": "41d09f8282ad59b942f907b0a389bb9a8d33aa9b25e1d500392c03545ee71979"
+    },
+    {
+      "file": "web/frames/espresso-0363.webp",
+      "bytes": 41338,
+      "sha256": "86b0952d5a5a9873f0499ef63c33924bdf14e0535d653b1564ca10fbe2daaf96"
+    },
+    {
+      "file": "web/frames/espresso-0364.webp",
+      "bytes": 41364,
+      "sha256": "a87acfaf85da6c5b1e9c9a910f0156927418b129c23c0066022f30bcdcbd075a"
+    },
+    {
+      "file": "web/frames/espresso-0365.webp",
+      "bytes": 41348,
+      "sha256": "e466caf4783e10488f38c78c56c8866c2028db58b63e2069f49a74531009f2bf"
+    },
+    {
+      "file": "web/frames/espresso-0366.webp",
+      "bytes": 41238,
+      "sha256": "343a5697e2ebe238bab18fbc7b26de12d4cc6fb7fb6d960a5b5e08b2e6276b53"
+    },
+    {
+      "file": "web/frames/espresso-0367.webp",
+      "bytes": 41272,
+      "sha256": "31054a34f7855d0df375d6295de70177ad7b63755e402557dd946bea51ee2b23"
+    },
+    {
+      "file": "web/frames/espresso-0368.webp",
+      "bytes": 40926,
+      "sha256": "8e5a41b18222243a8ea2ca1f35376232195bd05cc330bd4362442f46ffd98b7f"
+    },
+    {
+      "file": "web/frames/espresso-0369.webp",
+      "bytes": 41060,
+      "sha256": "20a3c041268a765dc49cb8fb18f0951895b562c53238fdef6315e67dc84f7557"
+    },
+    {
+      "file": "web/frames/espresso-0370.webp",
+      "bytes": 41062,
+      "sha256": "68c706db55d167a140dbacf7a7cad30b3bee84c8370049396341bb087d17c387"
+    },
+    {
+      "file": "web/frames/espresso-0371.webp",
+      "bytes": 41242,
+      "sha256": "55ecc47bc2b2c9e3d4807e6a64c817361a63a2fa079c9ea5bc5ac3c12490e09e"
+    },
+    {
+      "file": "web/frames/espresso-0372.webp",
+      "bytes": 41384,
+      "sha256": "5c283d8da2a0f612f40e232e2d8b6acee8e1dc8e8263b893029951d228e876b1"
+    },
+    {
+      "file": "web/frames/espresso-0373.webp",
+      "bytes": 41212,
+      "sha256": "2ec0503df81a9522e2800d7a903ff9646d8d9cc903bad8959f34047700f691bd"
+    },
+    {
+      "file": "web/frames/espresso-0374.webp",
+      "bytes": 41158,
+      "sha256": "b4f159051c1ba32464e04c3e86b53a7d119321c432b9057ec213347da83ff8ca"
+    },
+    {
+      "file": "web/frames/espresso-0375.webp",
+      "bytes": 41304,
+      "sha256": "46210ab75e474b26f778af82e42aa173bb68d9fe42c125d6833c44381cbe8612"
+    },
+    {
+      "file": "web/frames/espresso-0376.webp",
+      "bytes": 41306,
+      "sha256": "029e8c7e0b2cfd254223a1eacb81b020899a3b373a4878da68266bdd2e89ee20"
+    },
+    {
+      "file": "web/frames/espresso-0377.webp",
+      "bytes": 41290,
+      "sha256": "38558a796013c0d381e55c5a0e15cbe3a5a42334ce3b1305656dacc317121589"
+    },
+    {
+      "file": "web/frames/espresso-0378.webp",
+      "bytes": 41232,
+      "sha256": "8759c2e9b4c4e84e5429fb2b544bce8a9095e73873898bce690c063eff701b1b"
+    },
+    {
+      "file": "web/frames/espresso-0379.webp",
+      "bytes": 41460,
+      "sha256": "65e0748c53384b2e0288792068f4e32470e3fe9e05f462fc480bd32e16f3b836"
+    },
+    {
+      "file": "web/frames/espresso-0380.webp",
+      "bytes": 41460,
+      "sha256": "c4987a8ad9df82dc15a867f83b1279904e5254c795789f44067312d656344108"
+    },
+    {
+      "file": "web/frames/espresso-0381.webp",
+      "bytes": 41516,
+      "sha256": "b4d97d8604408d41f0fff26d80d20e89536d445952d27ee41c140e27cc81f888"
+    },
+    {
+      "file": "web/frames/espresso-0382.webp",
+      "bytes": 41272,
+      "sha256": "1ddfd5bf03b70f94c3a085da034d787e92ac7cf8acded1174aab2732b7cfedd6"
+    },
+    {
+      "file": "web/frames/espresso-0383.webp",
+      "bytes": 41172,
+      "sha256": "0b16d2ce3a39c8ab3d0c2a132a4301efb40586c661af46605ac5db3e6e173230"
+    },
+    {
+      "file": "web/frames/espresso-0384.webp",
+      "bytes": 41484,
+      "sha256": "20f1c9ee1b075e856817eb494d4e45fa36d4f489c7b9037bf9827ec328610392"
+    },
+    {
+      "file": "web/frames/espresso-0385.webp",
+      "bytes": 41510,
+      "sha256": "91eb4fa96b473988701c12a0866d7856c91155f9b93431837cd35acdb4dd7fe4"
+    },
+    {
+      "file": "web/frames/espresso-0386.webp",
+      "bytes": 41080,
+      "sha256": "f08a741780a7ea18b25ea446af1447fb9c161f10421e0b458228eb5e31966dcb"
+    },
+    {
+      "file": "web/frames/espresso-0387.webp",
+      "bytes": 41160,
+      "sha256": "2dc9e40045863e0ace5e461f9208034e0c29e08323379198c8a758bc465b5622"
+    },
+    {
+      "file": "web/frames/espresso-0388.webp",
+      "bytes": 40976,
+      "sha256": "4129825d08cc70693c88d2c9dec4f8722347aaab5f06b62369bf5b25d37ca72b"
+    },
+    {
+      "file": "web/frames/espresso-0389.webp",
+      "bytes": 41248,
+      "sha256": "f7284a2c373c64ed744fb697b0153553a8a877f31bebc3d298b95da1fbf52c9b"
+    },
+    {
+      "file": "web/frames/espresso-0390.webp",
+      "bytes": 41292,
+      "sha256": "8100d11e7e7b0ab51fc1992ce4ece7c10d366bf6f361feda121f451c2d407bea"
+    },
+    {
+      "file": "web/frames/espresso-0391.webp",
+      "bytes": 41246,
+      "sha256": "cd27536735f75caeb16720430f61a125902e36196bf4dc192f9d200b8035f507"
+    },
+    {
+      "file": "web/frames/espresso-0392.webp",
+      "bytes": 41022,
+      "sha256": "b5e450813f1d099f0230fb9af6abc9cafbcdb3f65e13a2580d2487506df19f22"
+    },
+    {
+      "file": "web/frames/espresso-0393.webp",
+      "bytes": 41196,
+      "sha256": "793041399917e71baab9af7de3c05fad3b5031d5e9cfe2ee5291a1609a101519"
+    },
+    {
+      "file": "web/frames/espresso-0394.webp",
+      "bytes": 41210,
+      "sha256": "b910d24ee72148a9b500a3247939db6d07e5f2f4ec63163ff047e5ccbfc98527"
+    },
+    {
+      "file": "web/frames/espresso-0395.webp",
+      "bytes": 40936,
+      "sha256": "8784fa85c6ab37832fb132d208c448cc81302cc50ba6096b3535f077ca83de26"
+    },
+    {
+      "file": "web/frames/espresso-0396.webp",
+      "bytes": 41036,
+      "sha256": "2bdae1fe7512f4348751fa33983154d11f26f4878f0247ee094a9defe2ab4a47"
+    },
+    {
+      "file": "web/frames/espresso-0397.webp",
+      "bytes": 41242,
+      "sha256": "3c488312c94a94623bd76a2ae4b1bff739b1cf4041654c354ba103a624459df3"
+    },
+    {
+      "file": "web/frames/espresso-0398.webp",
+      "bytes": 41232,
+      "sha256": "c8e5c2311f093ccfd599cfefb3ad16c794ecb851fceb503df6ead5e63d39e471"
+    },
+    {
+      "file": "web/frames/espresso-0399.webp",
+      "bytes": 41490,
+      "sha256": "70635c7b867e264d9d8cee0fe665443c8cc5aa165769c5eb0416abdd87a5d9a2"
+    },
+    {
+      "file": "web/frames/espresso-0400.webp",
+      "bytes": 41302,
+      "sha256": "a90a1ba0871b6867d0d219af216a172f496a572fd95a822eb0cb1e7257292fe6"
+    },
+    {
+      "file": "web/frames/espresso-0401.webp",
+      "bytes": 41178,
+      "sha256": "b91c71eaf20b40de05841a9d9880afc6c9619f70f0db74e21e84d1e4e3f357ca"
+    },
+    {
+      "file": "web/frames/espresso-0402.webp",
+      "bytes": 41402,
+      "sha256": "b20463898ae71f02aebf0bd53598e59ba8ddee5f007062fde1bcb45f0764fab8"
+    },
+    {
+      "file": "web/frames/espresso-0403.webp",
+      "bytes": 41296,
+      "sha256": "7f6eb8b48c2d8cddb9560ab82f388cb22d394cedbfc11b39ca20b0604102fb0c"
+    },
+    {
+      "file": "web/frames/espresso-0404.webp",
+      "bytes": 41260,
+      "sha256": "876dc4b5d228e20cc996ad250d118877cd5389d342795d72818e1dcc19ece6f6"
+    },
+    {
+      "file": "web/frames/espresso-0405.webp",
+      "bytes": 41342,
+      "sha256": "69aee652ff9450c23e92a0be813641a3b03502cfa79501e5f70a11d304b741e9"
+    },
+    {
+      "file": "web/frames/espresso-0406.webp",
+      "bytes": 41324,
+      "sha256": "981740cf37abb369423ab71c9f96e33a82517bcab616e954248c0721d3f04242"
+    },
+    {
+      "file": "web/frames/espresso-0407.webp",
+      "bytes": 41464,
+      "sha256": "c43e777081ed294025b25be0cbb9997582a6ee78f14791f8ac713ec97014f1fb"
+    },
+    {
+      "file": "web/frames/espresso-0408.webp",
+      "bytes": 41274,
+      "sha256": "364c6454dcacc93ad750348f32bc8ecaac0c4267e8fda0c536964de859bd7076"
+    },
+    {
+      "file": "web/frames/espresso-0409.webp",
+      "bytes": 41212,
+      "sha256": "f0c79fa24feee122c063c87fac90cbb614de5ccb12f751235bb7734ea1ff959e"
+    },
+    {
+      "file": "web/frames/espresso-0410.webp",
+      "bytes": 41364,
+      "sha256": "883f0a60c0200036eed1e9ce39e5d9a179efc334d56725ee77b261098a404894"
+    },
+    {
+      "file": "web/frames/espresso-0411.webp",
+      "bytes": 41514,
+      "sha256": "6d158324b3e2d9aa73f7b5a2bf224aea0beb41fe3afc8aef22106688cfa07359"
+    },
+    {
+      "file": "web/frames/espresso-0412.webp",
+      "bytes": 41428,
+      "sha256": "6d34f103039aaa438ab564c287a04e2ec6dd5a824455d5f5a6c628936d2104ee"
+    },
+    {
+      "file": "web/frames/espresso-0413.webp",
+      "bytes": 41530,
+      "sha256": "af3ec98bc0ab26e071dad35681d03e0226281ed19a19b3b0cbdbee74e66c0abf"
+    },
+    {
+      "file": "web/frames/espresso-0414.webp",
+      "bytes": 41522,
+      "sha256": "31a949de5af87ba79bf8b69ac34c4162bacbd02150045f981e067dd70a1fd018"
+    },
+    {
+      "file": "web/frames/espresso-0415.webp",
+      "bytes": 41308,
+      "sha256": "11e6c80c092150d94d34af10422123657748e8a20e091f6ca68edb835507427f"
+    },
+    {
+      "file": "web/frames/espresso-0416.webp",
+      "bytes": 41494,
+      "sha256": "4169caf63f76d88f2030d8028a452b2eae7b5d8d90279e5417840520f58f667c"
+    },
+    {
+      "file": "web/frames/espresso-0417.webp",
+      "bytes": 41584,
+      "sha256": "8cc1580a4ccb9f2f991ba6eac4f21ff4220608e6c30edc239352e47b9a633296"
+    },
+    {
+      "file": "web/frames/espresso-0418.webp",
+      "bytes": 41496,
+      "sha256": "c3877879c83af58200ef87d8ae124768d6b7b54362713201cc25fd2e10f2fa53"
+    },
+    {
+      "file": "web/frames/espresso-0419.webp",
+      "bytes": 41432,
+      "sha256": "79af321252850ac21d462c47db3108dd6ed42e50be71ca5d16a324dd122a8969"
+    },
+    {
+      "file": "web/frames/espresso-0420.webp",
+      "bytes": 41500,
+      "sha256": "e3ccafeb0b0eab864ef32bcc1ebc325e185fafbcc323afce2eced31a9d663aa8"
+    },
+    {
+      "file": "web/frames/espresso-0421.webp",
+      "bytes": 41384,
+      "sha256": "d0376443f532f3104c2a183e2359146022ab4d4b9b8b8e6654d62c90fa68312b"
+    },
+    {
+      "file": "web/frames/espresso-0422.webp",
+      "bytes": 41362,
+      "sha256": "4cf204633c742272c2df4862165fb701d61972ca001ef6e7b67341dfe3fee3c6"
+    },
+    {
+      "file": "web/frames/espresso-0423.webp",
+      "bytes": 41470,
+      "sha256": "fb16f004f9c4f61b9a47e0335ee778ea481a47a431c5ec7429bd31048fd0fd72"
+    },
+    {
+      "file": "web/frames/espresso-0424.webp",
+      "bytes": 41258,
+      "sha256": "ffc59f09b31ed4b6ecfa38f86fe03c906b9597e9a5e00c6513a29a47f7f114b3"
+    },
+    {
+      "file": "web/frames/espresso-0425.webp",
+      "bytes": 41354,
+      "sha256": "1a28a5d24adb31fecf0d362763302e33b6cf048d8d2058e0151108980e252614"
+    },
+    {
+      "file": "web/frames/espresso-0426.webp",
+      "bytes": 41438,
+      "sha256": "dcc155689e19288a5f225e3a24679ef8d56d87fca309d26a6008e33634ed3de5"
+    },
+    {
+      "file": "web/frames/espresso-0427.webp",
+      "bytes": 41250,
+      "sha256": "f77db1afe41ece0bc29cdc9624681d19e27bdb5dbfb3254a571d615ff3a0a528"
+    },
+    {
+      "file": "web/frames/espresso-0428.webp",
+      "bytes": 41472,
+      "sha256": "db6828f5c50a0fce4896d1ded23a2616639798f98447eb2ed8d8c3853c5a4ac7"
+    },
+    {
+      "file": "web/frames/espresso-0429.webp",
+      "bytes": 41344,
+      "sha256": "7fecd0b12bb9e78d4cf6c64a8680774b4a5d87d540e8845ca8c07fdd9fc4ccbf"
+    },
+    {
+      "file": "web/frames/espresso-0430.webp",
+      "bytes": 41506,
+      "sha256": "7aed23a2230169025327edd7afb576247739814c39e688b1986164fa82592180"
+    },
+    {
+      "file": "web/frames/espresso-0431.webp",
+      "bytes": 41392,
+      "sha256": "0b72f94258be789e936f601d2f8cb522f9b3f4b5a686f8f3d9ba7846a2deb272"
+    },
+    {
+      "file": "web/frames/espresso-0432.webp",
+      "bytes": 41508,
+      "sha256": "429dbf502bd3981fe9fa5b9c2c5bcf360a4a7e6e07d447daf18dfcc1acfa2ae1"
+    },
+    {
+      "file": "web/frames/espresso-0433.webp",
+      "bytes": 41342,
+      "sha256": "a834c71e73c9dc8e4ae84e72e94818afb9a53001b52b9fadda6fc7de3b2d4dd9"
+    },
+    {
+      "file": "web/frames/espresso-0434.webp",
+      "bytes": 40910,
+      "sha256": "2990e616da21fae2b8f6a4b7f91358daaa371ea09adad6bd920dc2ba6cf7f28d"
+    },
+    {
+      "file": "web/frames/espresso-0435.webp",
+      "bytes": 40846,
+      "sha256": "d9e15265e870752c98e5bbe40fea75f6b7f1631cdafecd56e8cd01cc7ca7845c"
+    },
+    {
+      "file": "web/frames/espresso-0436.webp",
+      "bytes": 40470,
+      "sha256": "34da2675225714286de96995445b1da6246e657b7fdb07dca611b68908fa536f"
+    },
+    {
+      "file": "web/frames/espresso-0437.webp",
+      "bytes": 40382,
+      "sha256": "b7c4cd3c806340593e2c69a57c36f892ae41706aa5d922d357360f3adc275329"
+    },
+    {
+      "file": "web/frames/espresso-0438.webp",
+      "bytes": 39144,
+      "sha256": "4f7fdf85950d2902848ab79526cf507984995d04de131a47573b94084507204c"
+    },
+    {
+      "file": "web/frames/espresso-0439.webp",
+      "bytes": 38334,
+      "sha256": "9533c6594263826c2b86ccff19ae537bf1ad6b99c1b5494a508aeb7d2b448c91"
+    },
+    {
+      "file": "web/frames/espresso-0440.webp",
+      "bytes": 35462,
+      "sha256": "831d24c4ba0bbde955a87c8e3e680b7174b3259fe6ff3f30ee6324fd95e87cb1"
+    },
+    {
+      "file": "web/frames/espresso-0441.webp",
+      "bytes": 34184,
+      "sha256": "ee236d52bfceb9b75e485527087b2cded09aecac57655b6cc77289b160b72e21"
+    },
+    {
+      "file": "web/frames/espresso-0442.webp",
+      "bytes": 32848,
+      "sha256": "21b5c9abe2462b5932afa121ad54d4ac4c8249d5839d48eb5afc48964f9a6ccf"
+    },
+    {
+      "file": "web/frames/espresso-0443.webp",
+      "bytes": 32916,
+      "sha256": "4ba418e64b752ca9eb58d8a2d379162ad794ee24d3ab3b724ccfd253bcd74337"
+    },
+    {
+      "file": "web/frames/espresso-0444.webp",
+      "bytes": 31236,
+      "sha256": "b7c295d514a49fcefa134830e9ca82e8af40720677ab71c76d984ac48ccf62e4"
+    },
+    {
+      "file": "web/frames/espresso-0445.webp",
+      "bytes": 29642,
+      "sha256": "950ab4d586199ea4e2fca8c5e2853361317da3f871be3eb9719dc104d5c5c7bf"
+    },
+    {
+      "file": "web/frames/espresso-0446.webp",
+      "bytes": 25868,
+      "sha256": "21167e266b1a96f835389dbcd29ddbd43f499f38b6f5898981bc1e3518ec2dac"
+    },
+    {
+      "file": "web/frames/espresso-0447.webp",
+      "bytes": 23900,
+      "sha256": "2173974c749bb0f2547fb44cbf0e2190de49c0fe42bbd323579c8d38327940ac"
+    },
+    {
+      "file": "web/frames/espresso-0448.webp",
+      "bytes": 23290,
+      "sha256": "7c795736ca1d8bf6c058356dc279c3ab351b46cd1ee66174a2376a38ba6e8afa"
+    },
+    {
+      "file": "web/frames/espresso-0449.webp",
+      "bytes": 22740,
+      "sha256": "db9d1a9373738d4a08a42a4c9386ee09b346e4626846c70e5a86b4802232f339"
+    },
+    {
+      "file": "web/frames/espresso-0450.webp",
+      "bytes": 22412,
+      "sha256": "05a468c2846ce30ce7bb8cc0a7844d9f7db2f546827c9d9420acccd210f075a1"
+    },
+    {
+      "file": "web/frames/espresso-0451.webp",
+      "bytes": 23158,
+      "sha256": "758c948409a6b46e003abfd2771202a4512dd9065c656214cebd398c0de2d9ca"
+    },
+    {
+      "file": "web/frames/espresso-0452.webp",
+      "bytes": 23816,
+      "sha256": "aa4645e0861d0966870dd01bdb70ddf7afbcc64084bb9ba7c2f660b429007a47"
+    },
+    {
+      "file": "web/frames/espresso-0453.webp",
+      "bytes": 23836,
+      "sha256": "00a1fc0d6d7cb1369a611f83eb3654f1fa60c5f8844b6e16ef795f4b93291146"
+    },
+    {
+      "file": "web/frames/espresso-0454.webp",
+      "bytes": 22818,
+      "sha256": "8ad298b81134110d37237bb3efc9f69f8849709442f7f6198fb50f840a95d3e6"
+    },
+    {
+      "file": "web/frames/espresso-0455.webp",
+      "bytes": 22276,
+      "sha256": "db247041dd75dae944c123749154c9dc5f8373847a06b8d49fb9b5c6f5239b2c"
+    },
+    {
+      "file": "web/frames/espresso-0456.webp",
+      "bytes": 21080,
+      "sha256": "39178ae504df416af2c0bb985c6e581c88e99b7e36c4b26c0922b069040281f6"
+    },
+    {
+      "file": "web/frames/espresso-0457.webp",
+      "bytes": 20192,
+      "sha256": "f24f908cf2720aba9f832ccf0642950baa13d34ba5b56d2f60d7add3abfd10e1"
+    },
+    {
+      "file": "web/frames/espresso-0458.webp",
+      "bytes": 19416,
+      "sha256": "570df8ec754f3b98060ed2bc261bbe4632f7368fb6ac1124f288771f1474bc43"
+    },
+    {
+      "file": "web/frames/espresso-0459.webp",
+      "bytes": 18958,
+      "sha256": "940b2e5494b3977d1a536fce74c724e0e0a894d11a7d665db9e849e181a04b8c"
+    },
+    {
+      "file": "web/frames/espresso-0460.webp",
+      "bytes": 19266,
+      "sha256": "b9a4cee6fe169231191174a8873d2a66e16661821b79d606505fcbe8f9b8b3e2"
+    },
+    {
+      "file": "web/frames/espresso-0461.webp",
+      "bytes": 18922,
+      "sha256": "3909e718c050dce0a15dd3cba9182d61a3c6cb492ce565b1d49cd6a36ba8f972"
+    },
+    {
+      "file": "web/frames/espresso-0462.webp",
+      "bytes": 19866,
+      "sha256": "4002ae167d48170b038f758f3a4c7156d1bb1a841c97e9be897342d36fc1fc6f"
+    },
+    {
+      "file": "web/frames/espresso-0463.webp",
+      "bytes": 18796,
+      "sha256": "6cf6ed95d09c36aef2e1c9fa68956a823f342db9cf063adaac884bd33601219d"
+    },
+    {
+      "file": "web/frames/espresso-0464.webp",
+      "bytes": 18814,
+      "sha256": "187cadc72f0cec2526812d4e50b687323c23c67ffafc27ee19bddde653df8d5b"
+    },
+    {
+      "file": "web/frames/espresso-0465.webp",
+      "bytes": 18818,
+      "sha256": "2e34a12702ba59768eb36eb9b97812b3654c03212902424bf604bfba35e63e10"
+    },
+    {
+      "file": "web/frames/espresso-0466.webp",
+      "bytes": 18820,
+      "sha256": "31edc7911a90a75876af86be05fe49779bd711b363a1c5d6898e73a66c94ae92"
+    },
+    {
+      "file": "web/frames/espresso-0467.webp",
+      "bytes": 18780,
+      "sha256": "0208ce64304fc75fd21d8f081737918f2d1db2accf5266d705234de5d4c8bd27"
+    },
+    {
+      "file": "web/frames/espresso-0468.webp",
+      "bytes": 18864,
+      "sha256": "1532112cb9b32561fab27270651a19af8a545e3fa7620bbfad15784dbf637f5c"
+    },
+    {
+      "file": "web/frames/espresso-0469.webp",
+      "bytes": 18814,
+      "sha256": "aaa78404d6438c35dc97b3d1b7e329b9024c3ddc8ddef091dea8179e1f44be8a"
+    },
+    {
+      "file": "web/frames/espresso-0470.webp",
+      "bytes": 18844,
+      "sha256": "03ab63250c79e75d82ba715c2b9dd17f04233183184fb4a6acdb9134c2200c89"
+    },
+    {
+      "file": "web/frames/espresso-0471.webp",
+      "bytes": 18864,
+      "sha256": "1532112cb9b32561fab27270651a19af8a545e3fa7620bbfad15784dbf637f5c"
+    },
+    {
+      "file": "web/frames/espresso-0472.webp",
+      "bytes": 18814,
+      "sha256": "322ae4b39de9c0b5e28d1c22fef5b48accf25b93c80a970eb2ac3744a9e99597"
+    },
+    {
+      "file": "web/frames/espresso-0473.webp",
+      "bytes": 18790,
+      "sha256": "d3a6c3da286f729f5659c81ecfb97f6313fa405270acab5d9200a06ec750be30"
+    },
+    {
+      "file": "web/frames/espresso-0474.webp",
+      "bytes": 18832,
+      "sha256": "8d79201213a0546be1b91a7d95d3a65fc150db48b0409ab26a455af236036c8a"
+    },
+    {
+      "file": "web/frames/espresso-0475.webp",
+      "bytes": 18778,
+      "sha256": "2c0b0f5fe8f6ecf076efad1e03f82d56fd09af7535b51ef6762888cf7810eb1e"
+    },
+    {
+      "file": "web/frames/espresso-0476.webp",
+      "bytes": 18706,
+      "sha256": "a84e0e3538c9ec549e25c5c7f43a2ae6cb56047898bb73a12fab66275a1e11cc"
+    },
+    {
+      "file": "web/frames/espresso-0477.webp",
+      "bytes": 18786,
+      "sha256": "4f571a36c718626cabe723e1a542987b70ad64be7008a0dd2369b8cccd34272f"
+    },
+    {
+      "file": "web/frames/espresso-0478.webp",
+      "bytes": 18794,
+      "sha256": "2c0dc6d401127f615768baaac5c6f3fc9238779edce7ca748fe8330aa7ffd67c"
+    },
+    {
+      "file": "web/frames/espresso-0479.webp",
+      "bytes": 18674,
+      "sha256": "5edebbc50ee28c3119c6cfbf9681eb73050543db1a40475abe48a07fff339263"
+    },
+    {
+      "file": "web/frames/espresso-0480.webp",
+      "bytes": 18682,
+      "sha256": "e7eb531cd70a86d77487173f44a633b8315ee015969b744db38987f9a4c9006a"
+    },
+    {
+      "file": "web/frames/espresso-0481.webp",
+      "bytes": 18576,
+      "sha256": "70522788bdb25a0d4dc5a49c5d62e8b3f6cd61a8daa6b79e1b8f99faf6dc0e65"
+    },
+    {
+      "file": "web/frames/espresso-0482.webp",
+      "bytes": 18644,
+      "sha256": "8256e5d2675443192bc160bc333ea823632cacd0eb8bd36c7e3ff85008d3768c"
+    },
+    {
+      "file": "web/frames/espresso-0483.webp",
+      "bytes": 18600,
+      "sha256": "b53238a1f8096289ee011384b7cade1cdf70d7e65e2520d3960b06cf96e611ef"
+    },
+    {
+      "file": "web/frames/espresso-0484.webp",
+      "bytes": 18528,
+      "sha256": "23859360b09430e1fb53a63bfbe07c5537b90cf5d01cec46446a89f71be59a34"
+    },
+    {
+      "file": "web/frames/espresso-0485.webp",
+      "bytes": 18318,
+      "sha256": "2539a38b7ba0123617f63734f38211c8157a3cb8a9e478c027c209c82caba053"
+    },
+    {
+      "file": "web/frames/espresso-0486.webp",
+      "bytes": 18286,
+      "sha256": "a9894e4409ecd1345a685a2a980f0ef88ecd93b87456d5d9ded43df5773db65f"
+    },
+    {
+      "file": "web/frames/espresso-0487.webp",
+      "bytes": 17980,
+      "sha256": "a6570e53f7907dd3dc867ca6c4cc979bd44783699c3f8cd5d8a4a6ad81f71a55"
+    },
+    {
+      "file": "web/frames/espresso-0488.webp",
+      "bytes": 17856,
+      "sha256": "ee3b2fd954b6c9c7068c14e6c8b99089762791980d93204cdd94fbf863a6f1ac"
+    },
+    {
+      "file": "web/frames/espresso-0489.webp",
+      "bytes": 18190,
+      "sha256": "5a17d37f9552925deacb42c2bd9e3c8d1e4c6372f03c4c026afd97cfcb355992"
+    },
+    {
+      "file": "web/frames/espresso-0490.webp",
+      "bytes": 17830,
+      "sha256": "b589dd6f41b1daaecd400c4049161bb9210a14863de0cc64c6b3b749184b3964"
+    },
+    {
+      "file": "web/frames/espresso-0491.webp",
+      "bytes": 17908,
+      "sha256": "241db3c8cf0711a625b5d831e4ef589aa2ae3271de1b97414a7e39c2ba446606"
+    },
+    {
+      "file": "web/frames/espresso-0492.webp",
+      "bytes": 17926,
+      "sha256": "48d5f090a3098d8a62d090bf1453ba886e3d07acab418b37de48f5cf2b46c796"
+    },
+    {
+      "file": "web/frames/espresso-0493.webp",
+      "bytes": 17998,
+      "sha256": "e1e887b0b6ee124df5b73d656c53afae57708007634c41b1c9693c090ffe2e89"
+    },
+    {
+      "file": "web/frames/espresso-0494.webp",
+      "bytes": 17784,
+      "sha256": "f2cdc594c7ebd61b676e8502782bf65c6ae8df738cc590078813dff76c22a712"
+    },
+    {
+      "file": "web/frames/espresso-0495.webp",
+      "bytes": 17904,
+      "sha256": "707a5f6fc25904a85b5330b7a098f674397fa59f4ab5040d57d1488ea090529e"
+    },
+    {
+      "file": "web/frames/espresso-0496.webp",
+      "bytes": 17898,
+      "sha256": "a4db11e09e1b1687adca2d7c3c54b9a965e2f48d691df7f8e91df3701aa43296"
+    },
+    {
+      "file": "web/frames/espresso-0497.webp",
+      "bytes": 17908,
+      "sha256": "b658a6c32f7692f47d3fe354baa0357a0e02a7af900c35cd2373ede3b1725859"
+    },
+    {
+      "file": "web/frames/espresso-0498.webp",
+      "bytes": 17904,
+      "sha256": "707a5f6fc25904a85b5330b7a098f674397fa59f4ab5040d57d1488ea090529e"
+    },
+    {
+      "file": "web/frames/espresso-0499.webp",
+      "bytes": 18032,
+      "sha256": "777629ec807848d47f54c1aebe3428b9c4dc3d79e9cafb0f9773e65bd32906dc"
+    },
+    {
+      "file": "web/frames/espresso-0500.webp",
+      "bytes": 17900,
+      "sha256": "998d96e383c7778ccee4e75893e8c0c136d7cb6c2b0aebe9793ea5438581b10d"
+    },
+    {
+      "file": "web/frames/espresso-0501.webp",
+      "bytes": 17926,
+      "sha256": "a69c0d927a1dbc324646d99a258d55411ead9fef27393f4eab38e1d056e7e4db"
+    },
+    {
+      "file": "web/frames/espresso-0502.webp",
+      "bytes": 17968,
+      "sha256": "83ac8d9344bf0c03d4a972d9b2b2bbf732d62d74879b4da8413a4fbb4e980532"
+    },
+    {
+      "file": "web/frames/espresso-0503.webp",
+      "bytes": 17908,
+      "sha256": "9507e1dca0d78f3087e0b1d6fcd0427818d60ae6e054485f90da8d23f3dd7730"
+    },
+    {
+      "file": "web/frames/espresso-0504.webp",
+      "bytes": 17930,
+      "sha256": "8815dd09e36d8cd82428b86aefe15059a3587b3587f2b10f89b6d3bbd8a41603"
+    },
+    {
+      "file": "web/frames/espresso-0505.webp",
+      "bytes": 17936,
+      "sha256": "68434092b0735853e0111887dbe59880299a4385a320313e26b0f52f05d1c245"
+    },
+    {
+      "file": "web/frames/espresso-0506.webp",
+      "bytes": 17912,
+      "sha256": "d864c67aa765e817037edea4f60c43d00959c823f5696c292576728752516d64"
+    },
+    {
+      "file": "web/frames/espresso-0507.webp",
+      "bytes": 17946,
+      "sha256": "03c988632b6720524061c47c6d60de78588a3539832ac135bd54dd343f877702"
+    },
+    {
+      "file": "web/frames/espresso-0508.webp",
+      "bytes": 17934,
+      "sha256": "4699505024da899eb9e3d216323e1e10583635ffd0e84beaa0ccf06e2d90b65b"
+    },
+    {
+      "file": "web/frames/espresso-0509.webp",
+      "bytes": 17952,
+      "sha256": "c873572223e978db82bb4a9e5e5d9aa623677b2ecfe87a5a56f251ec561a7fd7"
+    },
+    {
+      "file": "web/frames/espresso-0510.webp",
+      "bytes": 18000,
+      "sha256": "7f92f64dea031e1d056df63be5360788e77351fd0318892e3f7263a09f5da449"
+    },
+    {
+      "file": "web/frames/espresso-0511.webp",
+      "bytes": 17944,
+      "sha256": "f31864a5c022bb15420c5895814e2e0ea59a8389fac52aa768821268ee3f8b8d"
+    },
+    {
+      "file": "web/frames/espresso-0512.webp",
+      "bytes": 17988,
+      "sha256": "5ebb9357b5b206ee07eb3458782b9b4530e1f1778e19caef6335c76f1a78d1bb"
+    },
+    {
+      "file": "web/frames/espresso-0513.webp",
+      "bytes": 17854,
+      "sha256": "ffd04657475cac500d934c694d2f5bb56566473a72ad26eec8f95f9cb8bc94a5"
+    },
+    {
+      "file": "web/frames/espresso-0514.webp",
+      "bytes": 17726,
+      "sha256": "0c88e598283db876b843fb631809442b8add0233efe49113448e639545623235"
+    },
+    {
+      "file": "web/frames/espresso-0515.webp",
+      "bytes": 19078,
+      "sha256": "fe3cdafde1b0181590219d6f2c10fcafc3404468d40e8df8bf3ada695694e2d6"
+    },
+    {
+      "file": "web/frames/espresso-0516.webp",
+      "bytes": 19244,
+      "sha256": "0af9dcf0a6109d05329a60fdec5229795b513343ac62f9f8b573310e6528142d"
+    },
+    {
+      "file": "web/frames/espresso-0517.webp",
+      "bytes": 20318,
+      "sha256": "078a9f09cc3d04e403ee2035939214a963f539427fa2e7ba7d37cf875bcc9ffc"
+    },
+    {
+      "file": "web/frames/espresso-0518.webp",
+      "bytes": 20318,
+      "sha256": "60b2996188ee4af5f35fa48fa47980a2571a529c2d3d131b2e47f997e301466d"
+    },
+    {
+      "file": "web/frames/espresso-0519.webp",
+      "bytes": 20162,
+      "sha256": "c832f155b1780736ef4d935953cdce2f51b0348ccc8756620b68a3e0b3496d64"
+    },
+    {
+      "file": "web/frames/espresso-0520.webp",
+      "bytes": 19664,
+      "sha256": "412da695f10771f84b1ea762f4ac6edd7052d7d64882ffbb63b2c100d244a63e"
+    },
+    {
+      "file": "web/frames/espresso-0521.webp",
+      "bytes": 19410,
+      "sha256": "6260f84e67b2953b8a6b3c51ff99f6a6b4437fa9d8f98c9cd5ee33b72bb11982"
+    },
+    {
+      "file": "web/frames/espresso-0522.webp",
+      "bytes": 20034,
+      "sha256": "1714ca1173f97ca6a8fb0dc324dbf5b5d2494acbde13cfd0f72821c8ace0e12d"
+    },
+    {
+      "file": "web/frames/espresso-0523.webp",
+      "bytes": 19366,
+      "sha256": "d790eaba7a6e59f5e9ebc52392a725ac7d58e67c351f27cbe9367f7a7667e22e"
+    },
+    {
+      "file": "web/frames/espresso-0524.webp",
+      "bytes": 18264,
+      "sha256": "55795ab18501ad4c6e97f2f8bf13df06e8aea313cdc78e83d3497e8c1a379255"
+    },
+    {
+      "file": "web/frames/espresso-0525.webp",
+      "bytes": 16510,
+      "sha256": "59653236ca38bfeda5e8ea4ff956e8ad09b48da2926e6e7a96c26127d010bcbd"
+    },
+    {
+      "file": "web/frames/espresso-0526.webp",
+      "bytes": 16144,
+      "sha256": "3a31d3b57677e635d10a4fb9451fcf3c7c2bc4f65c89d8259d9e5505c3565bc7"
+    },
+    {
+      "file": "web/frames/espresso-0527.webp",
+      "bytes": 17322,
+      "sha256": "19e9d58b0e9aef5c0ab0221dc1194db699e84a0bd9795e94d17118890503dc93"
+    },
+    {
+      "file": "web/frames/espresso-0528.webp",
+      "bytes": 18200,
+      "sha256": "6eda04d1b6739e1a067be13d2ddb3a8ed6c460d0c315619442b0d3a7ce6c0c24"
+    },
+    {
+      "file": "web/frames/espresso-0529.webp",
+      "bytes": 18754,
+      "sha256": "06616b9a2a8291a6601dccab5d70d421a1270480a28cc53c24f7672fcef2eafb"
+    },
+    {
+      "file": "web/frames/espresso-0530.webp",
+      "bytes": 18812,
+      "sha256": "4283c33e80ee07126ff64a78580ae3a794434a25ec3cc42348cbf9c048e84ffe"
+    },
+    {
+      "file": "web/frames/espresso-0531.webp",
+      "bytes": 17982,
+      "sha256": "e6864dbf18fe92cff772b594af924cd07d27876c9f7eb748a94cbc8931a3c3ef"
+    },
+    {
+      "file": "web/frames/espresso-0532.webp",
+      "bytes": 18240,
+      "sha256": "a087500125bd3fad813d3e0d814c036bc8e18919b72a9770a68ba5df9ce4f208"
+    },
+    {
+      "file": "web/frames/espresso-0533.webp",
+      "bytes": 19672,
+      "sha256": "8c9a721dbdf9641d215f69eb0d8344ea836ead9ea82ed39634ac9e5a81c69c0a"
+    },
+    {
+      "file": "web/frames/espresso-0534.webp",
+      "bytes": 19134,
+      "sha256": "27db08a999deb828c1f0f81cb00d3d9af83b172ebc392df40dac0e1aa5109a1d"
+    },
+    {
+      "file": "web/frames/espresso-0535.webp",
+      "bytes": 19902,
+      "sha256": "44617729c10d89da0250b4832130ba2284d48f25dab07b60273f4ae9faf9a1e0"
+    },
+    {
+      "file": "web/frames/espresso-0536.webp",
+      "bytes": 19328,
+      "sha256": "e1b4cbb1502fa537ef88c2ff95e2591a59435e730ad48b6341f77fd1b15dd4cd"
+    },
+    {
+      "file": "web/frames/espresso-0537.webp",
+      "bytes": 19298,
+      "sha256": "2073ec704ded93952d7e4402c29355c538698288e870c20908c9b2999c156c35"
+    },
+    {
+      "file": "web/frames/espresso-0538.webp",
+      "bytes": 19390,
+      "sha256": "68902c4b44f4ff7d944c51f0da6461f777cedb2ab56a303fcdd581720dfbc41b"
+    },
+    {
+      "file": "web/frames/espresso-0539.webp",
+      "bytes": 19308,
+      "sha256": "365ca95541ef19436059dd5a54f573ee6e3af35d722a07f966f9e980ec9e3a04"
+    },
+    {
+      "file": "web/frames/espresso-0540.webp",
+      "bytes": 19380,
+      "sha256": "b7d4397a2b20a4cd21a1e93a2e851fd8100ee6a7d575c7c3cc8fd5b9a702d464"
+    },
+    {
+      "file": "web/frames/espresso-0541.webp",
+      "bytes": 19440,
+      "sha256": "994d49d31a51871e40fce958ee2cca4fa7e49ec2602623490f83f68913199d36"
+    },
+    {
+      "file": "web/frames/espresso-0542.webp",
+      "bytes": 19396,
+      "sha256": "fd94f400e0686f09714108595e04054bd72173e2a5c21c30060ba980d00e026f"
+    },
+    {
+      "file": "web/frames/espresso-0543.webp",
+      "bytes": 19264,
+      "sha256": "b58841f5628ece2f80458e1e1286bdf15550b1597bbcfe334040816713d7bddf"
+    },
+    {
+      "file": "web/frames/espresso-0544.webp",
+      "bytes": 19348,
+      "sha256": "98be882dbd1278c4102d39d86682c81e2eb079f0235f1e9b57f7e9f2f957caf3"
+    },
+    {
+      "file": "web/frames/espresso-0545.webp",
+      "bytes": 19462,
+      "sha256": "aba9a76df1769e0586987a39ae9d0b6bc74f29240f699301f6f536667fc43b7a"
+    },
+    {
+      "file": "web/frames/espresso-0546.webp",
+      "bytes": 19358,
+      "sha256": "c090a8b05454a562c23599f992ad6a474d36cc552011c93dc6e9ba8b411078a1"
+    },
+    {
+      "file": "web/frames/espresso-0547.webp",
+      "bytes": 19340,
+      "sha256": "fe72fe2d93da579d9ec18cc8feccb363a9e261d6af491720396eaab3fe19939d"
+    },
+    {
+      "file": "web/frames/espresso-0548.webp",
+      "bytes": 19534,
+      "sha256": "42e7145ec937b77b73088f1cb406e4f03096db8f781137efbac665209d786eb2"
+    },
+    {
+      "file": "web/frames/espresso-0549.webp",
+      "bytes": 19330,
+      "sha256": "478f5af07c59d0c7b7ca47871913ab13c8963a2482cddaed8c656688cc52073f"
+    },
+    {
+      "file": "web/frames/espresso-0550.webp",
+      "bytes": 19362,
+      "sha256": "b43d3a611e7dcf47107a7af863c698b1e5d9eaed251cd608f97386729808fa5e"
+    },
+    {
+      "file": "web/frames/espresso-0551.webp",
+      "bytes": 19382,
+      "sha256": "c7cc31e4f23c1cbf0950d271daa8baff4e46c3b0c6680014c7d888238af48017"
+    },
+    {
+      "file": "web/frames/espresso-0552.webp",
+      "bytes": 19438,
+      "sha256": "9dbbf2f274abd13e82d6757dcfced1cbcb2fa2598b7178a6515ad9b12514183b"
+    },
+    {
+      "file": "web/frames/espresso-0553.webp",
+      "bytes": 19394,
+      "sha256": "f1e69f27668351ec1747561ba478d01d4157a4b549215c080ae95574d5f680f9"
+    },
+    {
+      "file": "web/frames/espresso-0554.webp",
+      "bytes": 19316,
+      "sha256": "2dbe467794e24ebf6019834abfb8f47f004958a3dd4f87a9c9f85999b1477e33"
+    },
+    {
+      "file": "web/frames/espresso-0555.webp",
+      "bytes": 19250,
+      "sha256": "7b13162ed821802cc0c67707d5b8cd883bcc93cc9131e2f1b32197a7358b0729"
+    },
+    {
+      "file": "web/frames/espresso-0556.webp",
+      "bytes": 19306,
+      "sha256": "639271137de807c83da0212f20eb301f970a3f5215c53e08409bdc11912d527e"
+    },
+    {
+      "file": "web/frames/espresso-0557.webp",
+      "bytes": 19236,
+      "sha256": "867f98d6f688bbf39c082f6f5e18216d4df6e55efe7fca1320de218bf53dff24"
+    },
+    {
+      "file": "web/frames/espresso-0558.webp",
+      "bytes": 19352,
+      "sha256": "1a8f0e208052de387daa00442484c15feb81128f6402b8c30ac5396124c9b764"
+    },
+    {
+      "file": "web/frames/espresso-0559.webp",
+      "bytes": 19318,
+      "sha256": "22b4b4f1dc47d16ee2206de626630e0f4c2e6edfb7494b41318c9d199251971f"
+    },
+    {
+      "file": "web/frames/espresso-0560.webp",
+      "bytes": 19282,
+      "sha256": "3d1dbc30f0f18b756c42806efea5a5981e6d7fa96b9d0f41a13ccb083f58ade3"
+    },
+    {
+      "file": "web/frames/espresso-0561.webp",
+      "bytes": 18996,
+      "sha256": "6626d68745749562b89ada8c8cc96a8ae0dbd21a12406bf55d89482dc5dfb37d"
+    },
+    {
+      "file": "web/frames/espresso-0562.webp",
+      "bytes": 20112,
+      "sha256": "0bf6bc96248913127e691fc2594e7c26a1a43248c917fd3cfe56b5014e04f836"
+    },
+    {
+      "file": "web/frames/espresso-0563.webp",
+      "bytes": 19272,
+      "sha256": "1be3bc4f9ff92d0da2f16bb3cc52445fb2ce6be79011304fdb26cf60603c55d8"
+    },
+    {
+      "file": "web/frames/espresso-0564.webp",
+      "bytes": 17900,
+      "sha256": "08964072b8d82ad15763a940d9c920c4452d5a413edd988f2e37d0152ea5277d"
+    },
+    {
+      "file": "web/frames/espresso-0565.webp",
+      "bytes": 18372,
+      "sha256": "27aef61b87d4e067af14bc6bf9948cccfefc3009abb1d267c9ab509f1ee06834"
+    },
+    {
+      "file": "web/frames/espresso-0566.webp",
+      "bytes": 18108,
+      "sha256": "a2aed72a18e10619780c2ba218f9d5d237c72139a60ec060e6d4411f81b458e1"
+    },
+    {
+      "file": "web/frames/espresso-0567.webp",
+      "bytes": 17516,
+      "sha256": "894cc89008a454af081ddd8277d654a888986322c6522318900b703b240bd56a"
+    },
+    {
+      "file": "web/frames/espresso-0568.webp",
+      "bytes": 15666,
+      "sha256": "dddf920de283668df8f3293dfb0cd9c9625aa93d4e880f0adbeef53af0bef591"
+    },
+    {
+      "file": "web/frames/espresso-0569.webp",
+      "bytes": 17054,
+      "sha256": "0ce2aab34c8daaeb75fc9b4471807ac00722ce7a55550e4d68a921412ae75a77"
+    },
+    {
+      "file": "web/frames/espresso-0570.webp",
+      "bytes": 19756,
+      "sha256": "d6f77919a6e3671bd8ee5a2f6383ada88bdb4930687a7d5faba8600ce597d5f4"
+    },
+    {
+      "file": "web/frames/espresso-0571.webp",
+      "bytes": 20784,
+      "sha256": "ea348623240b4f467028bddd584c3da928528dfaa8c8a0549a2c82ee5fa0666d"
+    },
+    {
+      "file": "web/frames/espresso-0572.webp",
+      "bytes": 20148,
+      "sha256": "9456236e5bdde2b946b82a81e966b0dc1dd3209af9870b00315ec3880aee9667"
+    },
+    {
+      "file": "web/frames/espresso-0573.webp",
+      "bytes": 20790,
+      "sha256": "ad11a811e560962e0f325e6a59e332dedce32cd4122ba9a5c08ecbf1d15b1fe6"
+    },
+    {
+      "file": "web/frames/espresso-0574.webp",
+      "bytes": 19456,
+      "sha256": "3bc3d98a718b47137de236a3c108a2f4accfb7b6cf562e723a30e9403da6caff"
+    },
+    {
+      "file": "web/frames/espresso-0575.webp",
+      "bytes": 18874,
+      "sha256": "ec37ed12af6c15db82e2dfe675e9ad5a1ba574d61767fe9b7894beb6c7f4d28b"
+    },
+    {
+      "file": "web/frames/espresso-0576.webp",
+      "bytes": 18722,
+      "sha256": "793334fe5ed1bbfbd773cbc68d1debed770186a181989646a12172512cc62fbd"
+    },
+    {
+      "file": "espresso-preview.mp4",
+      "bytes": 3839197,
+      "sha256": "e4fd4a70d5f9b93b570e2ef33e76697b2ef64854be31a2f4238abbdaf694c461"
+    },
+    {
+      "file": "web/espresso-inicio.webp",
+      "bytes": 30798,
+      "sha256": "763680fe0eefd3d602cf3cf87cda08264ea58b50dcf9331c2f04698d8244a9b4"
+    },
+    {
+      "file": "web/espresso-poster.webp",
+      "bytes": 18722,
+      "sha256": "793334fe5ed1bbfbd773cbc68d1debed770186a181989646a12172512cc62fbd"
+    },
+    {
+      "file": "espresso-cuatro-pasos.png",
+      "bytes": 1267311,
+      "sha256": "7be66b27513eaf76b9a2c3a96a2e4f8443446bee6a9d58f0df2e1f902b09687f"
+    },
+    {
+      "file": "espresso-lecho-antes-despues.png",
+      "bytes": 608789,
+      "sha256": "042127c66704eb7b121c5cb2eab28219df3783557529185380dec89bc8432678"
+    }
+  ]
+}

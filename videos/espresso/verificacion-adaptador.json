@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "progress bounds",
+    "step/frame mapping",
+    "metadata readiness",
+    "queued video seek",
+    "reverse video seek",
+    "listener cleanup",
+    "latest image wins",
+    "reverse image sequence",
+    "dispose during image load"
+  ]
+}

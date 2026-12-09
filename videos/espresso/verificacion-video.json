@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "comparisons": [
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 70,
+      "meanAbsoluteRGBError": 0.002764096949249506
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 188,
+      "meanAbsoluteRGBError": 0.0031847720965743065
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 270,
+      "meanAbsoluteRGBError": 0.0035990288015455008
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 329,
+      "meanAbsoluteRGBError": 0.004080335609614849
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 390,
+      "meanAbsoluteRGBError": 0.003988049458712339
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 430,
+      "meanAbsoluteRGBError": 0.004097628872841597
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 550,
+      "meanAbsoluteRGBError": 0.0024788693990558386
+    },
+    {
+      "video": "espresso-preview.mp4",
+      "frame": 576,
+      "meanAbsoluteRGBError": 0.0038527878932654858
+    },
+    {
+      "video": "desktop/espresso-desktop.mp4",
+      "frame": 390,
+      "meanAbsoluteRGBError": 0.004247184377163649
+    },
+    {
+      "video": "desktop/espresso-desktop.mp4",
+      "frame": 576,
+      "meanAbsoluteRGBError": 0.003846696112304926
+    }
+  ],
+  "threshold": 0.025,
+  "frameCount": 576
+}
