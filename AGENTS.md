@@ -33,7 +33,7 @@ expresa del usuario.
 
 ## Video
 
-La escena y la animación de prensa francesa se conservan en `video/blender/`.
+La escena y la animación de prensa francesa se conservan en `media/prensa-francesa/`.
 El usuario dejó el video como trabajo separado: no integrarlo en el sitio durante
 esta adaptación sin una nueva autorización.
 La integración aprobada después fue rechazada y revertida a petición del usuario.
