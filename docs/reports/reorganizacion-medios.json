@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "movedFiles": 1879,
+  "unchangedVideoImageBackupFiles": 1789,
+  "allVideoImageBackupHashesMatch": true,
+  "blendFiles": [
+    {
+      "file": "media/prensa-francesa/legacy/blender/prensa-francesa-animada.blend",
+      "geometryTransformsTimelineUnchanged": true,
+      "renderPaths": [
+        [
+          "//prensa-francesa-preview.mp4",
+          "//..\\videos\\prensa-francesa-preview.mp4"
+        ]
+      ]
+    },
+    {
+      "file": "media/prensa-francesa/blender/prensa-francesa-guia.blend",
+      "geometryTransformsTimelineUnchanged": true,
+      "renderPaths": [
+        [
+          "//guia\\web\\frames\\prensa-",
+          "//..\\web\\frames\\prensa-"
+        ]
+      ]
+    },
+    {
+      "file": "media/prensa-francesa/legacy/blender/prensa-francesa.blend",
+      "geometryTransformsTimelineUnchanged": true,
+      "renderPaths": [
+        [
+          "//prensa-francesa-preview.png",
+          "//..\\images\\prensa-francesa-preview.png"
+        ]
+      ]
+    },
+    {
+      "file": "media/espresso/blender/espresso-suenos.blend",
+      "geometryTransformsTimelineUnchanged": true,
+      "renderPaths": [
+        [
+          "//web\\frames\\espresso-",
+          "//..\\web\\frames\\espresso-"
+        ]
+      ]
+    },
+    {
+      "file": "media/v60/blender/v60-suenos.blend",
+      "geometryTransformsTimelineUnchanged": true,
+      "renderPaths": [
+        [
+          "videos/v60/vista-v60.png",
+          "//..\\images\\vista-v60.png"
+        ]
+      ]
+    }
+  ],
+  "validation": {
+    "sceneChecks": [
+      "v60",
+      "prensa-francesa",
+      "espresso"
+    ],
+    "resourceChecks": [
+      "v60",
+      "prensa-francesa",
+      "espresso"
+    ],
+    "adapterChecks": [
+      "prensa-francesa",
+      "espresso"
+    ],
+    "localViewerAndManifestPathsExist": true,
+    "decodedVideoChecks": [
+      "v60",
+      "prensa-francesa",
+      "espresso"
+    ],
+    "frontendTestsPassed": 17,
+    "productionBuildPassed": true,
+    "productionBundlesUnchanged": true
+  },
+  "notes": [
+    "Las rutas de render y las referencias al modelo original se adaptaron a media/.",
+    "Los registros históricos conservan las rutas originales.",
+    "Las copias publicadas del prototipo y el código del tema Shopify no se modificaron."
+  ]
+}

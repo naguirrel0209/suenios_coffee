@@ -12,7 +12,7 @@ El sitio React sigue intacto en `src/` para Vercel.
 | `templates/` | Portada, catálogo, colección Acatenango, producto, carrito y páginas (`page.origins`, `page.our-story`, `page.brew-guide`, `page.hospitality`, `page.contact`) |
 | `sections/` | Una sección por bloque visual del sitio original |
 | `snippets/` | Logo, tarjeta de café, formulario de compra, escenas SVG, URLs |
-| `assets/` | `suenos.css` (generado desde `src/*.css`), `suenos.js` (sin dependencias) e imágenes de marca |
+| `assets/` | `suenos.css` (generado desde `src/styles/*.css`), `suenos.js` (sin dependencias) e imágenes de marca |
 | `locales/` | `en.default.json` (idioma predeterminado) y `es.json`: todos los textos visibles |
 | `config/` | Ajustes del tema: logo, WhatsApp, Instagram, etiqueta de precio por consulta y páginas de destino |
 
@@ -35,7 +35,7 @@ Inglés como idioma predeterminado del tema y de la tienda (Configuración → I
 
 ### Productos
 
-Handles y datos tomados de `src/catalog.js`. Solo el Acatenango lavado de 250 g tiene compra; los demás llevan la etiqueta `precio-por-consulta`, que oculta el formulario de compra y muestra **Precio por consulta** con el botón de consulta.
+Handles y datos tomados de `src/data/catalog.js`. Solo el Acatenango lavado de 250 g tiene compra; los demás llevan la etiqueta `precio-por-consulta`, que oculta el formulario de compra y muestra **Precio por consulta** con el botón de consulta.
 
 | Handle | Título | Precio | Etiqueta |
 |---|---|---|---|
