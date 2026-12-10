@@ -65,7 +65,6 @@
     <section class="v60-ritual" data-v60-ritual data-static="false" data-src-mobile="{{ mobile_src }}" data-src-desktop="{{ desktop_src }}" data-poster-mobile="{{ 'v60-inicio.webp' | asset_url }}" data-poster-desktop="{{ 'v60-desktop-inicio.webp' | asset_url }}" aria-label="{{ 'brew.v60_aria' | t }}">
       <div class="v60-toolbar">
         <span>{{ 'brew.v60.name' | t }} <span aria-hidden="true">·</span> SUEÑOS COFFEE</span>
-        <button type="button" class="journey-toggle" aria-pressed="false" data-v60-toggle>{{ 'general.motion_off' | t }}</button>
       </div>
       <div class="v60-track" data-v60-track>
         <div class="v60-stage" data-v60-stage>
@@ -93,7 +92,7 @@
     {%- assign prefix = 'brew.' | append: method -%}
     <div data-brew-visual="{{ method }}" hidden>
       <section class="brew-walkthrough brew-{{ method }}" data-brew-walkthrough="{{ method }}" aria-label="{{ 'brew.walk_aria' | t }}">
-        <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span><button class="journey-toggle" type="button" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button></div>
+        <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span></div>
         <div class="brew-walk-layout">
           <div class="brew-sticky"><div class="brew-visual">
             {%- liquid
