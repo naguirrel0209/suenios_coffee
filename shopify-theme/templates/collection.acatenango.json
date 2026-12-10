@@ -10,7 +10,8 @@
     "split": {
       "type": "split-text",
       "settings": {
-        "variant": "collection"
+        "variant": "origins",
+        "image": "shopify://shop_images/finca_acatenango.jpg"
       }
     },
     "catalog": {
@@ -18,11 +19,16 @@
       "settings": {
         "region": "Acatenango"
       }
+    },
+    "grid": {
+      "type": "origin-grid",
+      "settings": {}
     }
   },
   "order": [
     "hero",
     "split",
-    "catalog"
+    "catalog",
+    "grid"
   ]
 }

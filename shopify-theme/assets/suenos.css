@@ -579,3 +579,17 @@ a.cart-button{display:inline-block;line-height:1}
   .brew-walkthrough[data-static="false"] .brew-visual{position:relative;top:auto;flex:none;height:var(--brew-visual-h);padding:0}
   .brew-walkthrough[data-static="false"] .brew-instructions{position:relative;top:auto;min-height:170px;padding-top:0;align-content:start}
 }
+
+/* ---- Tarjetas de café más compactas en listas ---- */
+.catalog-image{aspect-ratio:4/5;background:#000}
+@media(max-width:540px){
+  .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}
+  .catalog-image .image-tag{font-size:10px}
+  .catalog-grid .product-info .eyebrow{font-size:9px;letter-spacing:.08em}
+  .catalog-grid .product-info h3{font-size:18px;line-height:1.25}
+  .catalog-grid .product-info p{font-size:13px;line-height:1.6}
+  .catalog-grid .product-info>div{font-size:12px;gap:8px}
+}
+
+/* ---- Servicios de Hospitality: próximamente ---- */
+.service-soon{display:inline-block;margin:12px 0 28px;padding:9px 16px;background:var(--brand-espresso);color:var(--brand-copper);border:1px solid var(--brand-copper);font:600 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase}
