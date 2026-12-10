@@ -162,8 +162,8 @@
   .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
   .brew-walkthrough[data-static="true"] .brew-instruction{min-height:0;padding:35px 0}
   .brew-walkthrough[data-static="false"] .brew-walk-layout{min-height:260svh}
-  .brew-walkthrough[data-static="false"] .brew-instructions{position:sticky;top:calc(var(--site-header-height) + clamp(250px,42svh,390px));display:grid;background:var(--brand-espresso)}
-  .brew-walkthrough[data-static="false"] .brew-instruction{grid-area:1/1;min-height:0;padding:22px 0 28px;justify-content:start;opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .brew-walkthrough[data-static="false"] .brew-instructions{position:sticky;top:calc(var(--site-header-height) + clamp(250px,42svh,390px));display:grid;align-content:center;min-height:calc(100svh - var(--site-header-height) - clamp(250px,42svh,390px));background:var(--brand-espresso)}
+  .brew-walkthrough[data-static="false"] .brew-instruction{grid-area:1/1;min-height:0;padding:20px 0;justify-content:start;opacity:0;pointer-events:none;transition:opacity .35s ease}
   .brew-walkthrough[data-static="false"] .brew-instruction.is-active{opacity:1;pointer-events:auto}
   .brew-walkthrough[data-static="false"] .brew-instruction .journey-number{font-size:24px;margin-bottom:10px}
   .brew-walkthrough[data-static="false"] .brew-instruction h2{font-size:28px;margin-bottom:12px}
@@ -513,6 +513,9 @@ header {
 .section-header header{position:relative}
 .mobile-nav[hidden],.overlay[hidden],.prepared-inquiry[hidden],[data-contact-share][hidden],.purchase-error[hidden],[data-brew-visual][hidden],[data-brew-panel][hidden]{display:none}
 .language-form{display:contents}
+.mobile-language{margin:6px 0 0}
+.mobile-language button{display:block;width:100%;background:none;border:0;padding:12px 0;font-size:14px;color:inherit;text-align:left;letter-spacing:.04em}
+@media(max-width:1250px){.header-actions .language-button{display:none}}
 a.cart-button{display:inline-block;line-height:1}
 .purchase-error{color:var(--brand-copper);font-size:13px;margin-top:10px}
 .cart-page .cart-page-panel{width:min(640px,100%);height:auto;margin:30px 0 0;padding:0;background:none;overflow:visible}

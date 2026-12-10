@@ -23,6 +23,10 @@
   </div>
   <nav id="mobile-menu" class="mobile-nav" aria-label="{{ 'general.nav_mobile' | t }}" hidden>
     {% render 'nav-links', menu: menu %}
+    {%- form 'localization', class: 'mobile-language' -%}
+      <input type="hidden" name="language_code" value="{{ other_language }}">
+      <button type="submit" lang="{{ other_language }}">{{ 'general.language_name_other' | t }}</button>
+    {%- endform -%}
   </nav>
 </header>
 
