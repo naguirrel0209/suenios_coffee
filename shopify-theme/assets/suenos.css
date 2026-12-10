@@ -156,7 +156,7 @@
   .brew-calculator{grid-template-columns:1fr;gap:20px}.brew-calculator input{max-width:none}
   .brew-results{gap:12px}.brew-results strong{font-size:26px}.brew-results span{font-size:8px;line-height:1.7;letter-spacing:.08em}
   .brew-walk-toolbar{align-items:start;flex-direction:column;gap:12px}
-  .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
+  .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;padding-top:20px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
   .brew-art{max-width:100%;width:auto;max-height:345px}.brew-film{max-height:345px}.brew-visual>.eyebrow{font-size:8px;padding:5px 0 12px}
   .brew-instruction{min-height:63svh;padding:40px 0}.brew-instruction h2{font-size:34px}.brew-instruction p{font-size:14px}
   .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
