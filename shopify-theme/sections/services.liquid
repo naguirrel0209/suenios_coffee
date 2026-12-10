@@ -13,7 +13,7 @@
         <h3>{{ parts[1] }}</h3>
         <p>{{ key | append: '_text' | t }}</p>
         <div class="service-price">{{ parts[2] }} <small>USD · {{ key | append: '_unit' | t }}</small></div>
-        <a class="text-link" href="{% render 'suenos-url', key: 'contact', query: query %}">{{ 'hospitality.service_link' | t }} ↗</a>
+        <a class="text-link" href="{% render 'suenos-url', key: 'contact', query: query %}">{{ 'hospitality.service_link' | t }} ↗︎</a>
       </article>
     {%- endfor -%}
   </div>

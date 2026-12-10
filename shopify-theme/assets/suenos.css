@@ -540,3 +540,33 @@ a.cart-button{display:inline-block;line-height:1}
   #main-content > .shopify-section:has(+ .shopify-section > .closing) > .experiences { padding-bottom: 52.475px; }
   #main-content > .shopify-section:has(> .experiences) + .shopify-section > .closing { padding-top: 57.475px; }
 }
+
+/* ---- Ajustes en teléfono: recorrido del grano y métodos de prensa y espresso ---- */
+.journey-total,.brew-step-total,.brew-scroll-cue{display:none}
+.brew-french{--film-r:1.3333}.brew-espresso{--film-r:1}
+@media(max-width:700px){
+  .journey-stage{height:40svh;min-height:240px;max-height:360px;padding-top:14px;border-bottom:0}
+  .journey-scene{position:relative}
+  .journey-art{position:absolute;inset:0;width:100%;height:100%;max-height:none}
+  .journey-caption{min-height:0;padding:16px 0 14px}
+  .journey-track{width:100%;margin:0}
+  .journey-number{font:600 9px var(--font-body);letter-spacing:.16em;color:var(--brand-copper);margin-bottom:10px}
+  .journey-total{display:inline;color:var(--brand-sand);opacity:.65}
+  .journey-chapter .eyebrow{margin-bottom:12px}
+  .journey-chapter h2{font-size:30px;line-height:1.15;margin-bottom:14px}
+  .journey-chapter p{font-size:14px;line-height:1.65;font-weight:300;margin-bottom:22px}
+  .coffee-journey[data-static="false"] .journey-chapter{min-height:60svh;padding:44px 0 56px}
+
+  .brew-film video,.brew-film img{border-radius:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .brew-walkthrough[data-static="false"]{--brew-visual-h:min(calc(100vw / var(--film-r,1.3333)),calc(100svh - var(--site-header-height) - 260px))}
+  .brew-walkthrough[data-static="false"] .brew-visual{width:100vw;margin-left:calc(50% - 50vw);height:calc(var(--brew-visual-h) + 12px);min-height:0;max-height:none;padding:12px 0 0;border-bottom:0}
+  .brew-walkthrough[data-static="false"] .brew-film,.brew-walkthrough[data-static="false"] .brew-art{height:var(--brew-visual-h);max-height:none}
+  .brew-walkthrough[data-static="false"] .brew-visual>.eyebrow{display:none}
+  .brew-walkthrough[data-static="false"] .brew-instructions{top:calc(var(--site-header-height) + var(--brew-visual-h) + 12px);min-height:calc(100svh - var(--site-header-height) - var(--brew-visual-h) - 12px);align-content:start;padding-top:18px}
+  .brew-walkthrough[data-static="false"] .brew-instruction{padding:0}
+  .brew-walkthrough[data-static="false"] .brew-instruction .journey-number{font:600 9px var(--font-body);letter-spacing:.16em;margin-bottom:10px}
+  .brew-walkthrough[data-static="false"] .brew-step-total{display:inline;color:var(--brand-sand);opacity:.65}
+  .brew-walkthrough[data-static="false"] .brew-instruction h2{font:500 26px/1.15 var(--font-display);margin:0 0 10px}
+  .brew-walkthrough[data-static="false"] .brew-instruction p{font-size:14px;line-height:1.65;font-weight:300;margin:0}
+  .brew-walkthrough[data-static="false"] .brew-scroll-cue{display:flex;grid-area:2/1;margin-top:18px}
+}

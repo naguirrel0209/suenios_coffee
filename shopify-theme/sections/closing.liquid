@@ -3,15 +3,15 @@
   {%- case variant -%}
     {%- when 'product' -%}
       <h2>{{ 'product.closing_title_html' | t }}</h2>
-      <a class="button dark" href="{% render 'suenos-url', key: 'brew' %}">{{ 'product.closing_link' | t }} ↗</a>
+      <a class="button dark" href="{% render 'suenos-url', key: 'brew' %}">{{ 'product.closing_link' | t }} ↗︎</a>
     {%- when 'brew' -%}
       <h2>{{ 'brew.closing_title_html' | t }}</h2>
-      <a class="button dark" href="{% render 'suenos-url', key: 'shop' %}">{{ 'brew.closing_link' | t }} ↗</a>
+      <a class="button dark" href="{% render 'suenos-url', key: 'shop' %}">{{ 'brew.closing_link' | t }} ↗︎</a>
     {%- else -%}
       <span class="eyebrow">{{ 'home.closing_eyebrow' | t }}</span>
       <h2>{{ 'home.closing_title_html' | t }}</h2>
       <p>{{ 'home.closing_text' | t }}</p>
-      <a class="button dark" href="{{ settings.instagram_url }}" target="_blank" rel="noopener noreferrer">{{ settings.instagram_handle }} ↗</a>
+      <a class="button dark" href="{{ settings.instagram_url }}" target="_blank" rel="noopener noreferrer">{{ settings.instagram_handle }} ↗︎</a>
   {%- endcase -%}
 </section>
 

@@ -39,11 +39,11 @@
       <div><span>{{ 'cart.subtotal' | t }}</span><strong>{{ cart.items_subtotal_price | money_with_currency }}</strong></div>
       <p>{{ 'cart.notice' | t }}</p>
       <form action="{{ routes.cart_url }}" method="post">
-        <button type="submit" name="checkout" class="button dark wide">{{ 'cart.checkout' | t }} ↗</button>
+        <button type="submit" name="checkout" class="button dark wide">{{ 'cart.checkout' | t }} ↗︎</button>
       </form>
       {%- assign subtotal = cart.items_subtotal_price | money_with_currency | strip_html -%}
       {%- capture message -%}{{ 'cart.whatsapp_message' | t: items: whatsapp_items, subtotal: subtotal }}{%- endcapture -%}
-      <a class="button outline-dark wide" href="https://wa.me/{{ settings.whatsapp_number }}?text={{ message | strip_html | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener noreferrer">{{ 'cart.whatsapp' | t }} ↗</a>
+      <a class="button outline-dark wide" href="https://wa.me/{{ settings.whatsapp_number }}?text={{ message | strip_html | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener noreferrer">{{ 'cart.whatsapp' | t }} ↗︎</a>
     </div>
   {%- endif -%}
 </div>

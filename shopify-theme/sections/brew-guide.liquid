@@ -35,7 +35,7 @@
         <button type="button" role="tab" id="tab-{{ method }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="brew-panel-{{ method }}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}"{% if forloop.first %} class="selected"{% endif %} data-brew-tab="{{ method }}">
           <span>0{{ forloop.index }} / {{ 'brew.method' | t }}</span>
           <strong>{{ name_key | t }}</strong>
-          <small><span data-state-selected{% unless forloop.first %} hidden{% endunless %}>{{ 'brew.selected' | t }}</span><span data-state-explore{% if forloop.first %} hidden{% endif %}>{{ 'brew.explore' | t }}</span> ↗</small>
+          <small><span data-state-selected{% unless forloop.first %} hidden{% endunless %}>{{ 'brew.selected' | t }}</span><span data-state-explore{% if forloop.first %} hidden{% endif %}>{{ 'brew.explore' | t }}</span> ↗︎</small>
         </button>
       {%- endfor -%}
     </div>
@@ -121,9 +121,10 @@
             {%- endif -%}
             <span class="eyebrow light">{{ prefix | append: '.name' | t }} · SUEÑOS COFFEE</span></div>
           <div class="brew-instructions">
+            <span class="v60-scroll-cue brew-scroll-cue" aria-hidden="true">{{ 'brew.scroll_cue' | t }} <span>↓</span></span>
             {%- for n in (1..4) -%}
               {%- assign step = prefix | append: '.step' | append: n -%}
-              <article class="brew-instruction"><span class="journey-number">0{{ n }}</span><h2>{{ step | append: '_title' | t }}</h2><p>{{ step | append: '_text' | t }}</p></article>
+              <article class="brew-instruction"><span class="journey-number">0{{ n }} <span class="brew-step-total" aria-hidden="true">/ 04</span></span><h2>{{ step | append: '_title' | t }}</h2><p>{{ step | append: '_text' | t }}</p></article>
             {%- endfor -%}
           </div>
         </div>
