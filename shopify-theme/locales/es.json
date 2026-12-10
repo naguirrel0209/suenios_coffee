@@ -48,7 +48,7 @@
     "canisters": "Frascos",
     "add": "AGREGAR AL CARRITO",
     "sold_out": "AGOTADO",
-    "note": "Café en grano. Tu método nos ayuda a orientarte; no cambia la presentación. Sujeto a disponibilidad.",
+    "note": "Elige tu café en grano o molido para tu método. Sujeto a disponibilidad.",
     "error": "No pudimos agregar el café al carrito. Inténtalo de nuevo."
   },
   "cart": {
@@ -131,7 +131,7 @@
     "title_html": "Encuentra tu próximo <em>café.</em>",
     "region_title_html": "Las expresiones de <em>{{ region }}.</em>",
     "text": "Explora cada origen, su proceso y las notas que aparecen en su empaque.",
-    "note": "Información según el empaque. Consulta disponibilidad y precio de cada selección.",
+    "note": "Información según el empaque. Sujeto a disponibilidad.",
     "price_inquiry": "Precio por consulta",
     "view": "Ver ficha",
     "view_aria": "Ver ficha de {{ title }}",
@@ -230,7 +230,7 @@
     "signature_text": "Un concepto sensorial de café diseñado para tu negocio.",
     "partner_unit": "desde · por mes",
     "partner_text": "Seguimiento y calibración para acompañar a tu equipo.",
-    "note": "Precios iniciales en USD. Alcance por propuesta. Café, equipo y producción externa se cotizan por separado. Suministro recurrente sujeto a volumen y disponibilidad."
+    "note": "Alcance por propuesta. Café, equipo y producción externa se cotizan por separado. Suministro recurrente sujeto a volumen y disponibilidad."
   },
   "contact": {
     "eyebrow": "ESTAMOS PARA ACOMPAÑARTE",

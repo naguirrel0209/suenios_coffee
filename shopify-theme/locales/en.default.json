@@ -48,7 +48,7 @@
     "canisters": "Canisters",
     "add": "ADD TO CART",
     "sold_out": "SOLD OUT",
-    "note": "Whole bean coffee. Your method helps us guide you; it does not change the product. Subject to availability.",
+    "note": "Choose whole bean or ground for your brew method. Subject to availability.",
     "error": "We could not add the coffee to your cart. Please try again."
   },
   "cart": {
@@ -131,7 +131,7 @@
     "title_html": "Find your next <em>coffee.</em>",
     "region_title_html": "Expressions of <em>{{ region }}.</em>",
     "text": "Explore each origin, its process and the notes on its packaging.",
-    "note": "Information from the packaging. Ask about availability and pricing for each selection.",
+    "note": "Information from the packaging. Subject to availability.",
     "price_inquiry": "Price on inquiry",
     "view": "View details",
     "view_aria": "View {{ title }} details",
@@ -230,7 +230,7 @@
     "signature_text": "A sensory coffee concept designed around your business.",
     "partner_unit": "from · per month",
     "partner_text": "Ongoing follow-up and calibration to support your team.",
-    "note": "Starting prices in USD. Scope by proposal. Coffee, equipment and external production are quoted separately. Recurring supply depends on volume and availability."
+    "note": "Scope by proposal. Coffee, equipment and external production are quoted separately. Recurring supply depends on volume and availability."
   },
   "contact": {
     "eyebrow": "WE ARE HERE TO HELP",
