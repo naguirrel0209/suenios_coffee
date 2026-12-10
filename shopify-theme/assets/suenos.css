@@ -161,6 +161,12 @@
   .brew-instruction{min-height:63svh;padding:40px 0}.brew-instruction h2{font-size:34px}.brew-instruction p{font-size:14px}
   .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
   .brew-walkthrough[data-static="true"] .brew-instruction{min-height:0;padding:35px 0}
+  .brew-walkthrough[data-static="false"] .brew-walk-layout{min-height:260svh}
+  .brew-walkthrough[data-static="false"] .brew-instructions{position:sticky;top:calc(var(--site-header-height) + clamp(250px,42svh,390px));display:grid;background:var(--brand-espresso)}
+  .brew-walkthrough[data-static="false"] .brew-instruction{grid-area:1/1;min-height:0;padding:22px 0 28px;justify-content:start;opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .brew-walkthrough[data-static="false"] .brew-instruction.is-active{opacity:1;pointer-events:auto}
+  .brew-walkthrough[data-static="false"] .brew-instruction .journey-number{font-size:24px;margin-bottom:10px}
+  .brew-walkthrough[data-static="false"] .brew-instruction h2{font-size:28px;margin-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){.brew-instruction{min-height:300px}}
 @media(prefers-reduced-motion:reduce) and (max-width:700px){.brew-visual{position:relative;top:0}.brew-instruction{min-height:0;padding:35px 0}}
