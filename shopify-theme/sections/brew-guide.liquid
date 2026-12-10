@@ -95,7 +95,7 @@
       <section class="brew-walkthrough brew-{{ method }}" data-brew-walkthrough="{{ method }}" aria-label="{{ 'brew.walk_aria' | t }}">
         <div class="brew-walk-toolbar"><span class="eyebrow light">{{ 'brew.walk_toolbar' | t }}</span><button class="journey-toggle" type="button" aria-pressed="false" data-motion-toggle>{{ 'general.motion_off' | t }}</button></div>
         <div class="brew-walk-layout">
-          <div class="brew-visual">
+          <div class="brew-sticky"><div class="brew-visual">
             {%- liquid
               if method == 'french'
                 assign film_src = french_src
@@ -126,7 +126,7 @@
               {%- assign step = prefix | append: '.step' | append: n -%}
               <article class="brew-instruction"><span class="journey-number">0{{ n }} <span class="brew-step-total" aria-hidden="true">/ 04</span></span><h2>{{ step | append: '_title' | t }}</h2><p>{{ step | append: '_text' | t }}</p></article>
             {%- endfor -%}
-          </div>
+          </div></div>
         </div>
       </section>
     </div>

@@ -570,3 +570,12 @@ a.cart-button{display:inline-block;line-height:1}
   .brew-walkthrough[data-static="false"] .brew-instruction p{font-size:14px;line-height:1.65;font-weight:300;margin:0}
   .brew-walkthrough[data-static="false"] .brew-scroll-cue{display:flex;grid-area:2/1;margin-top:18px}
 }
+
+/* ---- Prensa y espresso en teléfono: video y paso centrados como un bloque ---- */
+.brew-sticky{display:contents}
+@media(max-width:700px){
+  .brew-walkthrough[data-static="false"]{--brew-visual-h:min(calc(100vw / var(--film-r,1.3333)),calc(100svh - var(--site-header-height) - 250px))}
+  .brew-walkthrough[data-static="false"] .brew-sticky{position:sticky;top:var(--site-header-height);height:calc(100svh - var(--site-header-height));display:flex;flex-direction:column;justify-content:center;gap:20px}
+  .brew-walkthrough[data-static="false"] .brew-visual{position:relative;top:auto;flex:none;height:var(--brew-visual-h);padding:0}
+  .brew-walkthrough[data-static="false"] .brew-instructions{position:relative;top:auto;min-height:170px;padding-top:0;align-content:start}
+}
