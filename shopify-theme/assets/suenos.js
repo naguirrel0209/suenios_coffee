@@ -297,7 +297,11 @@
       const values = journeyFrame(progress, compactQuery.matches);
       parts.forEach(node => apply(node, values[node.dataset.motion]));
       particles.forEach((node, i) => apply(node, isStatic ? {opacity: 0} : particleFrame(progress, i)));
+      // En teléfono el capítulo actual queda fijo bajo la escena, como en los métodos.
+      const current = Math.round(progress * (copies.length - 1));
       copies.forEach((node, i) => {
+        node.classList.toggle('is-active', i === current);
+        if (compactQuery.matches) {node.style.removeProperty('opacity'); node.style.removeProperty('transform'); return;}
         const distance = Math.abs(progress - i / 2);
         apply(node, isStatic ? {opacity: 1, transform: 'none'} : {opacity: 1 - clamp((distance - .12) / .48) * .58, transform: `translateY(${Math.min(distance, .5) * 18}px)`});
       });
