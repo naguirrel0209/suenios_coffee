@@ -4,6 +4,47 @@
       "type": "main-product",
       "settings": {}
     },
+    "origin_story": {
+      "type": "origin-story",
+      "blocks": {
+        "antigua": {
+          "type": "origin",
+          "settings": {
+            "region": "Antigua",
+            "image": "shopify://shop_images/finca_antigua.jpg",
+            "title": "",
+            "text": ""
+          }
+        },
+        "huehuetenango": {
+          "type": "origin",
+          "settings": {
+            "region": "Huehuetenango",
+            "image": "shopify://shop_images/finca_huehue.jpg",
+            "title": "",
+            "text": ""
+          }
+        },
+        "acatenango": {
+          "type": "origin",
+          "settings": {
+            "region": "Acatenango",
+            "image": "shopify://shop_images/finca_acatenango.jpg",
+            "title": "",
+            "text": ""
+          }
+        }
+      },
+      "block_order": ["antigua", "huehuetenango", "acatenango"],
+      "settings": {}
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {
+        "collection": "",
+        "limit": 3
+      }
+    },
     "closing": {
       "type": "closing",
       "settings": {
@@ -13,6 +54,8 @@
   },
   "order": [
     "main",
+    "origin_story",
+    "recommendations",
     "closing"
   ]
 }

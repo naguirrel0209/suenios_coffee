@@ -162,7 +162,19 @@
     "photos": "Packaging photos",
     "show_photo": "Show photo {{ index }} of {{ title }}",
     "closing_title_html": "Make it your <em>ritual.</em>",
-    "closing_link": "EXPLORE THE BREW GUIDE"
+    "closing_link": "EXPLORE THE BREW GUIDE",
+    "story_eyebrow": "{{ region }}, GUATEMALA",
+    "story_antigua_title_html": "A valley among <em>volcanoes.</em>",
+    "story_antigua_text": "Antigua rests between the Agua, Fuego and Acatenango volcanoes. Volcanic soil, cool nights and centuries of coffee tradition give balanced, sweet cups, like the colonial city that gives them their name.",
+    "story_antigua_alt": "Coffee farm with a colonial house at the foot of a volcano in Antigua, Guatemala",
+    "story_huehuetenango_title_html": "Coffee in the <em>highlands.</em>",
+    "story_huehuetenango_text": "In the Cuchumatanes mountains, near the border with Mexico, warm winds make it possible to grow coffee at high altitude. Small producers tend each harvest in one of Guatemala's highest and most remote regions.",
+    "story_huehuetenango_alt": "Coffee farm in the mountains of Huehuetenango, with coffee drying on the patio",
+    "story_acatenango_title_html": "Volcanic <em>roots.</em>",
+    "story_acatenango_text": "In the shadow of the Acatenango volcano, ash from neighboring Fuego enriches the soil. Producing families work these slopes with a tradition passed down from generation to generation.",
+    "story_acatenango_alt": "Coffee farm on the slopes of Acatenango, Guatemala",
+    "recommend_title_html": "You may also <em>like.</em>",
+    "recommend_link": "SEE ALL COFFEE"
   },
   "origins": {
     "hero_eyebrow": "GUATEMALA · SIGNATURE ORIGIN",

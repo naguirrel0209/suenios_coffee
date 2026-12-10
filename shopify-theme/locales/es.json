@@ -162,7 +162,19 @@
     "photos": "Fotos del empaque",
     "show_photo": "Ver foto {{ index }} de {{ title }}",
     "closing_title_html": "Hazlo tu <em>ritual.</em>",
-    "closing_link": "EXPLORA LA PREPARACIÓN"
+    "closing_link": "EXPLORA LA PREPARACIÓN",
+    "story_eyebrow": "{{ region }}, GUATEMALA",
+    "story_antigua_title_html": "Un valle entre <em>volcanes.</em>",
+    "story_antigua_text": "Antigua descansa entre los volcanes de Agua, Fuego y Acatenango. Su suelo volcánico, sus noches frescas y siglos de tradición cafetalera dan tazas equilibradas y dulces, como la ciudad colonial que les da nombre.",
+    "story_antigua_alt": "Finca cafetalera con casa colonial al pie de un volcán en Antigua, Guatemala",
+    "story_huehuetenango_title_html": "Café en las <em>alturas.</em>",
+    "story_huehuetenango_text": "En las montañas de los Cuchumatanes, cerca de la frontera con México, los vientos cálidos permiten cultivar café a gran altitud. Pequeños productores cuidan cada cosecha en una de las regiones más altas y remotas de Guatemala.",
+    "story_huehuetenango_alt": "Finca cafetalera en las montañas de Huehuetenango, con café secándose en el patio",
+    "story_acatenango_title_html": "Raíces <em>volcánicas.</em>",
+    "story_acatenango_text": "A la sombra del volcán de Acatenango, la ceniza del vecino volcán de Fuego enriquece la tierra. Familias productoras trabajan estas laderas con una tradición que pasa de generación en generación.",
+    "story_acatenango_alt": "Finca cafetalera en las laderas de Acatenango, Guatemala",
+    "recommend_title_html": "También te puede <em>gustar.</em>",
+    "recommend_link": "VER TODO EL CAFÉ"
   },
   "origins": {
     "hero_eyebrow": "GUATEMALA · ORIGEN INSIGNIA",
