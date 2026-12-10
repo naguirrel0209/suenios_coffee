@@ -3,7 +3,8 @@
     "hero": {
       "type": "hero",
       "settings": {
-        "image": "shopify://shop_images/portada.jpg"
+        "image": "shopify://shop_images/portada.jpg",
+        "video": "shopify://files/videos/video_portada.mp4"
       }
     },
     "journey": {

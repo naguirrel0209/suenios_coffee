@@ -13,9 +13,21 @@
     </div>
     <div class="hero-foot"><span>{{ 'general.route' | t }}</span><span>{{ 'home.hero_foot' | t }}</span></div>
   </div>
-  <div class="hero-image{% if section.settings.image != blank %} hero-image--landscape{% endif %}">
-    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', fallback_width: 1024, fallback_height: 1536, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
-    {%- if section.settings.image == blank -%}<span class="vertical">{{ 'home.hero_vertical' | t }}</span>{%- endif -%}
+  <div class="hero-image{% if section.settings.video != blank %} hero-image--video{% elsif section.settings.image != blank %} hero-image--landscape{% endif %}">
+    {%- if section.settings.video != blank -%}
+      {%- assign video_label = 'home.hero_video_label' | t -%}
+      <suenos-hero-video class="hero-video">
+        {{ section.settings.video | video_tag: autoplay: false, loop: true, muted: true, controls: true, preload: 'metadata', image_size: '900x', class: 'hero-cover-video', aria-label: video_label }}
+        <div class="hero-video-still" aria-hidden="true">
+          {%- assign still_image = section.settings.image | default: section.settings.video.preview_image -%}
+          {% render 'theme-image', image: still_image, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
+        </div>
+      </suenos-hero-video>
+      <script src="{{ 'hero-video.js' | asset_url }}" defer></script>
+    {%- else -%}
+      {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', fallback_width: 1024, fallback_height: 1536, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
+      {%- if section.settings.image == blank -%}<span class="vertical">{{ 'home.hero_vertical' | t }}</span>{%- endif -%}
+    {%- endif -%}
   </div>
 </section>
 
@@ -25,6 +37,7 @@
   "name": "Portada",
   "tag": "div",
   "settings": [
+    { "type": "video", "id": "video", "label": "Video de portada", "info": "Tiene prioridad sobre la imagen. Reproducción sin sonido, en bucle y con controles." },
     { "type": "image_picker", "id": "image", "label": "Imagen", "info": "Vacío: frasco Acatenango lavado de 250 g." }
   ],
   "presets": [{ "name": "Portada" }]
