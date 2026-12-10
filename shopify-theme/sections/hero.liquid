@@ -1,26 +1,43 @@
 {%- assign alt = 'home.hero_alt' | t -%}
+{%- if section.settings.image != blank -%}
+  {%- assign alt = 'photos.cover_alt' | t -%}
+{%- endif -%}
 <section class="hero">
   <div class="hero-copy">
     <span class="eyebrow light">{{ 'home.hero_eyebrow' | t }}</span>
     <h1>{{ 'home.hero_title_html' | t }}</h1>
     <p>{{ 'home.hero_text' | t }}</p>
     <div class="button-row">
-      <a class="button ivory" href="{% render 'suenos-url', key: 'shop' %}">{{ 'home.hero_shop' | t }} ↗</a>
-      <a class="button outline-light" href="{% render 'suenos-url', key: 'hospitality' %}">{{ 'home.hero_hospitality' | t }} ↗</a>
+      <a class="button ivory" href="{% render 'suenos-url', key: 'shop' %}">{{ 'home.hero_shop' | t }} ↗︎</a>
+      <a class="button outline-light" href="{% render 'suenos-url', key: 'hospitality' %}">{{ 'home.hero_hospitality' | t }} ↗︎</a>
     </div>
     <div class="hero-foot"><span>{{ 'general.route' | t }}</span><span>{{ 'home.hero_foot' | t }}</span></div>
   </div>
-  <div class="hero-image">
-    {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', alt: alt, priority: true, sizes: '(max-width: 900px) 100vw, 50vw' %}
-    <span class="vertical">{{ 'home.hero_vertical' | t }}</span>
+  <div class="hero-image{% if section.settings.video != blank %} hero-image--video{% elsif section.settings.image != blank %} hero-image--landscape{% endif %}">
+    {%- if section.settings.video != blank -%}
+      {%- assign video_label = 'home.hero_video_label' | t -%}
+      <suenos-hero-video class="hero-video">
+        {{ section.settings.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, preload: 'auto', image_size: '900x', class: 'hero-cover-video', aria-label: video_label }}
+        <div class="hero-video-still" aria-hidden="true">
+          {%- assign still_image = section.settings.image | default: section.settings.video.preview_image -%}
+          {% render 'theme-image', image: still_image, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
+        </div>
+      </suenos-hero-video>
+      <script src="{{ 'hero-video.js' | asset_url }}" defer></script>
+    {%- else -%}
+      {% render 'theme-image', image: section.settings.image, fallback: 'acatenango-lavado-250g.jpeg', fallback_width: 1024, fallback_height: 1536, alt: alt, priority: true, sizes: '(max-width: 700px) 100vw, 50vw' %}
+      {%- if section.settings.image == blank -%}<span class="vertical">{{ 'home.hero_vertical' | t }}</span>{%- endif -%}
+    {%- endif -%}
   </div>
 </section>
+
 
 {% schema %}
 {
   "name": "Portada",
   "tag": "div",
   "settings": [
+    { "type": "video", "id": "video", "label": "Video de portada", "info": "Tiene prioridad sobre la imagen. Se reproduce solo, sin sonido, en bucle y sin controles, como un GIF." },
     { "type": "image_picker", "id": "image", "label": "Imagen", "info": "Vacío: frasco Acatenango lavado de 250 g." }
   ],
   "presets": [{ "name": "Portada" }]

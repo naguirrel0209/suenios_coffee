@@ -7,7 +7,7 @@
     <a href="{{ link.url }}"{% if link.current or link.child_active %} class="active" aria-current="page"{% endif %}>{{ link.title | escape }}</a>
   {%- endfor -%}
 {%- else -%}
-  {%- assign keys = 'shop,acatenango,story,origins,brew,hospitality,contact' | split: ',' -%}
+  {%- assign keys = 'shop,acatenango,story,brew,hospitality,contact' | split: ',' -%}
   {%- for key in keys -%}
     {%- capture url %}{% render 'suenos-url', key: key %}{% endcapture -%}
     {%- assign current = false -%}

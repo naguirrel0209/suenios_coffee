@@ -4,6 +4,14 @@ Versión en Liquid del sitio React/Vite de este repositorio. Conserva diseño, t
 
 El sitio React sigue intacto en `src/` para Vercel.
 
+## Fotografías de origen
+
+La sección **Portada** admite un video alojado en Shopify. El archivo original del lote del 9 de diciembre está en `media/portada/videos/video-portada.mp4`; en Archivos de Shopify se llama `video_portada.mp4`. El selector **Video de portada** tiene prioridad sobre la imagen, que se conserva como respaldo para errores y movimiento reducido. El video se reproduce sin sonido y en bucle, con controles nativos; móvil conserva su proporción vertical 9:16. `assets/hero-video.js` controla la preferencia de movimiento y la pausa al ocultar la pestaña. Al instalarlo en otra tienda, subir el video y volver a seleccionarlo.
+
+El lote del 9 de diciembre de 2026 incorpora las cinco imágenes facilitadas por el usuario, almacenadas en Archivos de Shopify. La portada usa `portada.jpg`; la galería del inicio combina `vista_volcan.jpg`, `fruto_acatenango.jpg` y `noche_volcan.jpg`; el editorial y los bloques de historia usan `finca_acatenango.jpg`. Orígenes, Nuestra historia y la colección Acatenango también tienen imágenes seleccionadas en sus plantillas.
+
+Las selecciones `shopify://shop_images/...` se pueden cambiar con los selectores del editor. Al instalar el tema en otra tienda, hay que subir las imágenes y volver a seleccionarlas. `assets/origin-photos.css` contiene los estilos de este lote y `DESIGN.md` registra el sistema visual existente. Las nuevas descripciones y los pies de foto tienen versiones ES/EN. Este lote se guarda en el tema personalizado de Shopify; el prototipo React conserva su estado anterior.
+
 ## Estructura
 
 | Carpeta | Contenido |

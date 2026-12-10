@@ -17,11 +17,11 @@
       {%- for target in targets -%}
         {%- assign prefix = 'journey.chapter' | append: forloop.index -%}
         <article class="journey-chapter">
-          <span class="journey-number" aria-hidden="true">0{{ forloop.index }}</span>
+          <span class="journey-number" aria-hidden="true">0{{ forloop.index }} <span class="journey-total">/ 03</span></span>
           <span class="eyebrow light">{{ prefix | append: '_label' | t }}</span>
           <h2>{{ prefix | append: '_title_html' | t }}</h2>
           <p>{{ prefix | append: '_text' | t }}</p>
-          <a class="text-link" href="{% render 'suenos-url', key: target %}">{{ prefix | append: '_link' | t }} ↗</a>
+          <a class="text-link" href="{% render 'suenos-url', key: target %}">{{ prefix | append: '_link' | t }} ↗︎</a>
         </article>
       {%- endfor -%}
     </div>

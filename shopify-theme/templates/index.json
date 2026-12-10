@@ -2,7 +2,10 @@
   "sections": {
     "hero": {
       "type": "hero",
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/portada.jpg",
+        "video": "shopify://files/videos/video_portada.mp4"
+      }
     },
     "journey": {
       "type": "coffee-journey",
@@ -22,7 +25,9 @@
     },
     "editorial": {
       "type": "editorial",
-      "settings": {}
+      "settings": {
+        "image": "shopify://shop_images/finca_acatenango.jpg"
+      }
     },
     "experiences": {
       "type": "experiences",
@@ -33,12 +38,45 @@
       "settings": {
         "variant": "home"
       }
+    },
+    "landscapes": {
+      "type": "origin-gallery",
+      "blocks": {
+        "volcano": {
+          "type": "landscape",
+          "settings": {
+            "image": "shopify://shop_images/vista_volcan.jpg",
+            "scene": "volcano"
+          }
+        },
+        "fruit": {
+          "type": "landscape",
+          "settings": {
+            "image": "shopify://shop_images/fruto_acatenango.jpg",
+            "scene": "fruit"
+          }
+        },
+        "night": {
+          "type": "landscape",
+          "settings": {
+            "image": "shopify://shop_images/noche_volcan.jpg",
+            "scene": "night"
+          }
+        }
+      },
+      "block_order": [
+        "volcano",
+        "fruit",
+        "night"
+      ],
+      "settings": {}
     }
   },
   "order": [
     "hero",
     "journey",
     "world",
+    "landscapes",
     "feature",
     "catalog",
     "editorial",

@@ -1,5 +1,7 @@
 # Recursos de animación
 
+El video suministrado para la portada de Shopify se conserva en [portada/](portada/README.md), con el original en `media/portada/videos/video-portada.mp4`.
+
 Cada método reúne sus fuentes, exportaciones y controles de calidad. Las rutas de esta tabla parten de la raíz del repositorio.
 
 | Método | Editable | Vista previa | Documentación y rangos |

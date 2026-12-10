@@ -8,6 +8,7 @@
     "menu_close": "Cerrar menú",
     "switch_language": "Cambiar a inglés",
     "language_code_other": "EN",
+    "language_name_other": "English",
     "cart_open": "Abrir carrito, {{ count }} productos",
     "announcement": "GUATEMALA EN EL ORIGEN. INTENCIÓN EN CADA TAZA.",
     "route": "GUATEMALA → DALLAS",
@@ -102,7 +103,8 @@
     "editorial_alt": "Cafetales y paisaje de Acatenango, Guatemala",
     "closing_eyebrow": "UNA MESA, UNA CONVERSACIÓN",
     "closing_title_html": "El buen café se <em>comparte.</em>",
-    "closing_text": "Conoce Sueños y conversemos sobre tu próxima taza en Dallas."
+    "closing_text": "Conoce Sueños y conversemos sobre tu próxima taza en Dallas.",
+    "hero_video_label": "Video de portada de Sueños Coffee"
   },
   "journey": {
     "aria": "Del origen a tu ritual diario de café",
@@ -218,6 +220,7 @@
     "services_eyebrow": "UN SERVICIO CON INTENCIÓN",
     "services_title_html": "Tu siguiente <em>capítulo.</em>",
     "service_label": "CONSULTING",
+    "coming_soon": "Próximamente",
     "service_link": "SOLICITAR PROPUESTA",
     "audit_unit": "por ubicación",
     "audit_text": "Diagnóstico de tu servicio de café y una hoja de ruta para mejorarlo.",
@@ -349,5 +352,17 @@
     "contact_faq": "Contacto y preguntas",
     "copyright": "SUEÑOS COFFEE BY DEAUTOR",
     "tagline": "CON INTENCIÓN, DESDE GUATEMALA"
+  },
+  "photos": {
+    "cover_alt": "Frutos de café y cafetales verdes bajo los volcanes de Guatemala",
+    "farm_alt": "Cafetales, personas cosechando y un paisaje volcánico",
+    "volcano_alt": "Cumbres volcánicas sobre las nubes con luz cálida de la mañana",
+    "fruit_alt": "Frutos rojos de café con volcanes al fondo",
+    "night_alt": "Un volcán iluminado bajo un cielo nocturno lleno de estrellas",
+    "gallery_eyebrow": "GUATEMALA · UN PAISAJE POR DESCUBRIR",
+    "gallery_title": "Donde comienza la historia.",
+    "volcano_caption": "Entre volcanes.",
+    "fruit_caption": "El fruto del café.",
+    "night_caption": "Al caer la noche."
   }
 }

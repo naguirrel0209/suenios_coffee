@@ -5,16 +5,20 @@
   @param {string} alt - Texto alternativo.
   @param {boolean} [priority] - Carga inmediata.
   @param {string} [sizes] - Atributo sizes.
+  @param {number} [fallback_width] - Ancho original del recurso incluido.
+  @param {number} [fallback_height] - Alto original del recurso incluido.
 {%- enddoc -%}
 {%- liquid
   assign loading = 'lazy'
+  assign fetch_priority = 'auto'
   if priority
     assign loading = 'eager'
+    assign fetch_priority = 'high'
   endif
   assign image_sizes = sizes | default: '100vw'
 -%}
 {%- if image != blank -%}
-  {{ image | image_url: width: 1800 | image_tag: widths: '480, 800, 1200, 1800', sizes: image_sizes, loading: loading, alt: alt }}
+  {{ image | image_url: width: 1800 | image_tag: widths: '390, 600, 864, 1200, 1800', sizes: image_sizes, loading: loading, fetchpriority: fetch_priority, alt: alt }}
 {%- else -%}
-  <img src="{{ fallback | asset_url }}" alt="{{ alt | escape }}" loading="{{ loading }}" decoding="async">
+  <img src="{{ fallback | asset_url }}" alt="{{ alt | escape }}" width="{{ fallback_width | default: 640 }}" height="{{ fallback_height | default: 480 }}" loading="{{ loading }}" fetchpriority="{{ fetch_priority }}" decoding="async">
 {%- endif -%}

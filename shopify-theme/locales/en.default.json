@@ -8,6 +8,7 @@
     "menu_close": "Close menu",
     "switch_language": "Switch to Spanish",
     "language_code_other": "ES",
+    "language_name_other": "Español",
     "cart_open": "Open cart, {{ count }} items",
     "announcement": "GUATEMALAN ROOTS. INTENTION IN EVERY CUP.",
     "route": "GUATEMALA → DALLAS",
@@ -102,7 +103,8 @@
     "editorial_alt": "Coffee fields and landscape of Acatenango, Guatemala",
     "closing_eyebrow": "A TABLE, A CONVERSATION",
     "closing_title_html": "Good coffee is meant to be <em>shared.</em>",
-    "closing_text": "Meet Sueños and let’s talk about your next cup in Dallas."
+    "closing_text": "Meet Sueños and let’s talk about your next cup in Dallas.",
+    "hero_video_label": "Sueños Coffee cover video"
   },
   "journey": {
     "aria": "From origin to your daily coffee ritual",
@@ -218,6 +220,7 @@
     "services_eyebrow": "SERVICE WITH INTENTION",
     "services_title_html": "Your next <em>chapter.</em>",
     "service_label": "CONSULTING",
+    "coming_soon": "Coming Soon",
     "service_link": "REQUEST A PROPOSAL",
     "audit_unit": "per location",
     "audit_text": "An assessment of your coffee service and a roadmap for improvement.",
@@ -349,5 +352,17 @@
     "contact_faq": "Contact and FAQ",
     "copyright": "SUEÑOS COFFEE BY DEAUTOR",
     "tagline": "WITH INTENTION, FROM GUATEMALA"
+  },
+  "photos": {
+    "cover_alt": "Coffee cherries and green coffee fields beneath the volcanoes of Guatemala",
+    "farm_alt": "Coffee fields, harvesters and a volcanic landscape",
+    "volcano_alt": "Volcanic peaks above clouds in warm morning light",
+    "fruit_alt": "Ripe red coffee cherries with volcanoes in the background",
+    "night_alt": "A glowing volcano beneath a star-filled night sky",
+    "gallery_eyebrow": "GUATEMALA · A LANDSCAPE TO DISCOVER",
+    "gallery_title": "Where the story begins.",
+    "volcano_caption": "Between volcanoes.",
+    "fruit_caption": "The coffee fruit.",
+    "night_caption": "As night falls."
   }
 }

@@ -156,11 +156,17 @@
   .brew-calculator{grid-template-columns:1fr;gap:20px}.brew-calculator input{max-width:none}
   .brew-results{gap:12px}.brew-results strong{font-size:26px}.brew-results span{font-size:8px;line-height:1.7;letter-spacing:.08em}
   .brew-walk-toolbar{align-items:start;flex-direction:column;gap:12px}
-  .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
+  .brew-walk-layout{display:block}.brew-visual{top:var(--site-header-height);height:42svh;min-height:250px;max-height:390px;padding-top:20px;background:var(--brand-espresso);z-index:2;border-bottom:1px solid color-mix(in srgb, var(--brand-sand) 16%, transparent)}
   .brew-art{max-width:100%;width:auto;max-height:345px}.brew-film{max-height:345px}.brew-visual>.eyebrow{font-size:8px;padding:5px 0 12px}
   .brew-instruction{min-height:63svh;padding:40px 0}.brew-instruction h2{font-size:34px}.brew-instruction p{font-size:14px}
   .brew-walkthrough[data-static="true"] .brew-visual{position:relative;top:0}
   .brew-walkthrough[data-static="true"] .brew-instruction{min-height:0;padding:35px 0}
+  .brew-walkthrough[data-static="false"] .brew-walk-layout{min-height:260svh}
+  .brew-walkthrough[data-static="false"] .brew-instructions{position:sticky;top:calc(var(--site-header-height) + clamp(250px,42svh,390px));display:grid;align-content:center;min-height:calc(100svh - var(--site-header-height) - clamp(250px,42svh,390px));background:var(--brand-espresso)}
+  .brew-walkthrough[data-static="false"] .brew-instruction{grid-area:1/1;min-height:0;padding:20px 0;justify-content:start;opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .brew-walkthrough[data-static="false"] .brew-instruction.is-active{opacity:1;pointer-events:auto}
+  .brew-walkthrough[data-static="false"] .brew-instruction .journey-number{font-size:24px;margin-bottom:10px}
+  .brew-walkthrough[data-static="false"] .brew-instruction h2{font-size:28px;margin-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){.brew-instruction{min-height:300px}}
 @media(prefers-reduced-motion:reduce) and (max-width:700px){.brew-visual{position:relative;top:0}.brew-instruction{min-height:0;padding:35px 0}}
@@ -507,6 +513,9 @@ header {
 .section-header header{position:relative}
 .mobile-nav[hidden],.overlay[hidden],.prepared-inquiry[hidden],[data-contact-share][hidden],.purchase-error[hidden],[data-brew-visual][hidden],[data-brew-panel][hidden]{display:none}
 .language-form{display:contents}
+.mobile-language{margin:6px 0 0}
+.mobile-language button{display:block;width:100%;background:none;border:0;padding:12px 0;font-size:14px;color:inherit;text-align:left;letter-spacing:.04em}
+@media(max-width:1250px){.header-actions .language-button{display:none}}
 a.cart-button{display:inline-block;line-height:1}
 .purchase-error{color:var(--brand-copper);font-size:13px;margin-top:10px}
 .cart-page .cart-page-panel{width:min(640px,100%);height:auto;margin:30px 0 0;padding:0;background:none;overflow:visible}
@@ -524,3 +533,63 @@ a.cart-button{display:inline-block;line-height:1}
 .brew-calculator [id^="dose-hint"]{font-size:12px;margin-top:10px}
 .brew-results strong span{display:inline;font-size:inherit;letter-spacing:inherit;margin:0;color:inherit}
 [data-v60-toggle][hidden],[data-v60-cue][hidden]{display:none}
+
+#main-content > .shopify-section:has(+ .shopify-section > .closing) > .experiences { padding-bottom: 82.6px; }
+#main-content > .shopify-section:has(> .experiences) + .shopify-section > .closing { padding-top: 82.6px; }
+@media (max-width: 700px) {
+  #main-content > .shopify-section:has(+ .shopify-section > .closing) > .experiences { padding-bottom: 52.475px; }
+  #main-content > .shopify-section:has(> .experiences) + .shopify-section > .closing { padding-top: 57.475px; }
+}
+
+/* ---- Ajustes en teléfono: recorrido del grano y métodos de prensa y espresso ---- */
+.journey-total,.brew-step-total,.brew-scroll-cue{display:none}
+.brew-french{--film-r:1.3333}.brew-espresso{--film-r:1}
+@media(max-width:700px){
+  .journey-stage{height:40svh;min-height:240px;max-height:360px;padding-top:14px;border-bottom:0}
+  .journey-scene{position:relative}
+  .journey-art{position:absolute;inset:0;width:100%;height:100%;max-height:none}
+  .journey-caption{min-height:0;padding:16px 0 14px}
+  .journey-track{width:100%;margin:0}
+  .journey-number{font:600 9px var(--font-body);letter-spacing:.16em;color:var(--brand-copper);margin-bottom:10px}
+  .journey-total{display:inline;color:var(--brand-sand);opacity:.65}
+  .journey-chapter .eyebrow{margin-bottom:12px}
+  .journey-chapter h2{font-size:30px;line-height:1.15;margin-bottom:14px}
+  .journey-chapter p{font-size:14px;line-height:1.65;font-weight:300;margin-bottom:22px}
+  .coffee-journey[data-static="false"] .journey-chapter{min-height:60svh;padding:44px 0 56px}
+
+  .brew-film video,.brew-film img{border-radius:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .brew-walkthrough[data-static="false"]{--brew-visual-h:min(calc(100vw / var(--film-r,1.3333)),calc(100svh - var(--site-header-height) - 260px))}
+  .brew-walkthrough[data-static="false"] .brew-visual{width:100vw;margin-left:calc(50% - 50vw);height:calc(var(--brew-visual-h) + 12px);min-height:0;max-height:none;padding:12px 0 0;border-bottom:0}
+  .brew-walkthrough[data-static="false"] .brew-film,.brew-walkthrough[data-static="false"] .brew-art{height:var(--brew-visual-h);max-height:none}
+  .brew-walkthrough[data-static="false"] .brew-visual>.eyebrow{display:none}
+  .brew-walkthrough[data-static="false"] .brew-instructions{top:calc(var(--site-header-height) + var(--brew-visual-h) + 12px);min-height:calc(100svh - var(--site-header-height) - var(--brew-visual-h) - 12px);align-content:start;padding-top:18px}
+  .brew-walkthrough[data-static="false"] .brew-instruction{padding:0}
+  .brew-walkthrough[data-static="false"] .brew-instruction .journey-number{font:600 9px var(--font-body);letter-spacing:.16em;margin-bottom:10px}
+  .brew-walkthrough[data-static="false"] .brew-step-total{display:inline;color:var(--brand-sand);opacity:.65}
+  .brew-walkthrough[data-static="false"] .brew-instruction h2{font:500 26px/1.15 var(--font-display);margin:0 0 10px}
+  .brew-walkthrough[data-static="false"] .brew-instruction p{font-size:14px;line-height:1.65;font-weight:300;margin:0}
+  .brew-walkthrough[data-static="false"] .brew-scroll-cue{display:flex;grid-area:2/1;margin-top:18px}
+}
+
+/* ---- Prensa y espresso en teléfono: video y paso centrados como un bloque ---- */
+.brew-sticky{display:contents}
+@media(max-width:700px){
+  .brew-walkthrough[data-static="false"]{--brew-visual-h:min(calc(100vw / var(--film-r,1.3333)),calc(100svh - var(--site-header-height) - 250px))}
+  .brew-walkthrough[data-static="false"] .brew-sticky{position:sticky;top:var(--site-header-height);height:calc(100svh - var(--site-header-height));display:flex;flex-direction:column;justify-content:center;gap:20px}
+  .brew-walkthrough[data-static="false"] .brew-visual{position:relative;top:auto;flex:none;height:var(--brew-visual-h);padding:0}
+  .brew-walkthrough[data-static="false"] .brew-instructions{position:relative;top:auto;min-height:170px;padding-top:0;align-content:start}
+}
+
+/* ---- Tarjetas de café más compactas en listas ---- */
+.catalog-image{aspect-ratio:4/5;background:#000}
+@media(max-width:540px){
+  .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}
+  .catalog-image .image-tag{font-size:10px}
+  .catalog-grid .product-info .eyebrow{font-size:9px;letter-spacing:.08em}
+  .catalog-grid .product-info h3{font-size:18px;line-height:1.25}
+  .catalog-grid .product-info p{font-size:13px;line-height:1.6}
+  .catalog-grid .product-info>div{font-size:12px;gap:8px}
+}
+
+/* ---- Servicios de Hospitality: próximamente ---- */
+.service-soon{display:inline-block;margin:12px 0 28px;padding:9px 16px;background:var(--brand-espresso);color:var(--brand-copper);border:1px solid var(--brand-copper);font:600 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase}

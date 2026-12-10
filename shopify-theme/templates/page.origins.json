@@ -3,13 +3,15 @@
     "hero": {
       "type": "origin-hero",
       "settings": {
-        "variant": "origins"
+        "variant": "origins",
+        "image": "shopify://shop_images/vista_volcan.jpg"
       }
     },
     "split": {
       "type": "split-text",
       "settings": {
-        "variant": "origins"
+        "variant": "origins",
+        "image": "shopify://shop_images/finca_acatenango.jpg"
       }
     },
     "grid": {

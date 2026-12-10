@@ -1,4 +1,8 @@
-<section class="story-hero">
+<section class="story-hero{% if section.settings.image != blank %} story-hero--photo{% endif %}">
+  {%- if section.settings.image != blank -%}
+    {%- assign alt = 'photos.night_alt' | t -%}
+    {% render 'theme-image', image: section.settings.image, alt: alt, priority: true %}
+  {%- endif -%}
   <div>
     <span class="eyebrow light">{{ 'story.hero_eyebrow' | t }}</span>
     <h1>{{ 'story.hero_title_html' | t }}</h1>
@@ -6,11 +10,12 @@
   </div>
 </section>
 
+
 {% schema %}
 {
   "name": "Historia: portada",
   "tag": "div",
-  "settings": [],
+  "settings": [{ "type": "image_picker", "id": "image", "label": "Paisaje de portada" }],
   "presets": [{ "name": "Historia: portada" }]
 }
 {% endschema %}

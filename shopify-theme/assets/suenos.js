@@ -305,6 +305,8 @@
     const method = root.dataset.brewWalkthrough;
     const toggle = root.querySelector('[data-motion-toggle]');
     const parts = [...root.querySelectorAll('[data-brew]')];
+    // En teléfono el paso actual queda fijo bajo el video, como en el V60.
+    const steps = [...root.querySelectorAll('.brew-instruction')];
     // Prensa francesa: video que avanza con el scroll; se carga al abrir el método.
     const film = root.querySelector('[data-brew-film]');
     const filmVideo = film?.querySelector('[data-brew-film-video]');
@@ -331,6 +333,8 @@
           seeker.seek(progress);
         }
       }
+      const current = Math.min(steps.length - 1, Math.floor(progress * steps.length));
+      steps.forEach((step, i) => step.classList.toggle('is-active', i === current));
       const values = brewFrame(method, progress);
       parts.forEach(node => {
         const value = values[node.dataset.brew];
