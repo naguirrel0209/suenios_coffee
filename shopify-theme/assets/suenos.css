@@ -593,3 +593,7 @@ a.cart-button{display:inline-block;line-height:1}
 
 /* ---- Servicios de Hospitality: próximamente ---- */
 .service-soon{display:inline-block;margin:12px 0 28px;padding:9px 16px;background:var(--brand-espresso);color:var(--brand-copper);border:1px solid var(--brand-copper);font:600 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase}
+
+/* ---- Compra: en grano o molido ---- */
+.purchase-grind{grid-column:1/-1}
+.purchase-grind[hidden]{display:none}

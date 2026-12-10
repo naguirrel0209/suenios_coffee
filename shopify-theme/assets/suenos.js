@@ -233,13 +233,26 @@
       const total = form.querySelector('[data-purchase-total]');
       const error = form.querySelector('[data-purchase-error]');
       const price = Number(form.dataset.price);
-      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99;
+      const format = form.querySelector("[data-grind-format]"), method = form.querySelector("[data-grind-method]"), methodField = form.querySelector("[data-grind-method-field]"), grind = form.querySelector("[data-grind-value]");
+      const ground = () => format?.value === "ground";
+      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99 && (!ground() || Boolean(method?.value));
       const update = () => {
         if (!submit) return;
         submit.disabled = !valid();
-        if (total) total.textContent = valid() ? formatMoney(Number(quantity.value) * price) : '—';
+        if (total) total.textContent = quantity.validity.valid ? formatMoney(Number(quantity.value) * price) : '—';
       };
-      quantity.addEventListener('input', update);
+      const sync = () => {
+        if (format && method && methodField && grind) {
+          methodField.hidden = !ground();
+          method.required = ground();
+          grind.value = ground() ? (method.value ? grind.dataset.ground + " · " + method.value : grind.dataset.ground) : grind.dataset.whole;
+        }
+        update();
+      };
+      format?.addEventListener("change", sync);
+      method?.addEventListener("change", sync);
+      quantity.addEventListener("input", update);
+      sync();
       update();
       form.addEventListener('submit', async event => {
         event.preventDefault();

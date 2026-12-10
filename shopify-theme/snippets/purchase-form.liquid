@@ -1,5 +1,6 @@
 {%- doc -%}
-  Formulario de compra: preparación preferida, cantidad (1–99) y botón con total.
+  Formulario de compra: presentación (en grano o molido), molienda según el método, cantidad (1–99) y botón con total.
+  La elección viaja al carrito y al pedido como la propiedad de línea "Presentación".
   @param {product} product - Producto que se agrega al carrito.
   @param {boolean} [compact] - Versión compacta para la portada.
 {%- enddoc -%}
@@ -7,18 +8,26 @@
 {%- assign form_id = 'purchase-' | append: product.id | append: '-' | append: section.id -%}
 <form class="purchase{% if compact %} purchase-compact{% endif %}" action="{{ routes.cart_add_url }}" method="post" data-purchase-form data-price="{{ variant.price }}">
   <input type="hidden" name="id" value="{{ variant.id }}">
+  <input type="hidden" name="properties[{{ 'preferences.property' | t }}]" value="{{ 'preferences.whole' | t }}" data-grind-value data-whole="{{ 'preferences.whole' | t | escape }}" data-ground="{{ 'preferences.ground' | t | escape }}">
   <p class="price">{{ variant.price | money }} <small>{{ cart.currency.iso_code }}{% if product.metafields.suenos.grams != blank %} / {{ product.metafields.suenos.grams }} g{% endif %}</small></p>
   <div class="purchase-fields">
-    <label for="{{ form_id }}-method">{{ 'preferences.label' | t }}
-      <select id="{{ form_id }}-method" name="properties[{{ 'preferences.property' | t }}]">
-        {%- assign preferences = 'v60,espresso,french,drip,help' | split: ',' -%}
-        {%- for key in preferences -%}
-          <option value="{{ 'preferences.' | append: key | t }}">{{ 'preferences.' | append: key | t }}</option>
-        {%- endfor -%}
+    <label for="{{ form_id }}-format">{{ 'preferences.label' | t }}
+      <select id="{{ form_id }}-format" data-grind-format>
+        <option value="whole">{{ 'preferences.whole' | t }}</option>
+        <option value="ground">{{ 'preferences.ground' | t }}</option>
       </select>
     </label>
     <label for="{{ form_id }}-qty">{{ 'purchase.canisters' | t }}
       <input id="{{ form_id }}-qty" type="number" name="quantity" inputmode="numeric" min="1" max="99" step="1" required value="1">
+    </label>
+    <label class="purchase-grind" for="{{ form_id }}-method" data-grind-method-field hidden>{{ 'preferences.grind_label' | t }}
+      <select id="{{ form_id }}-method" data-grind-method>
+        <option value="" disabled selected>{{ 'preferences.grind_choose' | t }}</option>
+        {%- assign methods = 'v60,french,espresso' | split: ',' -%}
+        {%- for key in methods -%}
+          <option value="{{ 'preferences.' | append: key | t | escape }}">{{ 'preferences.' | append: key | t }}</option>
+        {%- endfor -%}
+      </select>
     </label>
   </div>
   {%- if variant.available -%}

@@ -20,7 +20,7 @@
           {%- endif -%}
           <div>
             <a href="{{ item.url }}">{{ item.product.title | escape }}</a>
-            <p>{% if item.product.metafields.suenos.grams != blank %}{{ item.product.metafields.suenos.grams }} g · {% endif %}{{ 'cart.whole_bean' | t }}</p>
+            {%- if item.product.metafields.suenos.grams != blank -%}<p>{{ item.product.metafields.suenos.grams }} g</p>{%- endif -%}
             {%- for property in item.properties -%}
               {%- if property.last != blank -%}<p>{{ property.last | escape }}</p>{%- endif -%}
             {%- endfor -%}

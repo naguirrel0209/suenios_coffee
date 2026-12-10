@@ -36,13 +36,15 @@
     "contact": "Contacto"
   },
   "preferences": {
-    "label": "Tu preparación",
-    "property": "Preparación",
-    "v60": "V60 / Filtrado",
+    "label": "Presentación",
+    "property": "Presentación",
+    "v60": "V60",
     "espresso": "Espresso",
     "french": "Prensa francesa",
-    "drip": "Cafetera de goteo",
-    "help": "Ayúdame a elegir"
+    "whole": "En grano",
+    "ground": "Molido",
+    "grind_label": "Molienda para",
+    "grind_choose": "Elige tu método"
   },
   "purchase": {
     "canisters": "Frascos",

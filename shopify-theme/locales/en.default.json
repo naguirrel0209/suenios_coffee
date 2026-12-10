@@ -36,13 +36,15 @@
     "contact": "Contact"
   },
   "preferences": {
-    "label": "Your brew method",
-    "property": "Brew method",
-    "v60": "V60 / Pour-over",
+    "label": "Grind",
+    "property": "Grind",
+    "v60": "V60",
     "espresso": "Espresso",
     "french": "French press",
-    "drip": "Drip coffee",
-    "help": "Help me choose"
+    "whole": "Whole bean",
+    "ground": "Ground",
+    "grind_label": "Ground for",
+    "grind_choose": "Choose your method"
   },
   "purchase": {
     "canisters": "Canisters",
