@@ -64,7 +64,7 @@
     "increase": "Aumentar cantidad",
     "remove": "Eliminar",
     "subtotal": "Subtotal de productos",
-    "notice": "Disponibilidad, envío e impuestos se confirman antes del pago.",
+    "notice": "Envío e impuestos se calculan al finalizar la compra.",
     "checkout": "FINALIZAR COMPRA",
     "whatsapp": "CONSULTAR PEDIDO POR WHATSAPP",
     "whatsapp_message": "Hola Sueños Coffee, me interesa pedir: {{ items }}. Subtotal de productos: {{ subtotal }}. Por favor confirma disponibilidad, envío, impuestos y total final."

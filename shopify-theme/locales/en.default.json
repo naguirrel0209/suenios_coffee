@@ -64,7 +64,7 @@
     "increase": "Increase quantity",
     "remove": "Remove",
     "subtotal": "Product subtotal",
-    "notice": "Availability, shipping and tax are confirmed before payment.",
+    "notice": "Shipping and taxes are calculated at checkout.",
     "checkout": "CHECKOUT",
     "whatsapp": "ASK ABOUT YOUR ORDER ON WHATSAPP",
     "whatsapp_message": "Hello Sueños Coffee, I would like to order: {{ items }}. Product subtotal: {{ subtotal }}. Please confirm availability, shipping, taxes and the final total."
