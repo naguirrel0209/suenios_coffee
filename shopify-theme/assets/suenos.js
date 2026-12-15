@@ -232,15 +232,35 @@
       const submit = form.querySelector('[data-purchase-submit]');
       const total = form.querySelector('[data-purchase-total]');
       const error = form.querySelector('[data-purchase-error]');
-      const price = Number(form.dataset.price);
+      const variantSelect = form.querySelector('[data-variant-select]');
+      const plans = [...form.querySelectorAll('[data-plan-option]')];
+      const priceLabel = form.querySelector('[data-purchase-price]');
+      const subscriptionNote = form.querySelector('[data-subscription-note]');
+      const basePrice = () => Number(variantSelect?.selectedOptions[0]?.dataset.price ?? form.dataset.price);
+      const selectedPlan = () => plans.find(input => input.checked);
+      const price = () => {
+        const base = basePrice(), plan = selectedPlan();
+        if (!plan || !plan.value) return base;
+        const value = Number(plan.dataset.adjustValue) || 0;
+        switch (plan.dataset.adjustType) {
+          case 'percentage': return Math.round(base * (100 - value) / 100);
+          case 'fixed_amount': return Math.max(0, base - value);
+          case 'price': return value;
+          default: return base;
+        }
+      };
       const format = form.querySelector("[data-grind-format]"), method = form.querySelector("[data-grind-method]"), methodField = form.querySelector("[data-grind-method-field]"), grind = form.querySelector("[data-grind-value]");
       const ground = () => format?.value === "ground";
-      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99 && (!ground() || Boolean(method?.value));
+      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99 && (!ground() || Boolean(method?.value)) && !variantSelect?.selectedOptions[0]?.disabled;
       const update = () => {
+        if (priceLabel) priceLabel.textContent = formatMoney(price());
+        if (subscriptionNote) subscriptionNote.hidden = !selectedPlan()?.value;
         if (!submit) return;
         submit.disabled = !valid();
-        if (total) total.textContent = quantity.validity.valid ? formatMoney(Number(quantity.value) * price) : '—';
+        if (total) total.textContent = quantity.validity.valid ? formatMoney(Number(quantity.value) * price()) : '—';
       };
+      variantSelect?.addEventListener('change', update);
+      plans.forEach(input => input.addEventListener('change', update));
       const sync = () => {
         if (format && method && methodField && grind) {
           methodField.hidden = !ground();
@@ -260,7 +280,9 @@
         error.hidden = true;
         submit.disabled = true;
         try {
-          const response = await fetch(theme.routes.cartAdd, {method: 'POST', headers: {Accept: 'application/json'}, body: new FormData(form)});
+          const body = new FormData(form);
+          if (!body.get('selling_plan')) body.delete('selling_plan');
+          const response = await fetch(theme.routes.cartAdd, {method: 'POST', headers: {Accept: 'application/json'}, body});
           if (!response.ok) {
             const data = await response.json().catch(() => ({}));
             throw new Error(data.description || strings.addError);

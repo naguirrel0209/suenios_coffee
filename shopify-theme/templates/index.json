@@ -23,6 +23,18 @@
       "type": "catalog-grid",
       "settings": {}
     },
+    "memberships": {
+      "type": "membership-teaser",
+      "settings": {}
+    },
+    "founders": {
+      "type": "founders-wall",
+      "settings": {
+        "mode": "preview",
+        "total": 50,
+        "preview_limit": 8
+      }
+    },
     "editorial": {
       "type": "editorial",
       "settings": {
@@ -79,6 +91,8 @@
     "landscapes",
     "feature",
     "catalog",
+    "memberships",
+    "founders",
     "editorial",
     "experiences",
     "closing"

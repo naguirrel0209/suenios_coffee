@@ -1,0 +1,80 @@
+{%- doc -%}
+  Las dos membresías en tarjetas y la tabla comparativa.
+  El botón lleva al producto elegido; si el producto aún no está disponible en la tienda, lleva al contacto.
+{%- enddoc -%}
+{%- liquid
+  assign plans = 'ritual,sonador' | split: ','
+  assign rows = 'format,frequency,discount,varieties,commitment,audience' | split: ','
+-%}
+<section id="plans" class="section membership-plans">
+  <div class="section-heading"><div><span class="eyebrow">{{ 'memberships.plans_eyebrow' | t }}</span><h2>{{ 'memberships.plans_title_html' | t }}</h2></div></div>
+  <div class="plan-grid">
+    {%- for plan in plans -%}
+      {%- liquid
+        assign key = 'memberships.' | append: plan
+        if plan == 'ritual'
+          assign plan_product = section.settings.ritual_product
+        else
+          assign plan_product = section.settings.sonador_product
+        endif
+        assign interest = 'interest=membership-' | append: plan
+      -%}
+      <article class="plan-card{% if plan == 'sonador' %} field{% endif %}" aria-labelledby="plan-{{ plan }}-{{ section.id }}">
+        <span class="plan-tag">{{ key | append: '_tag' | t }}</span>
+        <h3 id="plan-{{ plan }}-{{ section.id }}">{{ key | append: '_name' | t }}</h3>
+        <p class="plan-summary">{{ key | append: '_summary' | t }}</p>
+        <p class="plan-label">{{ 'memberships.member_price' | t }}</p>
+        <p class="plan-price"><strong>{{ key | append: '_price' | t }}</strong><span>{{ key | append: '_unit' | t }}</span></p>
+        <p class="plan-compare">{{ key | append: '_compare' | t }}</p>
+        <ul class="plan-points">
+          {%- for n in (1..4) -%}
+            <li>{{ key | append: '_point_' | append: n | t }}</li>
+          {%- endfor -%}
+        </ul>
+        <div class="plan-actions">
+          {%- if plan_product != blank and plan_product.available -%}
+            <a class="button {% if plan == 'sonador' %}ivory{% else %}dark{% endif %}" href="{{ plan_product.url }}">{{ key | append: '_cta' | t }} ↗︎</a>
+          {%- else -%}
+            <a class="button {% if plan == 'sonador' %}ivory{% else %}dark{% endif %}" href="{% render 'suenos-url', key: 'contact', query: interest %}">{{ key | append: '_cta' | t }} ↗︎</a>
+          {%- endif -%}
+          <a class="text-link" href="#{{ plan }}">{{ 'memberships.details_link' | t }}</a>
+        </div>
+      </article>
+    {%- endfor -%}
+  </div>
+
+  <div class="membership-table-wrap" role="region" aria-label="{{ 'memberships.compare_caption' | t }}" tabindex="0">
+    <table class="membership-table">
+      <caption>{{ 'memberships.compare_caption' | t }}</caption>
+      <thead>
+        <tr>
+          <th scope="col">{{ 'memberships.compare_feature' | t }}</th>
+          <th scope="col">{{ 'memberships.ritual_name' | t }}</th>
+          <th scope="col">{{ 'memberships.sonador_name' | t }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {%- for row in rows -%}
+          <tr>
+            <th scope="row">{{ 'memberships.row_' | append: row | t }}</th>
+            <td>{{ 'memberships.ritual_' | append: row | t }}</td>
+            <td>{{ 'memberships.sonador_' | append: row | t }}</td>
+          </tr>
+        {%- endfor -%}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Membresías: planes",
+  "tag": "div",
+  "settings": [
+    { "type": "product", "id": "ritual_product", "label": "Producto Ritual Sueños" },
+    { "type": "product", "id": "sonador_product", "label": "Producto Soñador 5 lb" },
+    { "type": "paragraph", "content": "Mientras el producto esté en borrador, el botón lleva a Contacto. Los textos y precios se editan en Temas → Editar contenido predeterminado → memberships." }
+  ],
+  "presets": [{ "name": "Membresías: planes" }]
+}
+{% endschema %}

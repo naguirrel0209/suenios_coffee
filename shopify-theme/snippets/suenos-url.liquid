@@ -1,6 +1,6 @@
 {%- doc -%}
   Devuelve la URL de un destino del sitio, respetando el idioma activo.
-  @param {string} key - home, shop, acatenango, origins (misma página que acatenango), story, brew, hospitality, contact o cart
+  @param {string} key - home, shop, acatenango, origins (misma página que acatenango), story, brew, hospitality, memberships, contact o cart
   @param {string} [query] - Parámetros opcionales, sin el signo ?
 {%- enddoc -%}
 {%- liquid
@@ -43,6 +43,8 @@
       if url == blank
         assign url = root | append: '/pages/contact'
       endif
+    when 'memberships'
+      assign url = root | append: '/pages/memberships'
     when 'cart'
       assign url = routes.cart_url
     else

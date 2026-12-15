@@ -77,6 +77,13 @@ Las versiones en inglés de títulos y metacampos se agregan con la app Translat
 - Si los handles cambian, elegir las páginas en Ajustes del tema → Catálogo.
 - Menús opcionales para la cabecera y el pie. Sin menú, el tema muestra los ocho destinos del sitio original.
 
+### Membresías
+
+- Página `memberships` con la plantilla `page.memberships`: portada, las dos tarjetas, comparación, detalle de Ritual Sueños y de Soñador 5 lb, pared de fundadores y políticas. Los textos están en `locales/*` bajo `memberships`.
+- Productos `ritual-suenos` ($70, una variante) y `sonador-5-lb` ($115, una variante por café), con la etiqueta `membresia`. Mientras estén en borrador, los botones llevan a Contacto.
+- Los planes de cobro se crean en la app Shopify Subscriptions: Ritual con $16 de descuento cada 4 semanas ($54) y Soñador con 10 % de descuento cada 2 o 4 semanas ($103.50). El formulario de compra muestra los planes que tenga el producto y elige el primero en los productos con la etiqueta `membresia`.
+- Fundadores: Contenido → Metaobjetos → **Fundador del Ritual** (`suenos_founder`). Cada entrada ocupa uno de los 50 lugares; el nombre solo aparece con **Mostrar nombre** activado. El HOME muestra una vista previa.
+
 ### Video V60
 
 Subir `public/assets/v60/v60-suenos.mp4` y `v60-desktop.mp4` a Contenido → Archivos y elegirlos en la sección **Guía de preparación**. Sin video, la guía muestra el póster final y los cuatro pasos en lista, igual que el modo fijo del sitio original. Shopify vuelve a codificar los videos; conviene revisar que el avance con el scroll siga siendo fluido.

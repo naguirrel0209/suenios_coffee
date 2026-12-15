@@ -1,0 +1,34 @@
+{%- capture memberships_url -%}{% render 'suenos-url', key: 'memberships' %}{%- endcapture -%}
+<section class="section membership-teaser" aria-labelledby="teaser-{{ section.id }}">
+  <div>
+    <span class="eyebrow">{{ 'memberships.teaser_eyebrow' | t }}</span>
+    <h2 id="teaser-{{ section.id }}">{{ 'memberships.teaser_title_html' | t }}</h2>
+    <p>{{ 'memberships.teaser_text' | t }}</p>
+    <div class="button-row"><a class="button dark" href="{{ memberships_url }}">{{ 'memberships.teaser_link' | t }} ↗︎</a></div>
+  </div>
+  <div class="teaser-plans">
+    <a class="teaser-plan" href="{{ memberships_url }}#ritual">
+      <h3>{{ 'memberships.ritual_name' | t }}</h3>
+      <strong>{{ 'memberships.ritual_price' | t }}</strong>
+      <p>{{ 'memberships.teaser_ritual' | t }}</p>
+      <small>{{ 'memberships.ritual_compare' | t }}</small>
+    </a>
+    <a class="teaser-plan field" href="{{ memberships_url }}#sonador">
+      <h3>{{ 'memberships.sonador_name' | t }}</h3>
+      <strong>{{ 'memberships.sonador_price' | t }}</strong>
+      <p>{{ 'memberships.teaser_sonador' | t }}</p>
+      <small>{{ 'memberships.sonador_compare' | t }}</small>
+    </a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Membresías: avance",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "Avance de las membresías para la portada. Los textos se editan en Temas → Editar contenido predeterminado → memberships." }
+  ],
+  "presets": [{ "name": "Membresías: avance" }]
+}
+{% endschema %}

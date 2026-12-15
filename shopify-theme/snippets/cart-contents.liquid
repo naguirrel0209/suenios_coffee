@@ -21,6 +21,8 @@
           <div>
             <a href="{{ item.url }}">{{ item.product.title | escape }}</a>
             {%- if item.product.metafields.suenos.grams != blank -%}<p>{{ item.product.metafields.suenos.grams }} g</p>{%- endif -%}
+            {%- unless item.product.has_only_default_variant -%}<p>{{ item.variant.title | escape }}</p>{%- endunless -%}
+            {%- if item.selling_plan_allocation -%}<p class="cart-plan">{{ 'cart_plan.label' | t }}: {{ item.selling_plan_allocation.selling_plan.name | escape }}</p>{%- endif -%}
             {%- for property in item.properties -%}
               {%- if property.last != blank -%}<p>{{ property.last | escape }}</p>{%- endif -%}
             {%- endfor -%}

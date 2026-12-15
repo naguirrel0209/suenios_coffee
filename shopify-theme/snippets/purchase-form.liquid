@@ -1,23 +1,89 @@
 {%- doc -%}
-  Formulario de compra: presentación (en grano o molido), molienda según el método, cantidad (1–99) y botón con total.
-  La elección viaja al carrito y al pedido como la propiedad de línea "Presentación".
+  Formulario de compra: café (si el producto tiene variantes), compra única o membresía (planes de venta),
+  presentación (en grano o molido), molienda según el método, cantidad (1–99) y botón con total.
+  La elección de presentación viaja al carrito y al pedido como la propiedad de línea "Presentación".
   @param {product} product - Producto que se agrega al carrito.
   @param {boolean} [compact] - Versión compacta para la portada.
 {%- enddoc -%}
-{%- assign variant = product.selected_or_first_available_variant -%}
-{%- assign form_id = 'purchase-' | append: product.id | append: '-' | append: section.id -%}
+{%- liquid
+  assign variant = product.selected_or_first_available_variant
+  assign form_id = 'purchase-' | append: product.id | append: '-' | append: section.id
+  assign has_plans = false
+  if product.selling_plan_groups.size > 0
+    assign has_plans = true
+  endif
+  assign membership = false
+  if product.requires_selling_plan or product.tags contains 'membresia'
+    assign membership = true
+  endif
+  assign default_plan = nil
+  if has_plans and membership
+    assign default_plan = product.selling_plan_groups.first.selling_plans.first
+  endif
+  assign shown_price = variant.price
+  if default_plan
+    for allocation in variant.selling_plan_allocations
+      if allocation.selling_plan.id == default_plan.id
+        assign shown_price = allocation.price
+      endif
+    endfor
+  endif
+-%}
 <form class="purchase{% if compact %} purchase-compact{% endif %}" action="{{ routes.cart_add_url }}" method="post" data-purchase-form data-price="{{ variant.price }}">
-  <input type="hidden" name="id" value="{{ variant.id }}">
+  {%- if product.has_only_default_variant -%}
+    <input type="hidden" name="id" value="{{ variant.id }}">
+  {%- endif -%}
   <input type="hidden" name="properties[{{ 'preferences.property' | t }}]" value="{{ 'preferences.whole' | t }}" data-grind-value data-whole="{{ 'preferences.whole' | t | escape }}" data-ground="{{ 'preferences.ground' | t | escape }}">
-  <p class="price">{{ variant.price | money }} <small>{{ cart.currency.iso_code }}{% if product.metafields.suenos.grams != blank %} / {{ product.metafields.suenos.grams }} g{% endif %}</small></p>
+  <p class="price"><span data-purchase-price>{{ shown_price | money }}</span> <small>{{ cart.currency.iso_code }}{% if product.metafields.suenos.grams != blank %} / {{ product.metafields.suenos.grams }} g{% endif %}</small></p>
+
+  {%- if has_plans -%}
+    <fieldset class="purchase-plans">
+      <legend>{{ 'purchase.plan_legend' | t }}</legend>
+      {%- unless product.requires_selling_plan -%}
+        <label class="purchase-plan">
+          <input type="radio" name="selling_plan" value=""{% unless default_plan %} checked{% endunless %} data-plan-option data-adjust-type="" data-adjust-value="0">
+          <span>{{ 'purchase.one_time' | t }}</span>
+          <b>{{ variant.price | money }}</b>
+        </label>
+      {%- endunless -%}
+      {%- for group in product.selling_plan_groups -%}
+        {%- for plan in group.selling_plans -%}
+          {%- liquid
+            assign plan_price = variant.price
+            for allocation in variant.selling_plan_allocations
+              if allocation.selling_plan.id == plan.id
+                assign plan_price = allocation.price
+              endif
+            endfor
+            assign adjustment = plan.price_adjustments.first
+          -%}
+          <label class="purchase-plan">
+            <input type="radio" name="selling_plan" value="{{ plan.id }}"{% if default_plan and plan.id == default_plan.id %} checked{% endif %} data-plan-option data-adjust-type="{{ adjustment.value_type }}" data-adjust-value="{{ adjustment.value | default: 0 }}">
+            <span>{{ plan.name | escape }}{% if plan.description != blank %}<small>{{ plan.description | escape }}</small>{% endif %}</span>
+            <b>{{ plan_price | money }}</b>
+          </label>
+        {%- endfor -%}
+      {%- endfor -%}
+    </fieldset>
+  {%- endif -%}
+
   <div class="purchase-fields">
+    {%- unless product.has_only_default_variant -%}
+      <label for="{{ form_id }}-variant">{{ product.options.first | escape }}
+        <select id="{{ form_id }}-variant" name="id" data-variant-select>
+          {%- for option_variant in product.variants -%}
+            <option value="{{ option_variant.id }}" data-price="{{ option_variant.price }}"{% if option_variant.id == variant.id %} selected{% endif %}{% unless option_variant.available %} disabled{% endunless %}>{{ option_variant.title | escape }}{% unless option_variant.available %} · {{ 'purchase.sold_out' | t }}{% endunless %}</option>
+          {%- endfor -%}
+        </select>
+      </label>
+    {%- endunless -%}
     <label for="{{ form_id }}-format">{{ 'preferences.label' | t }}
       <select id="{{ form_id }}-format" data-grind-format>
         <option value="whole">{{ 'preferences.whole' | t }}</option>
         <option value="ground">{{ 'preferences.ground' | t }}</option>
       </select>
     </label>
-    <label for="{{ form_id }}-qty">{{ 'purchase.canisters' | t }}
+    <label for="{{ form_id }}-qty">{% if membership %}{{ 'purchase.quantity' | t }}{% else %}{{ 'purchase.canisters' | t }}{% endif %}
       <input id="{{ form_id }}-qty" type="number" name="quantity" inputmode="numeric" min="1" max="99" step="1" required value="1">
     </label>
     <label class="purchase-grind" for="{{ form_id }}-method" data-grind-method-field hidden>{{ 'preferences.grind_label' | t }}
@@ -31,10 +97,14 @@
     </label>
   </div>
   {%- if variant.available -%}
-    <button class="button dark wide" type="submit" data-purchase-submit>{{ 'purchase.add' | t }} — <span data-purchase-total>{{ variant.price | money }}</span></button>
+    <button class="button dark wide" type="submit" data-purchase-submit>{{ 'purchase.add' | t }} — <span data-purchase-total>{{ shown_price | money }}</span></button>
   {%- else -%}
     <button class="button dark wide" type="submit" disabled>{{ 'purchase.sold_out' | t }}</button>
   {%- endif -%}
   <p class="purchase-error" role="alert" data-purchase-error hidden></p>
+  {%- if has_plans -%}
+    {%- capture memberships_url -%}{% render 'suenos-url', key: 'memberships' %}{%- endcapture -%}
+    <p class="purchase-subscription" data-subscription-note{% unless default_plan %} hidden{% endunless %}>{{ 'purchase.subscription_note' | t }} <a href="{{ memberships_url }}#policies">{{ 'purchase.policy_link' | t }}</a></p>
+  {%- endif -%}
   <p class="purchase-note">{{ 'purchase.note' | t }}</p>
 </form>

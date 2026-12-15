@@ -1,0 +1,49 @@
+{
+  "sections": {
+    "hero": {
+      "type": "membership-hero",
+      "settings": {}
+    },
+    "plans": {
+      "type": "membership-plans",
+      "settings": {
+        "ritual_product": "ritual-suenos",
+        "sonador_product": "sonador-5-lb"
+      }
+    },
+    "ritual": {
+      "type": "membership-detail",
+      "settings": {
+        "variant": "ritual",
+        "product": "ritual-suenos"
+      }
+    },
+    "sonador": {
+      "type": "membership-detail",
+      "settings": {
+        "variant": "sonador",
+        "product": "sonador-5-lb"
+      }
+    },
+    "founders": {
+      "type": "founders-wall",
+      "settings": {
+        "mode": "full",
+        "total": 50,
+        "preview_limit": 8
+      }
+    },
+    "policies": {
+      "type": "membership-policies",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "plans",
+    "ritual",
+    "sonador",
+    "founders",
+    "policies"
+  ]
+}

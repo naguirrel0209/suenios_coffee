@@ -1,0 +1,150 @@
+{%- doc -%}
+  Detalle de una membresía: Ritual Sueños (contenido de la caja, cómo funciona, qué incluye)
+  o Soñador 5 lb (precios por entrega, qué incluye y acuerdo para negocios).
+{%- enddoc -%}
+{%- liquid
+  assign plan = section.settings.variant
+  assign key = 'memberships.' | append: plan
+  assign plan_product = section.settings.product
+  assign interest = 'interest=membership-' | append: plan
+-%}
+{%- capture cta -%}
+  {%- if plan_product != blank and plan_product.available -%}
+    <a class="button dark" href="{{ plan_product.url }}">{{ key | append: '_cta' | t }} ↗︎</a>
+  {%- else -%}
+    <a class="button dark" href="{% render 'suenos-url', key: 'contact', query: interest %}">{{ key | append: '_cta' | t }} ↗︎</a>
+  {%- endif -%}
+{%- endcapture -%}
+<section id="{{ plan }}" class="section membership-detail{% if plan == 'sonador' %} sand{% endif %}" aria-labelledby="detail-{{ section.id }}">
+  <div class="membership-detail-head">
+    <span class="eyebrow">{{ key | append: '_eyebrow' | t }}</span>
+    <h2 id="detail-{{ section.id }}">{{ key | append: '_name' | t }}</h2>
+    {%- if plan == 'ritual' -%}<h3>{{ 'memberships.ritual_subtitle' | t }}</h3>{%- endif -%}
+    <p>{{ key | append: '_text' | t }}</p>
+    {%- if plan == 'ritual' -%}<blockquote class="membership-quote">{{ 'memberships.ritual_quote' | t }}</blockquote>{%- endif -%}
+  </div>
+
+  {%- if plan == 'ritual' -%}
+    <h4>{{ 'memberships.box_title' | t }}</h4>
+    <div class="membership-table-wrap" role="region" aria-label="{{ 'memberships.box_caption' | t }}" tabindex="0">
+      <table class="membership-table">
+        <caption>{{ 'memberships.box_caption' | t }}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{{ 'memberships.box_jar' | t }}</th>
+            <th scope="col">{{ 'memberships.box_region' | t }}</th>
+            <th scope="col">{{ 'memberships.box_variety' | t }}</th>
+            <th scope="col" class="num">{{ 'memberships.box_price' | t }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for n in (1..3) -%}
+            {%- assign row = 'memberships.box_' | append: n -%}
+            <tr>
+              <td>{{ row | append: '_jar' | t }}</td>
+              <td>{{ row | append: '_region' | t }}</td>
+              <td>{{ row | append: '_variety' | t }}</td>
+              <td class="num">{{ row | append: '_price' | t }}</td>
+            </tr>
+          {%- endfor -%}
+        </tbody>
+        <tfoot>
+          <tr><th scope="row" colspan="3">{{ 'memberships.box_total' | t }}</th><td class="num">{{ 'memberships.box_total_price' | t }}</td></tr>
+          <tr><th scope="row" colspan="3">{{ 'memberships.box_member' | t }}</th><td class="num">{{ 'memberships.box_member_price' | t }}</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="table-note">{{ 'memberships.box_note' | t }}</p>
+
+    <div class="membership-columns">
+      <div>
+        <h4>{{ 'memberships.how_title' | t }}</h4>
+        <ol class="membership-steps">
+          {%- for n in (1..4) -%}<li>{{ 'memberships.how_' | append: n | t }}</li>{%- endfor -%}
+        </ol>
+        <div class="button-row">{{ cta }}</div>
+      </div>
+      <div>
+        <h4>{{ 'memberships.includes_title' | t }}</h4>
+        <ul class="membership-list">
+          {%- for n in (1..7) -%}
+            {%- if n == 6 -%}
+              <li>{{ 'memberships.ritual_inc_6_html' | t }}</li>
+            {%- else -%}
+              <li>{{ 'memberships.ritual_inc_' | append: n | t }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      </div>
+    </div>
+  {%- else -%}
+    <h4>{{ 'memberships.prices_title' | t }}</h4>
+    <div class="membership-table-wrap" role="region" aria-label="{{ 'memberships.prices_caption' | t }}" tabindex="0">
+      <table class="membership-table">
+        <caption>{{ 'memberships.prices_caption' | t }}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{{ 'memberships.prices_option' | t }}</th>
+            <th scope="col" class="num">{{ 'memberships.prices_member' | t }}</th>
+            <th scope="col">{{ 'memberships.prices_frequency' | t }}</th>
+            <th scope="col">{{ 'memberships.prices_equals' | t }}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {%- for n in (1..3) -%}
+            {%- assign row = 'memberships.price_' | append: n -%}
+            <tr>
+              <td>{{ row | append: '_option' | t }}</td>
+              <td class="num">{{ row | append: '_member' | t }}</td>
+              <td>{{ row | append: '_frequency' | t }}</td>
+              <td>{{ row | append: '_equals' | t }}</td>
+            </tr>
+          {%- endfor -%}
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">{{ 'memberships.prices_note' | t }}</p>
+
+    <div class="membership-columns">
+      <div>
+        <h4>{{ 'memberships.includes_title' | t }}</h4>
+        <ul class="membership-list">
+          {%- for n in (1..6) -%}<li>{{ 'memberships.sonador_inc_' | append: n | t }}</li>{%- endfor -%}
+        </ul>
+        <div class="button-row">{{ cta }}</div>
+      </div>
+      <div>
+        <h4>{{ 'memberships.business_title' | t }}</h4>
+        <div class="business-card">
+          <p>{{ 'memberships.business_text' | t }}</p>
+          <p class="small">{{ 'memberships.business_contact' | t: handle: settings.instagram_handle }}</p>
+          {%- assign wa_message = 'memberships.business_whatsapp_message' | t -%}
+          <a class="text-link" href="https://wa.me/{{ settings.whatsapp_number }}?text={{ wa_message | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener noreferrer">{{ 'memberships.business_link' | t }} ↗︎</a>
+        </div>
+        <blockquote class="membership-quote">{{ 'memberships.sonador_quote' | t }}</blockquote>
+      </div>
+    </div>
+  {%- endif -%}
+</section>
+
+{% schema %}
+{
+  "name": "Membresías: detalle",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "select",
+      "id": "variant",
+      "label": "Membresía",
+      "options": [
+        { "value": "ritual", "label": "Ritual Sueños" },
+        { "value": "sonador", "label": "Soñador 5 lb" }
+      ],
+      "default": "ritual"
+    },
+    { "type": "product", "id": "product", "label": "Producto de la membresía" },
+    { "type": "paragraph", "content": "Mientras el producto esté en borrador, el botón lleva a Contacto." }
+  ],
+  "presets": [{ "name": "Membresías: detalle" }]
+}
+{% endschema %}

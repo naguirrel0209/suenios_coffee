@@ -1,0 +1,20 @@
+<section class="membership-hero section dark-section">
+  <span class="eyebrow light">{{ 'memberships.hero_eyebrow' | t }}</span>
+  <h1>{{ 'memberships.hero_title_html' | t }}</h1>
+  <p>{{ 'memberships.hero_text' | t }}</p>
+  <div class="button-row">
+    <a class="button ivory" href="#ritual">{{ 'memberships.hero_link_ritual' | t }}</a>
+    <a class="button outline-light" href="#sonador">{{ 'memberships.hero_link_sonador' | t }}</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Membresías: portada",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "Los textos se editan en Temas → Editar contenido predeterminado → memberships." }
+  ],
+  "presets": [{ "name": "Membresías: portada" }]
+}
+{% endschema %}
