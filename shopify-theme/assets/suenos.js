@@ -232,14 +232,47 @@
       const submit = form.querySelector('[data-purchase-submit]');
       const total = form.querySelector('[data-purchase-total]');
       const error = form.querySelector('[data-purchase-error]');
-      const price = Number(form.dataset.price);
-      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99;
+      const variantSelect = form.querySelector('[data-variant-select]');
+      const plans = [...form.querySelectorAll('[data-plan-option]')];
+      const priceLabel = form.querySelector('[data-purchase-price]');
+      const subscriptionNote = form.querySelector('[data-subscription-note]');
+      const basePrice = () => Number(variantSelect?.selectedOptions[0]?.dataset.price ?? form.dataset.price);
+      const selectedPlan = () => plans.find(input => input.checked);
+      const price = () => {
+        const base = basePrice(), plan = selectedPlan();
+        if (!plan || !plan.value) return base;
+        const value = Number(plan.dataset.adjustValue) || 0;
+        switch (plan.dataset.adjustType) {
+          case 'percentage': return Math.round(base * (100 - value) / 100);
+          case 'fixed_amount': return Math.max(0, base - value);
+          case 'price': return value;
+          default: return base;
+        }
+      };
+      const format = form.querySelector("[data-grind-format]"), method = form.querySelector("[data-grind-method]"), methodField = form.querySelector("[data-grind-method-field]"), grind = form.querySelector("[data-grind-value]");
+      const ground = () => format?.value === "ground";
+      const valid = () => quantity.value !== '' && Number.isInteger(Number(quantity.value)) && Number(quantity.value) >= 1 && Number(quantity.value) <= 99 && (!ground() || Boolean(method?.value)) && !variantSelect?.selectedOptions[0]?.disabled;
       const update = () => {
+        if (priceLabel) priceLabel.textContent = formatMoney(price());
+        if (subscriptionNote) subscriptionNote.hidden = !selectedPlan()?.value;
         if (!submit) return;
         submit.disabled = !valid();
-        if (total) total.textContent = valid() ? formatMoney(Number(quantity.value) * price) : '—';
+        if (total) total.textContent = quantity.validity.valid ? formatMoney(Number(quantity.value) * price()) : '—';
       };
-      quantity.addEventListener('input', update);
+      variantSelect?.addEventListener('change', update);
+      plans.forEach(input => input.addEventListener('change', update));
+      const sync = () => {
+        if (format && method && methodField && grind) {
+          methodField.hidden = !ground();
+          method.required = ground();
+          grind.value = ground() ? (method.value ? grind.dataset.ground + " · " + method.value : grind.dataset.ground) : grind.dataset.whole;
+        }
+        update();
+      };
+      format?.addEventListener("change", sync);
+      method?.addEventListener("change", sync);
+      quantity.addEventListener("input", update);
+      sync();
       update();
       form.addEventListener('submit', async event => {
         event.preventDefault();
@@ -247,7 +280,9 @@
         error.hidden = true;
         submit.disabled = true;
         try {
-          const response = await fetch(theme.routes.cartAdd, {method: 'POST', headers: {Accept: 'application/json'}, body: new FormData(form)});
+          const body = new FormData(form);
+          if (!body.get('selling_plan')) body.delete('selling_plan');
+          const response = await fetch(theme.routes.cartAdd, {method: 'POST', headers: {Accept: 'application/json'}, body});
           if (!response.ok) {
             const data = await response.json().catch(() => ({}));
             throw new Error(data.description || strings.addError);
@@ -284,7 +319,11 @@
       const values = journeyFrame(progress, compactQuery.matches);
       parts.forEach(node => apply(node, values[node.dataset.motion]));
       particles.forEach((node, i) => apply(node, isStatic ? {opacity: 0} : particleFrame(progress, i)));
+      // En teléfono el capítulo actual queda fijo bajo la escena, como en los métodos.
+      const current = Math.round(progress * (copies.length - 1));
       copies.forEach((node, i) => {
+        node.classList.toggle('is-active', i === current);
+        if (compactQuery.matches) {node.style.removeProperty('opacity'); node.style.removeProperty('transform'); return;}
         const distance = Math.abs(progress - i / 2);
         apply(node, isStatic ? {opacity: 1, transform: 'none'} : {opacity: 1 - clamp((distance - .12) / .48) * .58, transform: `translateY(${Math.min(distance, .5) * 18}px)`});
       });

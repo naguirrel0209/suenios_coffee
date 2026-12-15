@@ -1,0 +1,102 @@
+{%- doc -%}
+  Pared de Fundadores del Ritual. Lee las entradas de Contenido → Metaobjetos → "Fundador del Ritual".
+  Cada entrada ocupa un lugar; el nombre solo se muestra si "Mostrar nombre" está activado.
+  Modo completo (página de membresías) o vista previa (portada).
+{%- enddoc -%}
+{%- liquid
+  assign preview = false
+  if section.settings.mode == 'preview'
+    assign preview = true
+  endif
+  assign founders = shop.metaobjects.suenos_founder.values
+  assign total = section.settings.total
+  assign taken = founders.size
+  if taken > total
+    assign taken = total
+  endif
+  assign remaining = total | minus: taken
+  assign percent = taken | times: 100 | divided_by: total
+  assign limit = 50
+  if preview
+    assign limit = section.settings.preview_limit
+  endif
+  assign shown = 0
+  for founder in founders
+    if founder.show_name.value == true
+      assign shown = shown | plus: 1
+    endif
+  endfor
+  assign extra = shown | minus: limit
+  capture memberships_url
+    render 'suenos-url', key: 'memberships'
+  endcapture
+-%}
+<section id="founders" class="section founders" aria-labelledby="founders-{{ section.id }}">
+  <div class="founders-grid">
+    <div>
+      <span class="eyebrow light">{{ 'memberships.founders_eyebrow' | t }}</span>
+      <h2 id="founders-{{ section.id }}">{{ 'memberships.founders_title_html' | t }}</h2>
+      <p>{{ 'memberships.founders_text' | t }}</p>
+      {%- if remaining > 0 -%}
+        <p class="founders-count">{{ 'memberships.founders_remaining' | t: count: remaining, total: total }}</p>
+      {%- else -%}
+        <p class="founders-count">{{ 'memberships.founders_full' | t: total: total }}</p>
+      {%- endif -%}
+      <div class="founders-meter" aria-hidden="true"><span style="width: {{ percent }}%"></span></div>
+      <div class="button-row">
+        {%- if remaining > 0 -%}
+          {%- if preview -%}
+            <a class="button ivory" href="{{ memberships_url | strip }}">{{ 'memberships.founders_link' | t }} ↗︎</a>
+          {%- else -%}
+            <a class="button ivory" href="#plans">{{ 'memberships.founders_link' | t }}</a>
+          {%- endif -%}
+        {%- endif -%}
+        {%- if preview -%}
+          <a class="button outline-light" href="{{ memberships_url | strip }}#founders">{{ 'memberships.founders_page_link' | t }}</a>
+        {%- endif -%}
+      </div>
+    </div>
+    <div>
+      {%- if shown > 0 -%}
+        <ul class="founders-wall" aria-label="{{ 'memberships.founders_list_label' | t }}">
+          {%- assign count = 0 -%}
+          {%- for founder in founders -%}
+            {%- if founder.show_name.value == true and count < limit -%}
+              {%- assign count = count | plus: 1 -%}
+              <li>{% if founder.membership.value != blank %}<span>{{ founder.membership.value | escape }}</span>{% endif %}{{ founder.name.value | escape }}</li>
+            {%- endif -%}
+          {%- endfor -%}
+          {%- if extra > 0 -%}
+            <li class="more">{{ 'memberships.founders_more' | t: count: extra }}</li>
+          {%- endif -%}
+        </ul>
+      {%- else -%}
+        <p class="founders-empty">{{ 'memberships.founders_empty' | t }}</p>
+      {%- endif -%}
+      <p class="founders-privacy">{{ 'memberships.founders_privacy' | t }}</p>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Fundadores del Ritual",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "select",
+      "id": "mode",
+      "label": "Formato",
+      "options": [
+        { "value": "full", "label": "Pared completa (página de membresías)" },
+        { "value": "preview", "label": "Vista previa (portada)" }
+      ],
+      "default": "full"
+    },
+    { "type": "range", "id": "total", "label": "Lugares de fundador", "min": 10, "max": 100, "step": 5, "default": 50 },
+    { "type": "range", "id": "preview_limit", "label": "Nombres en la vista previa", "min": 4, "max": 16, "step": 2, "default": 8 },
+    { "type": "paragraph", "content": "Los fundadores se agregan en Contenido → Metaobjetos → Fundador del Ritual. Cada entrada ocupa un lugar; el nombre solo aparece si el miembro aceptó (Mostrar nombre)." }
+  ],
+  "presets": [{ "name": "Fundadores del Ritual" }]
+}
+{% endschema %}

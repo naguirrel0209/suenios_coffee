@@ -1,0 +1,66 @@
+{%- liquid
+  assign region = product.metafields.suenos.region | append: ''
+  assign region_key = region | handleize
+  assign story = nil
+  for block in section.blocks
+    assign block_key = block.settings.region | handleize
+    if block_key == region_key and region_key != blank
+      assign story = block
+      break
+    endif
+  endfor
+-%}
+{%- if story -%}
+  {%- liquid
+    assign title_key = 'product.story_' | append: region_key | append: '_title_html'
+    assign text_key = 'product.story_' | append: region_key | append: '_text'
+    assign alt_key = 'product.story_' | append: region_key | append: '_alt'
+    assign title = story.settings.title
+    if title == blank
+      assign title = title_key | t
+    endif
+    assign text = story.settings.text
+    if text == blank
+      assign text = text_key | t
+    endif
+    assign alt = alt_key | t
+    assign region_upcase = region | upcase
+  -%}
+  <section class="section origin-story{% if story.settings.image == blank %} origin-story--text{% endif %}" aria-labelledby="origin-story-{{ section.id }}" {{ story.shopify_attributes }}>
+    <div class="origin-story-card">
+    {%- if story.settings.image != blank -%}
+      <figure class="origin-story-photo">
+        {% render 'theme-image', image: story.settings.image, alt: alt, sizes: '(max-width: 700px) 88vw, 50vw' %}
+      </figure>
+    {%- endif -%}
+    <div class="origin-story-copy">
+      <span class="eyebrow light">{{ 'product.story_eyebrow' | t: region: region_upcase }}</span>
+      <h2 id="origin-story-{{ section.id }}">{{ title }}</h2>
+      <p>{{ text | escape }}</p>
+    </div>
+    </div>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Historia del origen",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "Cada café muestra la historia de su región según el metacampo suenos.region. Título y texto vacíos: se usan los textos del tema en el idioma de la visita." }
+  ],
+  "blocks": [
+    {
+      "type": "origin",
+      "name": "Región",
+      "settings": [
+        { "type": "text", "id": "region", "label": "Región", "info": "Igual que el metacampo suenos.region, por ejemplo Antigua." },
+        { "type": "image_picker", "id": "image", "label": "Fotografía" },
+        { "type": "text", "id": "title", "label": "Título", "info": "Opcional. Vacío: título del tema." },
+        { "type": "textarea", "id": "text", "label": "Historia", "info": "Opcional. Vacío: texto del tema." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Historia del origen" }]
+}
+{% endschema %}

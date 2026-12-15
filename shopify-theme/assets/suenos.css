@@ -593,3 +593,19 @@ a.cart-button{display:inline-block;line-height:1}
 
 /* ---- Servicios de Hospitality: próximamente ---- */
 .service-soon{display:inline-block;margin:12px 0 28px;padding:9px 16px;background:var(--brand-espresso);color:var(--brand-copper);border:1px solid var(--brand-copper);font:600 10px/1.4 var(--font-body);letter-spacing:.2em;text-transform:uppercase}
+
+/* ---- Compra: en grano o molido ---- */
+.purchase-grind{grid-column:1/-1}
+.purchase-grind[hidden]{display:none}
+
+/* ---- Recorrido del HOME en teléfono: el texto queda fijo bajo la escena, como en prensa y espresso ---- */
+.journey-sticky{display:contents}
+@media(max-width:700px){
+  .coffee-journey[data-static="false"] .journey-layout{min-height:230svh}
+  .coffee-journey[data-static="false"] .journey-sticky{position:sticky;top:var(--site-header-height);height:calc(100svh - var(--site-header-height));display:flex;flex-direction:column;justify-content:center;gap:8px}
+  .coffee-journey[data-static="false"] .journey-stage{position:relative;top:auto;flex:none}
+  .coffee-journey[data-static="false"] .journey-chapters{display:grid;align-content:start;min-height:250px}
+  .coffee-journey[data-static="false"] .journey-chapter{grid-area:1/1;min-height:0;padding:16px 0 0;justify-content:start;opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .coffee-journey[data-static="false"] .journey-chapter.is-active{opacity:1;pointer-events:auto}
+  .coffee-journey[data-static="false"] .journey-chapter p{margin-bottom:16px}
+}

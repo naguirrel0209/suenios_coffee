@@ -43,3 +43,32 @@
     .origin-gallery-item:first-child { grid-row: auto; }
     .origin-gallery-item:first-child .origin-gallery-photo { aspect-ratio: 16 / 9; }
   }
+
+  /* Ficha de café: historia del origen y recomendaciones */
+  .catalog-detail { padding-bottom: 40px; }
+  .origin-story { padding-top: 40px; padding-bottom: 40px; }
+  .origin-story-card { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); background: var(--brand-espresso); color: var(--brand-cream); --color-text: var(--brand-cream); --color-muted: var(--brand-sand); --color-accent-text: var(--color-copper-light); }
+  .origin-story--text .origin-story-card { grid-template-columns: minmax(0, 1fr); }
+  .origin-story-photo { margin: 0; min-height: 420px; aspect-ratio: 16 / 10; overflow: hidden; }
+  .origin-story-photo img { object-fit: cover; object-position: center; }
+  .origin-story-copy { padding: clamp(40px, 5vw, 80px); display: flex; flex-direction: column; justify-content: center; }
+  .origin-story-copy h2 { margin-bottom: 22px; }
+  .origin-story-copy p { color: var(--brand-sand); font-size: 16px; max-width: 460px; margin: 0; }
+  .product-recommendations { padding-top: 60px; padding-bottom: 20px; }
+  .product-recommendations .section-heading { align-items: center; }
+  .recommendations-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #main-content > .shopify-section:has(> .product-recommendations) + .shopify-section > .closing { padding-top: 60px; }
+  @media (max-width: 1000px) {
+    .origin-story-card { grid-template-columns: minmax(0, 1fr); }
+    .origin-story-photo { min-height: 0; }
+  }
+  @media (max-width: 700px) {
+    .catalog-detail { padding-bottom: 24px; }
+    .origin-story { padding-top: 24px; padding-bottom: 24px; }
+    .origin-story-copy { padding: 36px 7%; }
+    .product-recommendations { padding-top: 45px; padding-bottom: 10px; }
+    .product-recommendations .section-heading { align-items: start; }
+    .recommendations-grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 72%; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding-bottom: 8px; }
+    .recommendations-grid > * { scroll-snap-align: start; }
+    #main-content > .shopify-section:has(> .product-recommendations) + .shopify-section > .closing { padding-top: 45px; }
+  }

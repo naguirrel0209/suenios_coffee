@@ -1,0 +1,26 @@
+<section id="policies" class="section membership-policies" aria-labelledby="policies-{{ section.id }}">
+  <span class="eyebrow">{{ 'memberships.policies_eyebrow' | t }}</span>
+  <h2 id="policies-{{ section.id }}">{{ 'memberships.policies_title' | t }}</h2>
+  <p>{{ 'memberships.policies_text' | t }}</p>
+  <ul class="policy-grid">
+    {%- for n in (1..10) -%}
+      {%- assign policy = 'memberships.policy_' | append: n -%}
+      <li><strong>{{ policy | append: '_label' | t }}</strong> {{ policy | append: '_text' | t }}</li>
+    {%- endfor -%}
+  </ul>
+  <div class="cancel-policy">
+    <h3>{{ 'memberships.cancel_title' | t }}</h3>
+    <p>{{ 'memberships.cancel_text' | t }}</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Membresías: políticas",
+  "tag": "div",
+  "settings": [
+    { "type": "paragraph", "content": "Los textos se editan en Temas → Editar contenido predeterminado → memberships." }
+  ],
+  "presets": [{ "name": "Membresías: políticas" }]
+}
+{% endschema %}

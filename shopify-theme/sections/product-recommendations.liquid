@@ -1,0 +1,34 @@
+{%- liquid
+  assign source = section.settings.collection
+  if source == blank
+    assign source = collections.all
+  endif
+  assign limit = section.settings.limit
+  assign shown = 0
+-%}
+<section class="section product-recommendations" aria-labelledby="recommendations-{{ section.id }}">
+  <div class="section-heading">
+    <h2 id="recommendations-{{ section.id }}">{{ 'product.recommend_title_html' | t }}</h2>
+    <a class="text-link" href="{% render 'suenos-url', key: 'shop' %}">{{ 'product.recommend_link' | t }} →</a>
+  </div>
+  <div class="product-grid catalog-grid recommendations-grid">
+    {%- for item in source.products limit: 24 -%}
+      {%- if item.id != product.id and shown < limit -%}
+        {% render 'product-card', product: item %}
+        {%- assign shown = shown | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Recomendaciones",
+  "tag": "div",
+  "settings": [
+    { "type": "collection", "id": "collection", "label": "Colección", "info": "Vacío: todos los productos." },
+    { "type": "range", "id": "limit", "label": "Cafés que se muestran", "min": 2, "max": 4, "step": 1, "default": 3 }
+  ],
+  "presets": [{ "name": "Recomendaciones" }]
+}
+{% endschema %}
